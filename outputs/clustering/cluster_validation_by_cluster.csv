@@ -1,0 +1,4 @@
+cluster_id,country_count,within_cluster_sse,within_cluster_variance,mean_distance_to_centroid,mean_silhouette,min_silhouette,negative_silhouette_count,cluster_name
+1,23,646.8811573538468,28.125267711036816,4.345510830943796,0.04557966515581669,-0.16970409134124062,7,Advanced Renewable Capacity Leaders
+2,91,857.0052422214884,9.417640024411961,2.7677490671117138,0.21369213002357795,0.03471336842153083,0,Hydro-Renewable Electricity Systems
+3,103,1303.5455823282439,12.655782352701397,2.932277630895721,0.15774647157232535,-0.016336612228531864,6,Solar-Leaning Low-Renewable-Share Systems

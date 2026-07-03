@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Environment
+.env
+.DS_Store
+work/
+*.log
+
+# Data artifacts: keep folder placeholders and metadata templates, not acquired data.
+data/raw/**/*
+!data/raw/**/
+!data/raw/**/.gitkeep
+!data/raw/**/README.md
+
+data/interim/**/*
+!data/interim/**/
+!data/interim/**/.gitkeep
+!data/interim/**/README.md
+!data/interim/country_mapping/*.csv
+
+data/processed/**/*
+!data/processed/**/
+!data/processed/**/.gitkeep
+!data/processed/**/README.md
+
+data/quality/**/*
+!data/quality/**/
+!data/quality/**/.gitkeep
+!data/quality/**/README.md
+
+# BI and website generated artifacts
+powerbi/**/*.pbix
+website/dist/
+website/build/

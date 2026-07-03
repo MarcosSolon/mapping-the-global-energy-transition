@@ -1,0 +1,160 @@
+iso3,country_name,outlier_appearances
+USA,United States,201
+AUS,Australia,175
+CAN,Canada,165
+CHN,China,165
+IND,India,165
+FRA,France,165
+TUR,Turkiye,163
+BRA,Brazil,160
+MEX,Mexico,157
+DEU,Germany,156
+JPN,Japan,155
+ITA,Italy,145
+ESP,Spain,143
+RUS,Russian Federation,127
+IDN,Indonesia,127
+SWE,Sweden,124
+VNM,Viet Nam,121
+THA,Thailand,118
+KOR,"Korea, Rep.",116
+ARG,Argentina,116
+GBR,United Kingdom,110
+POL,Poland,110
+PAK,Pakistan,109
+NOR,Norway,94
+AUT,Austria,92
+NLD,Netherlands,89
+EGY,"Egypt, Arab Rep.",88
+CHE,Switzerland,86
+CHL,Chile,85
+ZAF,South Africa,84
+IRN,"Iran, Islamic Rep.",81
+MYS,Malaysia,81
+SAU,Saudi Arabia,76
+PRT,Portugal,69
+BEL,Belgium,67
+UKR,Ukraine,64
+COL,Colombia,60
+NZL,New Zealand,60
+DNK,Denmark,60
+ARE,United Arab Emirates,59
+PHL,Philippines,54
+VEN,"Venezuela, RB",50
+ROU,Romania,50
+NGA,Nigeria,49
+FIN,Finland,46
+KAZ,Kazakhstan,43
+GRC,Greece,42
+CZE,Czechia,38
+URY,Uruguay,38
+IRL,Ireland,33
+QAT,Qatar,31
+HUN,Hungary,30
+PRY,Paraguay,28
+TKM,Turkmenistan,27
+IRQ,Iraq,26
+BGR,Bulgaria,23
+MAR,Morocco,23
+OMN,Oman,22
+SGP,Singapore,21
+PLW,Palau,20
+KWT,Kuwait,20
+AGO,Angola,19
+GTM,Guatemala,19
+CAF,Central African Republic,19
+COD,"Congo, Dem. Rep.",19
+ETH,Ethiopia,19
+MNG,Mongolia,19
+TCD,Chad,19
+SOM,"Somalia, Fed. Rep.",19
+ERI,Eritrea,19
+PER,Peru,18
+NER,Niger,18
+LAO,Lao PDR,17
+ISR,Israel,16
+LBY,Libya,15
+NCL,New Caledonia,15
+JOR,Jordan,14
+VUT,Vanuatu,14
+DZA,Algeria,13
+TZA,Tanzania,13
+TTO,Trinidad and Tobago,12
+SLB,Solomon Islands,12
+LUX,Luxembourg,11
+BGD,Bangladesh,11
+EST,Estonia,11
+BMU,Bermuda,10
+FRO,Faroe Islands,10
+ISL,Iceland,10
+BRN,Brunei Darussalam,10
+AZE,Azerbaijan,10
+HRV,Croatia,10
+MCO,Monaco,10
+BHR,Bahrain,10
+ASM,American Samoa,10
+PYF,French Polynesia,10
+FJI,Fiji,10
+KIR,Kiribati,10
+WSM,Samoa,10
+TUV,Tuvalu,10
+TON,Tonga,10
+FSM,"Micronesia, Fed. Sts.",10
+NRU,Nauru,10
+MHL,Marshall Islands,10
+GIB,Gibraltar,9
+MDG,Madagascar,9
+LTU,Lithuania,9
+LSO,Lesotho,9
+LBR,Liberia,9
+CUB,Cuba,9
+ZWE,Zimbabwe,9
+HTI,Haiti,9
+GNB,Guinea-Bissau,9
+GIN,Guinea,9
+COG,"Congo, Rep.",9
+BFA,Burkina Faso,9
+BEN,Benin,9
+MLI,Mali,9
+BDI,Burundi,9
+PRK,"Korea, Dem. People's Rep.",9
+SVK,Slovak Republic,9
+TGO,Togo,9
+SSD,South Sudan,9
+SLE,Sierra Leone,9
+SDN,Sudan,9
+MOZ,Mozambique,9
+PNG,Papua New Guinea,9
+NAM,Namibia,9
+CHI,Channel Islands,9
+ZMB,Zambia,9
+CYM,Cayman Islands,9
+MWI,Malawi,9
+MRT,Mauritania,9
+UGA,Uganda,9
+RWA,Rwanda,8
+IMN,Isle of Man,8
+MAC,"Macao SAR, China",7
+CUW,Curacao,7
+ECU,Ecuador,5
+CRI,Costa Rica,5
+GMB,"Gambia, The",5
+TCA,Turks and Caicos Islands,5
+KEN,Kenya,4
+SLV,El Salvador,3
+DJI,Djibouti,3
+DOM,Dominican Republic,3
+CMR,Cameroon,3
+HND,Honduras,3
+SMR,San Marino,2
+SEN,Senegal,2
+LBN,Lebanon,2
+MMR,Myanmar,2
+YEM,"Yemen, Rep.",1
+LIE,Liechtenstein,1
+BWA,Botswana,1
+PRI,Puerto Rico (US),1
+SYR,Syrian Arab Republic,1
+SVN,Slovenia,1
+LKA,Sri Lanka,1
+UZB,Uzbekistan,1

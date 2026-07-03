@@ -1,0 +1,218 @@
+iso3,iso2,country_name,region,income_group,lending_type,year,cluster_id,iqr_outlier_feature_count,max_abs_scaled_value,distance_to_assigned_centroid
+ISL,IS,Iceland,Europe & Central Asia,High income,Not classified,2023,1,7,11.722123063993672,14.41819236404059
+BTN,BT,Bhutan,South Asia,Lower middle income,IDA,2023,1,6,9.814630435408864,10.66039195600628
+NOR,NO,Norway,Europe & Central Asia,High income,Not classified,2023,1,6,7.349749592592552,8.884297778796926
+QAT,QA,Qatar,"Middle East, North Africa, Afghanistan & Pakistan",High income,Not classified,2023,3,6,5.962221651343125,7.684236930661213
+FIN,FI,Finland,Europe & Central Asia,High income,Not classified,2023,1,6,4.702199308337213,3.638178821713228
+DNK,DK,Denmark,Europe & Central Asia,High income,Not classified,2023,1,6,2.6254566595990347,2.8269489192877897
+MNG,MN,Mongolia,East Asia & Pacific,Upper middle income,IBRD,2023,3,5,3.2848183240640356,6.066556212098129
+TKM,TM,Turkmenistan,Europe & Central Asia,Upper middle income,IBRD,2023,2,5,4.495778397949405,5.635498194648213
+KWT,KW,Kuwait,"Middle East, North Africa, Afghanistan & Pakistan",High income,Not classified,2023,3,5,3.9545239322195442,5.366367298772878
+ARE,AE,United Arab Emirates,"Middle East, North Africa, Afghanistan & Pakistan",High income,Not classified,2023,3,5,2.3606328395642744,4.102228207276332
+AUS,AU,Australia,East Asia & Pacific,High income,Not classified,2023,1,5,3.3821150518051195,3.248586319896203
+SAU,SA,Saudi Arabia,"Middle East, North Africa, Afghanistan & Pakistan",High income,Not classified,2023,3,5,2.050093805272483,3.1336331258448538
+FRO,FO,Faroe Islands,Europe & Central Asia,High income,Not classified,2023,1,5,3.250328304489273,3.015013732834087
+CAN,CA,Canada,North America,High income,Not classified,2023,1,5,2.3792710034792974,2.9763897958695877
+USA,US,United States,North America,High income,Not classified,2023,1,5,1.884548109728896,2.859721897105748
+SWE,SE,Sweden,Europe & Central Asia,High income,Not classified,2023,1,5,3.736161103007484,2.771686545049133
+TCD,TD,Chad,Sub-Saharan Africa,Low income,IDA,2023,2,4,5.906187475248023,8.580173823674468
+BHR,BH,Bahrain,"Middle East, North Africa, Afghanistan & Pakistan",High income,Not classified,2023,3,4,3.8652225795215744,6.099587279362878
+TTO,TT,Trinidad and Tobago,Latin America & Caribbean,High income,IBRD,2023,3,4,3.99849737379431,5.014691879852333
+BRN,BN,Brunei Darussalam,East Asia & Pacific,High income,Not classified,2023,3,4,2.521098423805647,3.773204636139401
+LBY,LY,Libya,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,IBRD,2023,3,4,1.824363613753161,3.5063303845662537
+OMN,OM,Oman,"Middle East, North Africa, Afghanistan & Pakistan",High income,Not classified,2023,3,4,2.230190482783697,3.36327108957056
+NZL,NZ,New Zealand,East Asia & Pacific,High income,Not classified,2023,1,4,2.0201145122397888,3.202415153625041
+CHE,CH,Switzerland,Europe & Central Asia,High income,Not classified,2023,1,4,2.8589365790654875,2.5892146709421704
+PLW,PW,Palau,East Asia & Pacific,High income,IBRD,2023,3,3,11.217689255734811,13.841661994685554
+VEN,VE,"Venezuela, RB",Latin America & Caribbean,Not classified,IBRD,2023,2,3,5.96606953077418,7.717875330664667
+LAO,LA,Lao PDR,East Asia & Pacific,Lower middle income,IDA,2023,2,3,5.398056889665842,6.103280768503825
+IRL,IE,Ireland,Europe & Central Asia,High income,Not classified,2023,1,3,3.9080184758786927,4.3106541721123675
+PNG,PG,Papua New Guinea,East Asia & Pacific,Lower middle income,Blend,2023,2,3,3.039389064613122,3.9091090801782995
+NLD,NL,Netherlands,Europe & Central Asia,High income,Not classified,2023,1,3,4.822196992254663,3.8046825949348144
+GRL,GL,Greenland,Europe & Central Asia,High income,Not classified,2023,1,3,1.6487387544238294,3.7882255548724006
+SGP,SG,Singapore,East Asia & Pacific,High income,Not classified,2023,3,3,1.9229414614001195,3.304610200712919
+MOZ,MZ,Mozambique,Sub-Saharan Africa,Low income,IDA,2023,2,3,2.3444490133013987,3.069010416453089
+KAZ,KZ,Kazakhstan,Europe & Central Asia,Upper middle income,IBRD,2023,3,3,1.5608450541442913,2.879582955992657
+AUT,AT,Austria,Europe & Central Asia,High income,Not classified,2023,1,3,2.610331565562272,2.170859758792131
+GIB,GI,Gibraltar,Europe & Central Asia,High income,Not classified,2023,3,2,14.002008697213789,14.041031239964795
+SSD,SS,South Sudan,Sub-Saharan Africa,Low income,IDA,2023,3,2,6.042066628528875,7.577157811071035
+DJI,DJ,Djibouti,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,IDA,2023,3,2,5.074920057967817,5.724605747347923
+CAF,CF,Central African Republic,Sub-Saharan Africa,Low income,IDA,2023,2,2,4.207017404256858,5.58867263482995
+AGO,AO,Angola,Sub-Saharan Africa,Lower middle income,IBRD,2023,2,2,4.250770331541431,4.737330489828142
+UKR,UA,Ukraine,Europe & Central Asia,Upper middle income,IBRD,2023,3,2,4.125908580736158,4.723330447474497
+KGZ,KG,Kyrgyz Republic,Europe & Central Asia,Lower middle income,IDA,2023,2,2,3.5806658163221967,4.715227514715255
+COG,CG,"Congo, Rep.",Sub-Saharan Africa,Lower middle income,Blend,2023,2,2,3.9801761696711413,4.28929906604929
+CUW,CW,Curacao,Latin America & Caribbean,High income,Not classified,2023,3,2,3.834816108106198,4.179614344720574
+NER,NE,Niger,Sub-Saharan Africa,Low income,IDA,2023,3,2,3.0573230014211656,4.112428407354134
+RUS,RU,Russian Federation,Europe & Central Asia,High income,IBRD,2023,2,2,2.6210214846831206,3.7414717760528626
+LUX,LU,Luxembourg,Europe & Central Asia,High income,Not classified,2023,1,2,3.4596539469008953,3.4839545679329564
+MRT,MR,Mauritania,Sub-Saharan Africa,Lower middle income,IDA,2023,3,2,2.3756537525812353,3.3678456536454706
+SLE,SL,Sierra Leone,Sub-Saharan Africa,Low income,IDA,2023,2,2,2.3668664343114543,3.3564581107558364
+GBR,GB,United Kingdom,Europe & Central Asia,High income,Not classified,2023,3,2,2.430121415875059,3.245816992570265
+SOM,SO,"Somalia, Fed. Rep.",Sub-Saharan Africa,Low income,IDA,2023,2,2,2.2196063689288508,3.166012719125687
+EST,EE,Estonia,Europe & Central Asia,High income,Not classified,2023,3,2,1.9248582667548586,3.1565961527883295
+PRY,PY,Paraguay,Latin America & Caribbean,Upper middle income,IBRD,2023,2,2,1.8711459365887715,3.1171122360387646
+ALB,AL,Albania,Europe & Central Asia,Upper middle income,IBRD,2023,2,2,2.327768124535775,3.1042518646539117
+IRQ,IQ,Iraq,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,IBRD,2023,2,2,1.572836906140696,3.093949840888617
+ERI,ER,Eritrea,Sub-Saharan Africa,Low income,IDA,2023,3,2,1.7063907769571354,2.8643680145448105
+VUT,VU,Vanuatu,East Asia & Pacific,Lower middle income,IDA,2023,3,2,1.4165458519892293,2.8581352969761484
+GRC,GR,Greece,Europe & Central Asia,High income,Not classified,2023,1,2,1.9723406759410564,2.7887652002461127
+PRT,PT,Portugal,Europe & Central Asia,High income,Not classified,2023,1,2,1.4817163352068965,2.697789204348227
+ESP,ES,Spain,Europe & Central Asia,High income,Not classified,2023,1,2,2.1484289327675086,2.534876467199932
+GNQ,GQ,Equatorial Guinea,Sub-Saharan Africa,Upper middle income,IBRD,2023,2,2,1.6457518313701724,2.4863303263277556
+MNE,ME,Montenegro,Europe & Central Asia,Upper middle income,IBRD,2023,2,2,1.39374038963683,2.4203826708347456
+DEU,DE,Germany,Europe & Central Asia,High income,Not classified,2023,1,2,1.834834137544183,2.413118149655329
+BLR,BY,Belarus,Europe & Central Asia,Upper middle income,IBRD,2023,3,2,1.784599713735478,2.4023337455748273
+ZMB,ZM,Zambia,Sub-Saharan Africa,Lower middle income,IDA,2023,2,2,1.955959022509089,2.319453750607779
+NGA,NG,Nigeria,Sub-Saharan Africa,Lower middle income,Blend,2023,2,2,1.4711340402267659,2.1602130084924545
+DZA,DZ,Algeria,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,IBRD,2023,3,2,1.1754716632381599,2.1283282551971134
+SDN,SD,Sudan,Sub-Saharan Africa,Low income,IDA,2023,2,2,1.7364951677502156,2.035242837863773
+BIH,BA,Bosnia and Herzegovina,Europe & Central Asia,Upper middle income,IBRD,2023,2,2,1.3299860461202437,1.9904856327204776
+MCO,MC,Monaco,Europe & Central Asia,High income,Not classified,2023,1,1,8.175288888377034,8.011052179219798
+GUY,GY,Guyana,Latin America & Caribbean,High income,IDA,2023,3,1,5.596345646230175,6.060560212098629
+CUB,CU,Cuba,Latin America & Caribbean,Upper middle income,Not classified,2023,3,1,4.381678957641436,4.903288684989808
+SWZ,SZ,Eswatini,Sub-Saharan Africa,Lower middle income,Blend,2023,2,1,4.290859336469202,4.73994412441186
+TJK,TJ,Tajikistan,Europe & Central Asia,Lower middle income,IDA,2023,2,1,4.206137197983624,4.689272974647235
+GAB,GA,Gabon,Sub-Saharan Africa,Upper middle income,IBRD,2023,2,1,4.244078840237143,4.459486869905425
+NIC,NI,Nicaragua,Latin America & Caribbean,Lower middle income,IDA,2023,2,1,4.074062537425331,4.457093789039727
+BMU,BM,Bermuda,North America,High income,Not classified,2023,3,1,3.8394484490527216,4.390705638771199
+IRN,IR,"Iran, Islamic Rep.","Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,IBRD,2023,2,1,3.633049671015178,4.324073779450637
+IDN,ID,Indonesia,East Asia & Pacific,Upper middle income,IBRD,2023,2,1,3.4961121911756043,3.812092128740323
+BFA,BF,Burkina Faso,Sub-Saharan Africa,Low income,IDA,2023,3,1,2.9855872541889883,3.7497095790969555
+MWI,MW,Malawi,Sub-Saharan Africa,Low income,IDA,2023,2,1,3.2590797905116666,3.6037086302064423
+BDI,BI,Burundi,Sub-Saharan Africa,Low income,IDA,2023,2,1,3.4384191585921116,3.5636525657390026
+ABW,AW,Aruba,Latin America & Caribbean,High income,Not classified,2023,3,1,3.200973697229476,3.5493428121418846
+URY,UY,Uruguay,Latin America & Caribbean,High income,IBRD,2023,2,1,2.047635107129469,3.515920948263106
+KEN,KE,Kenya,Sub-Saharan Africa,Lower middle income,Blend,2023,2,1,2.841060193158775,3.4298592022853716
+THA,TH,Thailand,East Asia & Pacific,Upper middle income,IBRD,2023,2,1,2.7642667000321226,3.3483934863860374
+LTU,LT,Lithuania,Europe & Central Asia,High income,Not classified,2023,3,1,2.3216593802326124,3.3245146482416676
+GNB,GW,Guinea-Bissau,Sub-Saharan Africa,Low income,IDA,2023,3,1,2.142692224210898,3.297054707263703
+CYM,KY,Cayman Islands,Latin America & Caribbean,High income,Not classified,2023,3,1,2.5820943301870014,3.2905048962460333
+COD,CD,"Congo, Dem. Rep.",Sub-Saharan Africa,Low income,IDA,2023,2,1,2.9676533173809436,3.166939006877118
+BLZ,BZ,Belize,Latin America & Caribbean,Upper middle income,Blend,2023,2,1,2.736697727449513,3.040339314114241
+PHL,PH,Philippines,East Asia & Pacific,Lower middle income,IBRD,2023,2,1,2.434497271938897,2.9783378571421117
+CHL,CL,Chile,Latin America & Caribbean,High income,IBRD,2023,3,1,1.5064841792897559,2.9579704517038823
+MAC,MO,"Macao SAR, China",East Asia & Pacific,High income,Not classified,2023,3,1,1.6609356794645151,2.873995666443398
+BEL,BE,Belgium,Europe & Central Asia,High income,Not classified,2023,1,1,1.6529165808753783,2.8517333072264783
+GTM,GT,Guatemala,Latin America & Caribbean,Upper middle income,IBRD,2023,2,1,2.5246561043409184,2.841868963149755
+MAR,MA,Morocco,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,IBRD,2023,3,1,2.161064397596074,2.8369402243671176
+GMB,GM,"Gambia, The",Sub-Saharan Africa,Low income,IDA,2023,3,1,1.7129473155684383,2.742093031746133
+MUS,MU,Mauritius,Sub-Saharan Africa,Upper middle income,IBRD,2023,3,1,2.2566340420757935,2.738814166020516
+SLV,SV,El Salvador,Latin America & Caribbean,Upper middle income,IBRD,2023,2,1,1.960257371428126,2.7355270702465444
+CPV,CV,Cabo Verde,Sub-Saharan Africa,Upper middle income,Blend,2023,3,1,2.26375913656406,2.7123644955164385
+UZB,UZ,Uzbekistan,Europe & Central Asia,Lower middle income,Blend,2023,2,1,1.9901127699000536,2.7116380925942183
+LBR,LR,Liberia,Sub-Saharan Africa,Low income,IDA,2023,2,1,2.5013709603717875,2.6986112214210682
+CHI,JG,Channel Islands,Europe & Central Asia,High income,Not classified,2023,3,1,2.065857071854102,2.6850061132471743
+BEN,BJ,Benin,Sub-Saharan Africa,Lower middle income,IDA,2023,3,1,1.7598896410410272,2.659637696200003
+CHN,CN,China,East Asia & Pacific,Upper middle income,IBRD,2023,3,1,1.596032604203166,2.6082091212327256
+AZE,AZ,Azerbaijan,Europe & Central Asia,Upper middle income,IBRD,2023,2,1,1.5654984901180342,2.583412112473116
+TLS,TL,Timor-Leste,East Asia & Pacific,Lower middle income,Blend,2023,3,1,1.352372439011974,2.563315668439878
+NCL,NC,New Caledonia,East Asia & Pacific,High income,Not classified,2023,3,1,1.427529987093865,2.517030725933253
+ETH,ET,Ethiopia,Sub-Saharan Africa,Not classified,IDA,2023,2,1,2.3248314552296585,2.4845098135485797
+UGA,UG,Uganda,Sub-Saharan Africa,Low income,IDA,2023,2,1,2.13115643931414,2.4775640986433998
+SVN,SI,Slovenia,Europe & Central Asia,High income,Not classified,2023,3,1,0.9431086369036159,2.458651104212628
+MDG,MG,Madagascar,Sub-Saharan Africa,Low income,IDA,2023,2,1,2.1920105504330207,2.4170573728547726
+GEO,GE,Georgia,Europe & Central Asia,Upper middle income,IBRD,2023,2,1,1.5780989927419944,2.3990846246408277
+HTI,HT,Haiti,Latin America & Caribbean,Lower middle income,IDA,2023,2,1,1.6584759303936978,2.396939110117188
+GUM,GU,Guam,East Asia & Pacific,High income,Not classified,2023,3,1,1.7937401683267928,2.3931031132518132
+TCA,TC,Turks and Caicos Islands,Latin America & Caribbean,High income,Not classified,2023,3,1,1.467107358317149,2.3912176328470984
+FJI,FJ,Fiji,East Asia & Pacific,Upper middle income,Blend,2023,2,1,2.108612152626005,2.3681163397155527
+TGO,TG,Togo,Sub-Saharan Africa,Low income,IDA,2023,2,1,1.304280678434819,2.3422202904147746
+BRA,BR,Brazil,Latin America & Caribbean,Upper middle income,IBRD,2023,2,1,1.9718078805919923,2.3364479910622555
+ISR,IL,Israel,"Middle East, North Africa, Afghanistan & Pakistan",High income,Not classified,2023,3,1,1.6076786246244923,2.3301237876600434
+POL,PL,Poland,Europe & Central Asia,High income,IBRD,2023,3,1,1.534100921503052,2.2444068575131184
+MKD,MK,North Macedonia,Europe & Central Asia,Upper middle income,IBRD,2023,2,1,0.8373829188974018,2.235285009928001
+HKG,HK,"Hong Kong SAR, China",East Asia & Pacific,High income,Not classified,2023,3,1,1.350810251015546,2.225537531809182
+SMR,SM,San Marino,Europe & Central Asia,High income,Not classified,2023,3,1,1.3418686173726166,2.186696527089445
+HUN,HU,Hungary,Europe & Central Asia,High income,Not classified,2023,3,1,1.6120490638705958,2.181576076624945
+VNM,VN,Viet Nam,East Asia & Pacific,Lower middle income,IBRD,2023,2,1,0.9676593782620128,2.166493770378955
+GIN,GN,Guinea,Sub-Saharan Africa,Lower middle income,IDA,2023,2,1,1.6674428987977197,2.1122655675206436
+TZA,TZ,Tanzania,Sub-Saharan Africa,Lower middle income,IDA,2023,2,1,1.7929804564540313,2.0763240239043848
+BGR,BG,Bulgaria,Europe & Central Asia,High income,IBRD,2023,3,1,0.7000689816893221,2.0288492757643435
+MLI,ML,Mali,Sub-Saharan Africa,Low income,IDA,2023,2,1,1.5150044359293418,2.0182085522436504
+ZAF,ZA,South Africa,Sub-Saharan Africa,Upper middle income,IBRD,2023,3,1,1.508204515990831,1.966571103920659
+NAM,NA,Namibia,Sub-Saharan Africa,Lower middle income,IBRD,2023,2,1,1.4163677834850972,1.9052409312786882
+ARM,AM,Armenia,Europe & Central Asia,Upper middle income,IBRD,2023,2,1,1.0003254650280533,1.9029730888146388
+RWA,RW,Rwanda,Sub-Saharan Africa,Low income,IDA,2023,2,1,1.3147504466432884,1.8995539219022477
+CMR,CM,Cameroon,Sub-Saharan Africa,Lower middle income,Blend,2023,2,1,1.415249720017553,1.8538132552036515
+VIR,VI,Virgin Islands (U.S.),Latin America & Caribbean,High income,Not classified,2023,3,1,1.7719656116900333,1.8419004769944787
+BOL,BO,Bolivia,Latin America & Caribbean,Lower middle income,IBRD,2023,2,1,1.3089746317825572,1.837244592404857
+LSO,LS,Lesotho,Sub-Saharan Africa,Lower middle income,IDA,2023,2,1,1.3894668782730306,1.8115874006912607
+PRK,KP,"Korea, Dem. People's Rep.",East Asia & Pacific,Low income,Not classified,2023,2,1,1.5727303618759068,1.8078508709949768
+MLT,MT,Malta,"Middle East, North Africa, Afghanistan & Pakistan",High income,Not classified,2023,3,1,1.7487892709691164,1.7834630376363776
+COL,CO,Colombia,Latin America & Caribbean,Upper middle income,IBRD,2023,2,1,1.4569286426722423,1.7586520685808553
+ZWE,ZW,Zimbabwe,Sub-Saharan Africa,Lower middle income,Blend,2023,2,1,1.7455467915103808,1.7032209274536814
+CYP,CY,Cyprus,Europe & Central Asia,High income,Not classified,2023,3,1,1.1664077199693312,1.6248957074237045
+CZE,CZ,Czechia,Europe & Central Asia,High income,Not classified,2023,3,1,0.8084198859654099,1.303951176871442
+HRV,HR,Croatia,Europe & Central Asia,High income,IBRD,2023,2,0,1.3843099851373488,2.607820070586458
+FRA,FR,France,Europe & Central Asia,High income,Not classified,2023,3,0,1.2438168538556633,2.55490943902563
+CRI,CR,Costa Rica,Latin America & Caribbean,High income,IBRD,2023,2,0,2.246480157431665,2.4879822207146356
+XKX,XK,Kosovo,Europe & Central Asia,Upper middle income,IDA,2023,2,0,1.383287851647932,2.4879323009050927
+TUV,TV,Tuvalu,East Asia & Pacific,Upper middle income,IDA,2023,3,0,1.8013622563740674,2.300951576120458
+SEN,SN,Senegal,Sub-Saharan Africa,Lower middle income,IDA,2023,3,0,1.4163113243912309,2.29062125540939
+LVA,LV,Latvia,Europe & Central Asia,High income,Not classified,2023,2,0,1.5571560686026051,2.185397903871421
+KNA,KN,St. Kitts and Nevis,Latin America & Caribbean,High income,IBRD,2023,3,0,1.774642768541398,2.1842463662639573
+KIR,KI,Kiribati,East Asia & Pacific,Lower middle income,IDA,2023,3,0,1.8013622563740674,2.1621547927008895
+STP,ST,Sao Tome and Principe,Sub-Saharan Africa,Lower middle income,IDA,2023,2,0,0.9410865814159044,2.1615606800677933
+SLB,SB,Solomon Islands,East Asia & Pacific,Lower middle income,IDA,2023,3,0,1.357258907611049,2.1589375120558683
+AND,AD,Andorra,Europe & Central Asia,High income,Not classified,2023,2,0,1.1516269318909285,2.1537453408248055
+DMA,DM,Dominica,Latin America & Caribbean,Upper middle income,Blend,2023,2,0,1.26799929645743,2.1534111295974223
+ITA,IT,Italy,Europe & Central Asia,High income,Not classified,2023,3,0,0.7171189349257401,2.1515917593112994
+YEM,YE,"Yemen, Rep.","Middle East, North Africa, Afghanistan & Pakistan",Low income,IDA,2023,3,0,1.8012576275882684,2.1440759491306305
+SYR,SY,Syrian Arab Republic,"Middle East, North Africa, Afghanistan & Pakistan",Low income,IDA,2023,2,0,1.0558275462787063,2.1300822156916865
+KOR,KR,"Korea, Rep.",East Asia & Pacific,High income,Not classified,2023,3,0,1.417773552649676,2.1019311396441314
+EGY,EG,"Egypt, Arab Rep.","Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,IBRD,2023,3,0,0.9729329145848461,2.098851575304478
+VCT,VC,St. Vincent and the Grenadines,Latin America & Caribbean,Upper middle income,Blend,2023,3,0,0.6600502749552596,2.0862988330771572
+JAM,JM,Jamaica,Latin America & Caribbean,Upper middle income,IBRD,2023,3,0,1.461639437672104,2.058968429959541
+PSE,PS,West Bank and Gaza,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,Not classified,2023,3,0,1.7974891428763697,2.052500806479765
+TUR,TR,Turkiye,Europe & Central Asia,Upper middle income,IBRD,2023,2,0,0.5249808759857166,2.033494053370212
+BWA,BW,Botswana,Sub-Saharan Africa,Upper middle income,IBRD,2023,3,0,1.8013622563740674,2.0297400406185484
+AFG,AF,Afghanistan,"Middle East, North Africa, Afghanistan & Pakistan",Low income,IDA,2023,2,0,2.0288914567266785,2.021177923328869
+COM,KM,Comoros,Sub-Saharan Africa,Lower middle income,IDA,2023,3,0,1.066736917589667,1.9923922364629838
+MYS,MY,Malaysia,East Asia & Pacific,Upper middle income,IBRD,2023,2,0,0.6640150942278489,1.9759522523249502
+ROU,RO,Romania,Europe & Central Asia,High income,IBRD,2023,2,0,0.7070244973021768,1.9554132232562
+PYF,PF,French Polynesia,East Asia & Pacific,High income,Not classified,2023,3,0,0.642015117995853,1.950345361173161
+LCA,LC,St. Lucia,Latin America & Caribbean,Upper middle income,Blend,2023,3,0,1.6805699801859608,1.9449141628652753
+GRD,GD,Grenada,Latin America & Caribbean,Upper middle income,Blend,2023,3,0,1.739888236713569,1.9437026045028871
+MDA,MD,Moldova,Europe & Central Asia,Upper middle income,IBRD,2023,3,0,1.2707624125135824,1.926187262590522
+WSM,WS,Samoa,East Asia & Pacific,Upper middle income,IDA,2023,2,0,0.5958819077134148,1.8981281843896873
+JPN,JP,Japan,East Asia & Pacific,High income,Not classified,2023,3,0,0.8715976924584581,1.8694364132873462
+SXM,SX,Sint Maarten (Dutch part),Latin America & Caribbean,High income,Not classified,2023,3,0,0.67548502093326,1.8671175391387511
+NRU,NR,Nauru,East Asia & Pacific,High income,IBRD,2023,3,0,1.8013622563740674,1.8636645589389162
+IND,IN,India,South Asia,Lower middle income,IBRD,2023,3,0,0.8249780971380895,1.8505307404929743
+BGD,BD,Bangladesh,South Asia,Lower middle income,IDA,2023,3,0,1.1125997210603096,1.8479607181957756
+SVK,SK,Slovak Republic,Europe & Central Asia,High income,Not classified,2023,2,0,0.7120020777553292,1.8449859099507526
+BHS,BS,"Bahamas, The",Latin America & Caribbean,High income,Not classified,2023,3,0,1.5828436472366734,1.8312356909603387
+MNP,MP,Northern Mariana Islands,East Asia & Pacific,High income,Not classified,2023,3,0,0.5249808759857166,1.8298643291157843
+LKA,LK,Sri Lanka,South Asia,Lower middle income,IDA,2023,2,0,0.6776104896640881,1.814966132770273
+MHL,MH,Marshall Islands,East Asia & Pacific,Upper middle income,IDA,2023,3,0,0.5249808759857166,1.8146978824151019
+IMN,IM,Isle of Man,Europe & Central Asia,High income,Not classified,2023,3,0,0.5249808759857166,1.8020636252868447
+LIE,LI,Liechtenstein,Europe & Central Asia,High income,Not classified,2023,3,0,0.5249808759857166,1.8020636252868447
+SRB,RS,Serbia,Europe & Central Asia,Upper middle income,IBRD,2023,2,0,1.1020024730438003,1.7724650625948744
+ASM,AS,American Samoa,East Asia & Pacific,High income,Not classified,2023,3,0,1.8013622563740674,1.7619374297350177
+MAF,MF,St. Martin (French part),Latin America & Caribbean,High income,Not classified,2023,3,0,1.8013622563740674,1.7527802780658566
+CIV,CI,Cote d'Ivoire,Sub-Saharan Africa,Lower middle income,Blend,2023,2,0,1.526258135046672,1.7515514055614974
+ARG,AR,Argentina,Latin America & Caribbean,Upper middle income,IBRD,2023,2,0,0.9022447797252611,1.7464646552541179
+PAN,PA,Panama,Latin America & Caribbean,High income,IBRD,2023,2,0,0.9906117865234897,1.7429609947408544
+BRB,BB,Barbados,Latin America & Caribbean,High income,IBRD,2023,3,0,1.7525579885670024,1.7400720985290563
+MDV,MV,Maldives,South Asia,Upper middle income,IDA,2023,3,0,1.7144621221575544,1.7271156070956741
+NPL,NP,Nepal,South Asia,Lower middle income,IDA,2023,2,0,1.5229993409972455,1.7122338206420733
+ATG,AG,Antigua and Barbuda,Latin America & Caribbean,High income,IBRD,2023,3,0,1.8013622563740674,1.7099642167883529
+LBN,LB,Lebanon,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,IBRD,2023,3,0,1.1706861746754116,1.65480376687784
+TON,TO,Tonga,East Asia & Pacific,Upper middle income,IDA,2023,3,0,1.5496913455821473,1.624406314091255
+TUN,TN,Tunisia,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,IBRD,2023,3,0,1.0649289301237737,1.6137780719635892
+VGB,VG,British Virgin Islands,Latin America & Caribbean,High income,Not classified,2023,3,0,1.1664077199693312,1.5968431872231028
+ECU,EC,Ecuador,Latin America & Caribbean,Upper middle income,IBRD,2023,2,0,1.5149297061319449,1.581353524924511
+SUR,SR,Suriname,Latin America & Caribbean,Upper middle income,Blend,2023,2,0,1.4666709485755844,1.5437827352411988
+MEX,MX,Mexico,Latin America & Caribbean,Upper middle income,IBRD,2023,3,0,0.6204444127858333,1.5383128067440845
+PRI,PR,Puerto Rico (US),Latin America & Caribbean,High income,Not classified,2023,3,0,1.2838053502767133,1.5142326994618032
+JOR,JO,Jordan,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,IBRD,2023,3,0,1.1625692239446144,1.5101258845749257
+HND,HN,Honduras,Latin America & Caribbean,Lower middle income,IDA,2023,2,0,0.6932093139212812,1.4758523259787049
+GHA,GH,Ghana,Sub-Saharan Africa,Lower middle income,IDA,2023,2,0,1.3393248758779448,1.4237618701443011
+FSM,FM,"Micronesia, Fed. Sts.",East Asia & Pacific,Lower middle income,IDA,2023,3,0,1.2771332660252028,1.3667878469818502
+PER,PE,Peru,Latin America & Caribbean,Upper middle income,IBRD,2023,2,0,1.0073313177869965,1.3545491326400436
+DOM,DO,Dominican Republic,Latin America & Caribbean,Upper middle income,IBRD,2023,3,0,0.5387349569001479,1.316247966138398
+PAK,PK,Pakistan,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,Blend,2023,2,0,0.6888496200315503,1.2946452955425538
+KHM,KH,Cambodia,East Asia & Pacific,Lower middle income,IDA,2023,2,0,0.8128902585813037,1.1834556746819682
+SYC,SC,Seychelles,Sub-Saharan Africa,High income,IBRD,2023,3,0,1.1664077199693312,1.1456753280876357
+MMR,MM,Myanmar,East Asia & Pacific,Lower middle income,IDA,2023,2,0,1.4538358227772803,1.022371214269931

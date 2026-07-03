@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img">
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#222}.small{font-size:11px}.label{font-size:12px}.title{font-size:18px;font-weight:700}.subtitle{font-size:12px;fill:#555}.axis{stroke:#333;stroke-width:1}.grid{stroke:#ddd;stroke-width:1}.note{font-size:10px;fill:#666}</style>
+<text x="40" y="38" class="title">renewable_generation_gwh</text>
+<text x="40" y="60" class="subtitle">Histogram, density curve, and boxplot. Values are not transformed.</text>
+<line x1="80" y1="380" x2="940" y2="380" class="axis"/>
+<line x1="80" y1="90" x2="80" y2="380" class="axis"/>
+<rect x="80.0" y="90.0" width="23.6" height="290.0" fill="#7da7d9" opacity="0.78"/>
+<rect x="104.6" y="368.7" width="23.6" height="11.3" fill="#7da7d9" opacity="0.78"/>
+<rect x="129.1" y="375.6" width="23.6" height="4.4" fill="#7da7d9" opacity="0.78"/>
+<rect x="153.7" y="379.0" width="23.6" height="1.0" fill="#7da7d9" opacity="0.78"/>
+<rect x="178.3" y="379.7" width="23.6" height="0.3" fill="#7da7d9" opacity="0.78"/>
+<rect x="202.9" y="378.0" width="23.6" height="2.0" fill="#7da7d9" opacity="0.78"/>
+<rect x="227.4" y="379.1" width="23.6" height="0.9" fill="#7da7d9" opacity="0.78"/>
+<rect x="252.0" y="379.5" width="23.6" height="0.5" fill="#7da7d9" opacity="0.78"/>
+<rect x="276.6" y="379.8" width="23.6" height="0.2" fill="#7da7d9" opacity="0.78"/>
+<rect x="301.1" y="379.7" width="23.6" height="0.3" fill="#7da7d9" opacity="0.78"/>
+<rect x="325.7" y="379.7" width="23.6" height="0.3" fill="#7da7d9" opacity="0.78"/>
+<rect x="350.3" y="379.7" width="23.6" height="0.3" fill="#7da7d9" opacity="0.78"/>
+<rect x="374.9" y="380.0" width="23.6" height="0.0" fill="#7da7d9" opacity="0.78"/>
+<rect x="399.4" y="380.0" width="23.6" height="0.0" fill="#7da7d9" opacity="0.78"/>
+<rect x="424.0" y="380.0" width="23.6" height="0.0" fill="#7da7d9" opacity="0.78"/>
+<rect x="448.6" y="380.0" width="23.6" height="0.0" fill="#7da7d9" opacity="0.78"/>
+<rect x="473.1" y="380.0" width="23.6" height="0.0" fill="#7da7d9" opacity="0.78"/>
+<rect x="497.7" y="379.8" width="23.6" height="0.2" fill="#7da7d9" opacity="0.78"/>
+<rect x="522.3" y="379.8" width="23.6" height="0.2" fill="#7da7d9" opacity="0.78"/>
+<rect x="546.9" y="380.0" width="23.6" height="0.0" fill="#7da7d9" opacity="0.78"/>
+<rect x="571.4" y="379.8" width="23.6" height="0.2" fill="#7da7d9" opacity="0.78"/>
+<rect x="596.0" y="380.0" width="23.6" height="0.0" fill="#7da7d9" opacity="0.78"/>
+<rect x="620.6" y="379.8" width="23.6" height="0.2" fill="#7da7d9" opacity="0.78"/>
+<rect x="645.1" y="380.0" width="23.6" height="0.0" fill="#7da7d9" opacity="0.78"/>
+<rect x="669.7" y="379.8" width="23.6" height="0.2" fill="#7da7d9" opacity="0.78"/>
+<rect x="694.3" y="380.0" width="23.6" height="0.0" fill="#7da7d9" opacity="0.78"/>
+<rect x="718.9" y="379.8" width="23.6" height="0.2" fill="#7da7d9" opacity="0.78"/>
+<rect x="743.4" y="380.0" width="23.6" height="0.0" fill="#7da7d9" opacity="0.78"/>
+<rect x="768.0" y="380.0" width="23.6" height="0.0" fill="#7da7d9" opacity="0.78"/>
+<rect x="792.6" y="379.8" width="23.6" height="0.2" fill="#7da7d9" opacity="0.78"/>
+<rect x="817.1" y="380.0" width="23.6" height="0.0" fill="#7da7d9" opacity="0.78"/>
+<rect x="841.7" y="380.0" width="23.6" height="0.0" fill="#7da7d9" opacity="0.78"/>
+<rect x="866.3" y="379.8" width="23.6" height="0.2" fill="#7da7d9" opacity="0.78"/>
+<rect x="890.9" y="380.0" width="23.6" height="0.0" fill="#7da7d9" opacity="0.78"/>
+<rect x="915.4" y="379.8" width="23.6" height="0.2" fill="#7da7d9" opacity="0.78"/>
+<polyline points="80.0,90.0 86.2,102.4 92.4,170.8 98.6,252.4 104.7,313.2 110.9,346.4 117.1,361.3 123.3,367.8 129.5,371.0 135.7,372.9 141.9,374.2 148.1,375.3 154.2,376.4 160.4,377.5 166.6,378.3 172.8,378.8 179.0,379.1 185.2,379.2 191.4,379.1 197.6,378.7 203.7,378.2 209.9,377.8 216.1,377.8 222.3,378.0 228.5,378.4 234.7,378.8 240.9,379.0 247.1,379.2 253.2,379.3 259.4,379.4 265.6,379.4 271.8,379.5 278.0,379.6 284.2,379.6 290.4,379.6 296.5,379.6 302.7,379.5 308.9,379.5 315.1,379.5 321.3,379.6 327.5,379.6 333.7,379.6 339.9,379.7 346.0,379.7 352.2,379.7 358.4,379.7 364.6,379.6 370.8,379.6 377.0,379.7 383.2,379.8 389.4,379.9 395.5,380.0 401.7,380.0 407.9,380.0 414.1,380.0 420.3,380.0 426.5,380.0 432.7,380.0 438.8,380.0 445.0,380.0 451.2,380.0 457.4,380.0 463.6,380.0 469.8,380.0 476.0,380.0 482.2,379.9 488.3,379.9 494.5,379.8 500.7,379.8 506.9,379.9 513.1,379.9 519.3,379.9 525.5,379.9 531.7,379.9 537.8,379.8 544.0,379.8 550.2,379.9 556.4,379.9 562.6,379.9 568.8,379.9 575.0,379.8 581.2,379.8 587.3,379.9 593.5,379.9 599.7,380.0 605.9,380.0 612.1,379.9 618.3,379.9 624.5,379.8 630.6,379.8 636.8,379.9 643.0,379.9 649.2,380.0 655.4,380.0 661.6,379.9 667.8,379.9 674.0,379.8 680.1,379.8 686.3,379.8 692.5,379.9 698.7,379.9 704.9,380.0 711.1,379.9 717.3,379.9 723.5,379.8 729.6,379.8 735.8,379.8 742.0,379.9 748.2,379.9 754.4,380.0 760.6,380.0 766.8,380.0 772.9,380.0 779.1,380.0 785.3,380.0 791.5,379.9 797.7,379.9 803.9,379.8 810.1,379.8 816.3,379.9 822.4,379.9 828.6,380.0 834.8,380.0 841.0,380.0 847.2,380.0 853.4,380.0 859.6,379.9 865.8,379.9 871.9,379.8 878.1,379.8 884.3,379.9 890.5,379.9 896.7,380.0 902.9,380.0 909.1,380.0 915.3,380.0 921.4,379.9 927.6,379.9 933.8,379.8 940.0,379.8" fill="none" stroke="#9d3a55" stroke-width="3"/>
+<line x1="80.0" y1="380" x2="80.0" y2="386" class="axis"/>
+<text x="80.0" y="404" text-anchor="middle" class="small">0.00</text>
+<line x1="295.0" y1="380" x2="295.0" y2="386" class="axis"/>
+<text x="295.0" y="404" text-anchor="middle" class="small">710,706.43</text>
+<line x1="510.0" y1="380" x2="510.0" y2="386" class="axis"/>
+<text x="510.0" y="404" text-anchor="middle" class="small">1.42e+06</text>
+<line x1="725.0" y1="380" x2="725.0" y2="386" class="axis"/>
+<text x="725.0" y="404" text-anchor="middle" class="small">2.13e+06</text>
+<line x1="940.0" y1="380" x2="940.0" y2="386" class="axis"/>
+<text x="940.0" y="404" text-anchor="middle" class="small">2.84e+06</text>
+<text x="80" y="435" class="label">Boxplot</text>
+<line x1="80.0" y1="490.0" x2="90.2" y2="490.0" stroke="#333" stroke-width="2"/>
+<rect x="80.0" y="471.0" width="4.1" height="38.0" fill="#d8b365" opacity="0.85" stroke="#333"/>
+<line x1="80.5" y1="471.0" x2="80.5" y2="509.0" stroke="#111" stroke-width="3"/>
+<line x1="80.0" y1="472.0" x2="80.0" y2="508.0" stroke="#333" stroke-width="2"/>
+<line x1="90.2" y1="472.0" x2="90.2" y2="508.0" stroke="#333" stroke-width="2"/>
+<text x="80" y="575" class="note">n=1,836; median=1,768.55; IQR=13,525.45; boxplot outliers=266</text>
+</svg>

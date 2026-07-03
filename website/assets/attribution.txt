@@ -1,0 +1,7 @@
+Hero image:
+Generated project asset for the Mapping the Global Energy Transition portfolio website.
+
+Data sources represented in the project:
+World Bank, IRENA, EDGAR, U.S. Energy Information Administration.
+
+Source names are shown as textual labels. No third-party logo files are bundled with the website.

@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="416" viewBox="0 0 1240 416" role="img">
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#222}.title{font-size:20px;font-weight:700}.subtitle{font-size:12px;fill:#555}.label{font-size:12px}.small{font-size:10px;fill:#555}.axis{stroke:#333;stroke-width:1}.grid{stroke:#ddd;stroke-width:1}</style>
+<text x="40" y="35" class="title">Cluster Profile Heatmap</text>
+<text x="40" y="56" class="subtitle">Values are cluster mean z-scores relative to the global observed mean.</text>
+<text x="324.0" y="98" transform="rotate(-55 324.0 98)" text-anchor="start" class="small">access to electricity pct</text>
+<text x="372.0" y="98" transform="rotate(-55 372.0 98)" text-anchor="start" class="small">bioenergy geothermal share of renewable capacity pct</text>
+<text x="420.0" y="98" transform="rotate(-55 420.0 98)" text-anchor="start" class="small">electricity consumption per capita kwh</text>
+<text x="468.0" y="98" transform="rotate(-55 468.0 98)" text-anchor="start" class="small">gdp per capita constant 2015 usd</text>
+<text x="516.0" y="98" transform="rotate(-55 516.0 98)" text-anchor="start" class="small">ghg per capita t co2eq per capita</text>
+<text x="564.0" y="98" transform="rotate(-55 564.0 98)" text-anchor="start" class="small">ghg per gdp t co2eq per kusd</text>
+<text x="612.0" y="98" transform="rotate(-55 612.0 98)" text-anchor="start" class="small">hydropower share of renewable capacity pct</text>
+<text x="660.0" y="98" transform="rotate(-55 660.0 98)" text-anchor="start" class="small">net energy import dependency pct</text>
+<text x="708.0" y="98" transform="rotate(-55 708.0 98)" text-anchor="start" class="small">renewable capacity additions 2018 2023 mw per million people</text>
+<text x="756.0" y="98" transform="rotate(-55 756.0 98)" text-anchor="start" class="small">renewable capacity per billion gdp mw</text>
+<text x="804.0" y="98" transform="rotate(-55 804.0 98)" text-anchor="start" class="small">renewable capacity per million people mw</text>
+<text x="852.0" y="98" transform="rotate(-55 852.0 98)" text-anchor="start" class="small">renewable electricity share pct</text>
+<text x="900.0" y="98" transform="rotate(-55 900.0 98)" text-anchor="start" class="small">renewable generation per capita kwh</text>
+<text x="948.0" y="98" transform="rotate(-55 948.0 98)" text-anchor="start" class="small">solar share of renewable capacity pct</text>
+<text x="996.0" y="98" transform="rotate(-55 996.0 98)" text-anchor="start" class="small">total energy consumption per capita gj</text>
+<text x="1044.0" y="98" transform="rotate(-55 1044.0 98)" text-anchor="start" class="small">total energy intensity of gdp mj per usd</text>
+<text x="1092.0" y="98" transform="rotate(-55 1092.0 98)" text-anchor="start" class="small">wind share of renewable capacity pct</text>
+<text x="40" y="135" class="label">C1 - Advanced Renewable Capacity Leaders</text>
+<rect x="300" y="110" width="46" height="40" fill="rgb(214,223,244)"/>
+<text x="324.0" y="135" text-anchor="middle" class="small">0.5</text>
+<rect x="348" y="110" width="46" height="40" fill="rgb(239,244,254)"/>
+<text x="372.0" y="135" text-anchor="middle" class="small">0.0</text>
+<rect x="396" y="110" width="46" height="40" fill="rgb(174,190,227)"/>
+<text x="420.0" y="135" text-anchor="middle" class="small">1.4</text>
+<rect x="444" y="110" width="46" height="40" fill="rgb(162,179,222)"/>
+<text x="468.0" y="135" text-anchor="middle" class="small">1.6</text>
+<rect x="492" y="110" width="46" height="40" fill="rgb(222,229,247)"/>
+<text x="516.0" y="135" text-anchor="middle" class="small">0.4</text>
+<rect x="540" y="110" width="46" height="40" fill="rgb(250,215,206)"/>
+<text x="564.0" y="135" text-anchor="middle" class="small">-0.5</text>
+<rect x="588" y="110" width="46" height="40" fill="rgb(254,240,233)"/>
+<text x="612.0" y="135" text-anchor="middle" class="small">-0.0</text>
+<rect x="636" y="110" width="46" height="40" fill="rgb(239,244,254)"/>
+<text x="660.0" y="135" text-anchor="middle" class="small">0.0</text>
+<rect x="684" y="110" width="46" height="40" fill="rgb(147,167,216)"/>
+<text x="708.0" y="135" text-anchor="middle" class="small">1.9</text>
+<rect x="732" y="110" width="46" height="40" fill="rgb(220,228,246)"/>
+<text x="756.0" y="135" text-anchor="middle" class="small">0.4</text>
+<rect x="780" y="110" width="46" height="40" fill="rgb(145,165,215)"/>
+<text x="804.0" y="135" text-anchor="middle" class="small">2.1</text>
+<rect x="828" y="110" width="46" height="40" fill="rgb(196,208,236)"/>
+<text x="852.0" y="135" text-anchor="middle" class="small">0.9</text>
+<rect x="876" y="110" width="46" height="40" fill="rgb(166,183,224)"/>
+<text x="900.0" y="135" text-anchor="middle" class="small">1.5</text>
+<rect x="924" y="110" width="46" height="40" fill="rgb(250,218,208)"/>
+<text x="948.0" y="135" text-anchor="middle" class="small">-0.4</text>
+<rect x="972" y="110" width="46" height="40" fill="rgb(232,239,252)"/>
+<text x="996.0" y="135" text-anchor="middle" class="small">0.1</text>
+<rect x="1020" y="110" width="46" height="40" fill="rgb(249,214,204)"/>
+<text x="1044.0" y="135" text-anchor="middle" class="small">-0.5</text>
+<rect x="1068" y="110" width="46" height="40" fill="rgb(194,206,235)"/>
+<text x="1092.0" y="135" text-anchor="middle" class="small">1.0</text>
+<text x="40" y="177" class="label">C2 - Hydro-Renewable Electricity Systems</text>
+<rect x="300" y="152" width="46" height="40" fill="rgb(251,221,212)"/>
+<text x="324.0" y="177" text-anchor="middle" class="small">-0.4</text>
+<rect x="348" y="152" width="46" height="40" fill="rgb(233,239,252)"/>
+<text x="372.0" y="177" text-anchor="middle" class="small">0.1</text>
+<rect x="396" y="152" width="46" height="40" fill="rgb(250,217,208)"/>
+<text x="420.0" y="177" text-anchor="middle" class="small">-0.4</text>
+<rect x="444" y="152" width="46" height="40" fill="rgb(250,215,206)"/>
+<text x="468.0" y="177" text-anchor="middle" class="small">-0.5</text>
+<rect x="492" y="152" width="46" height="40" fill="rgb(251,223,214)"/>
+<text x="516.0" y="177" text-anchor="middle" class="small">-0.3</text>
+<rect x="540" y="152" width="46" height="40" fill="rgb(234,240,252)"/>
+<text x="564.0" y="177" text-anchor="middle" class="small">0.1</text>
+<rect x="588" y="152" width="46" height="40" fill="rgb(198,210,237)"/>
+<text x="612.0" y="177" text-anchor="middle" class="small">0.9</text>
+<rect x="636" y="152" width="46" height="40" fill="rgb(253,234,227)"/>
+<text x="660.0" y="177" text-anchor="middle" class="small">-0.1</text>
+<rect x="684" y="152" width="46" height="40" fill="rgb(251,220,211)"/>
+<text x="708.0" y="177" text-anchor="middle" class="small">-0.4</text>
+<rect x="732" y="152" width="46" height="40" fill="rgb(231,238,251)"/>
+<text x="756.0" y="177" text-anchor="middle" class="small">0.2</text>
+<rect x="780" y="152" width="46" height="40" fill="rgb(252,228,220)"/>
+<text x="804.0" y="177" text-anchor="middle" class="small">-0.2</text>
+<rect x="828" y="152" width="46" height="40" fill="rgb(214,223,244)"/>
+<text x="852.0" y="177" text-anchor="middle" class="small">0.5</text>
+<rect x="876" y="152" width="46" height="40" fill="rgb(253,234,226)"/>
+<text x="900.0" y="177" text-anchor="middle" class="small">-0.1</text>
+<rect x="924" y="152" width="46" height="40" fill="rgb(247,199,188)"/>
+<text x="948.0" y="177" text-anchor="middle" class="small">-0.8</text>
+<rect x="972" y="152" width="46" height="40" fill="rgb(253,231,223)"/>
+<text x="996.0" y="177" text-anchor="middle" class="small">-0.2</text>
+<rect x="1020" y="152" width="46" height="40" fill="rgb(236,241,253)"/>
+<text x="1044.0" y="177" text-anchor="middle" class="small">0.1</text>
+<rect x="1068" y="152" width="46" height="40" fill="rgb(250,219,210)"/>
+<text x="1092.0" y="177" text-anchor="middle" class="small">-0.4</text>
+<text x="40" y="219" class="label">C3 - Solar-Leaning Low-Renewable-Share Systems</text>
+<rect x="300" y="194" width="46" height="40" fill="rgb(229,236,250)"/>
+<text x="324.0" y="219" text-anchor="middle" class="small">0.2</text>
+<rect x="348" y="194" width="46" height="40" fill="rgb(253,234,226)"/>
+<text x="372.0" y="219" text-anchor="middle" class="small">-0.1</text>
+<rect x="396" y="194" width="46" height="40" fill="rgb(235,240,252)"/>
+<text x="420.0" y="219" text-anchor="middle" class="small">0.1</text>
+<rect x="444" y="194" width="46" height="40" fill="rgb(237,242,253)"/>
+<text x="468.0" y="219" text-anchor="middle" class="small">0.1</text>
+<rect x="492" y="194" width="46" height="40" fill="rgb(228,235,250)"/>
+<text x="516.0" y="219" text-anchor="middle" class="small">0.2</text>
+<rect x="540" y="194" width="46" height="40" fill="rgb(239,244,254)"/>
+<text x="564.0" y="219" text-anchor="middle" class="small">0.0</text>
+<rect x="588" y="194" width="46" height="40" fill="rgb(246,194,183)"/>
+<text x="612.0" y="219" text-anchor="middle" class="small">-0.9</text>
+<rect x="636" y="194" width="46" height="40" fill="rgb(234,240,252)"/>
+<text x="660.0" y="219" text-anchor="middle" class="small">0.1</text>
+<rect x="684" y="194" width="46" height="40" fill="rgb(254,237,230)"/>
+<text x="708.0" y="219" text-anchor="middle" class="small">-0.1</text>
+<rect x="732" y="194" width="46" height="40" fill="rgb(252,225,217)"/>
+<text x="756.0" y="219" text-anchor="middle" class="small">-0.3</text>
+<rect x="780" y="194" width="46" height="40" fill="rgb(252,227,219)"/>
+<text x="804.0" y="219" text-anchor="middle" class="small">-0.3</text>
+<rect x="828" y="194" width="46" height="40" fill="rgb(247,202,191)"/>
+<text x="852.0" y="219" text-anchor="middle" class="small">-0.7</text>
+<rect x="876" y="194" width="46" height="40" fill="rgb(252,228,220)"/>
+<text x="900.0" y="219" text-anchor="middle" class="small">-0.2</text>
+<rect x="924" y="194" width="46" height="40" fill="rgb(198,209,237)"/>
+<text x="948.0" y="219" text-anchor="middle" class="small">0.9</text>
+<rect x="972" y="194" width="46" height="40" fill="rgb(232,239,252)"/>
+<text x="996.0" y="219" text-anchor="middle" class="small">0.1</text>
+<rect x="1020" y="194" width="46" height="40" fill="rgb(237,242,253)"/>
+<text x="1044.0" y="219" text-anchor="middle" class="small">0.1</text>
+<rect x="1068" y="194" width="46" height="40" fill="rgb(232,238,251)"/>
+<text x="1092.0" y="219" text-anchor="middle" class="small">0.2</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="316" viewBox="0 0 1000 316" role="img">
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#222}.small{font-size:11px}.label{font-size:12px}.title{font-size:18px;font-weight:700}.subtitle{font-size:12px;fill:#555}.axis{stroke:#333;stroke-width:1}.grid{stroke:#ddd;stroke-width:1}.note{font-size:10px;fill:#666}</style>
+<text x="30" y="36" class="title">2023 Median gdp_per_capita_constant_2015_usd by Region</text>
+<text x="250" y="88" text-anchor="end" class="label">Sub-Saharan Africa</text>
+<rect x="260.0" y="75" width="12.0" height="18" fill="#4c78a8"/>
+<text x="278.0" y="88" class="small">1,188.74</text>
+<text x="250" y="116" text-anchor="end" class="label">South Asia</text>
+<rect x="260.0" y="103" width="29.1" height="18" fill="#4c78a8"/>
+<text x="295.1" y="116" class="small">2,875.71</text>
+<text x="250" y="144" text-anchor="end" class="label">East Asia &amp; Pacific</text>
+<rect x="260.0" y="131" width="51.9" height="18" fill="#4c78a8"/>
+<text x="317.9" y="144" class="small">5,127.89</text>
+<text x="250" y="172" text-anchor="end" class="label">Middle East, North Africa, Afghanistan &amp; Pakistan</text>
+<rect x="260.0" y="159" width="57.6" height="18" fill="#4c78a8"/>
+<text x="323.6" y="172" class="small">5,687.84</text>
+<text x="250" y="200" text-anchor="end" class="label">Latin America &amp; Caribbean</text>
+<rect x="260.0" y="187" width="99.4" height="18" fill="#4c78a8"/>
+<text x="365.4" y="200" class="small">9,817.86</text>
+<text x="250" y="228" text-anchor="end" class="label">Europe &amp; Central Asia</text>
+<rect x="260.0" y="215" width="203.8" height="18" fill="#4c78a8"/>
+<text x="469.8" y="228" class="small">20,126.37</text>
+<text x="250" y="256" text-anchor="end" class="label">North America</text>
+<rect x="260.0" y="243" width="660.0" height="18" fill="#4c78a8"/>
+<text x="926.0" y="256" class="small">65,186.60</text>
+</svg>

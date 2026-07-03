@@ -1,0 +1,218 @@
+iso3,country_name,row_missing_count,possible_values,missing_pct
+CHI,Channel Islands,213,330,64.55
+LIE,Liechtenstein,209,330,63.33
+IMN,Isle of Man,195,330,59.09
+SMR,San Marino,193,330,58.48
+MCO,Monaco,191,330,57.88
+MNP,Northern Mariana Islands,175,330,53.03
+MAF,St. Martin (French part),171,330,51.82
+GIB,Gibraltar,161,330,48.79
+SXM,Sint Maarten (Dutch part),157,330,47.58
+MHL,Marshall Islands,137,330,41.52
+BMU,Bermuda,121,330,36.67
+MAC,"Macao SAR, China",121,330,36.67
+SOM,"Somalia, Fed. Rep.",121,330,36.67
+XKX,Kosovo,86,330,26.06
+NCL,New Caledonia,85,330,25.76
+AND,Andorra,77,330,23.33
+CUW,Curacao,67,330,20.3
+PYF,French Polynesia,67,330,20.3
+TCA,Turks and Caicos Islands,67,330,20.3
+COD,"Congo, Dem. Rep.",61,330,18.48
+GBR,United Kingdom,61,330,18.48
+TUV,Tuvalu,59,330,17.88
+FSM,"Micronesia, Fed. Sts.",57,330,17.27
+PSE,West Bank and Gaza,57,330,17.27
+SSD,South Sudan,55,330,16.67
+ASM,American Samoa,50,330,15.15
+PLW,Palau,49,330,14.85
+GUM,Guam,41,330,12.42
+VIR,Virgin Islands (U.S.),41,330,12.42
+MNE,Montenegro,37,330,11.21
+NRU,Nauru,37,330,11.21
+SRB,Serbia,37,330,11.21
+ERI,Eritrea,27,330,8.18
+PRK,"Korea, Dem. People's Rep.",27,330,8.18
+VGB,British Virgin Islands,27,330,8.18
+YEM,"Yemen, Rep.",19,330,5.76
+FRO,Faroe Islands,17,330,5.15
+SYR,Syrian Arab Republic,11,330,3.33
+AFG,Afghanistan,9,330,2.73
+BTN,Bhutan,9,330,2.73
+CYM,Cayman Islands,9,330,2.73
+GRL,Greenland,9,330,2.73
+LBN,Lebanon,9,330,2.73
+TON,Tonga,9,330,2.73
+ABW,Aruba,7,330,2.12
+AGO,Angola,7,330,2.12
+ALB,Albania,7,330,2.12
+ARE,United Arab Emirates,7,330,2.12
+ARG,Argentina,7,330,2.12
+ARM,Armenia,7,330,2.12
+ATG,Antigua and Barbuda,7,330,2.12
+AUS,Australia,7,330,2.12
+AUT,Austria,7,330,2.12
+AZE,Azerbaijan,7,330,2.12
+BDI,Burundi,7,330,2.12
+BEL,Belgium,7,330,2.12
+BEN,Benin,7,330,2.12
+BFA,Burkina Faso,7,330,2.12
+BGD,Bangladesh,7,330,2.12
+BGR,Bulgaria,7,330,2.12
+BHR,Bahrain,7,330,2.12
+BHS,"Bahamas, The",7,330,2.12
+BIH,Bosnia and Herzegovina,7,330,2.12
+BLR,Belarus,7,330,2.12
+BLZ,Belize,7,330,2.12
+BOL,Bolivia,7,330,2.12
+BRA,Brazil,7,330,2.12
+BRB,Barbados,7,330,2.12
+BRN,Brunei Darussalam,7,330,2.12
+BWA,Botswana,7,330,2.12
+CAF,Central African Republic,7,330,2.12
+CAN,Canada,7,330,2.12
+CHE,Switzerland,7,330,2.12
+CHL,Chile,7,330,2.12
+CHN,China,7,330,2.12
+CIV,Cote d'Ivoire,7,330,2.12
+CMR,Cameroon,7,330,2.12
+COG,"Congo, Rep.",7,330,2.12
+COL,Colombia,7,330,2.12
+COM,Comoros,7,330,2.12
+CPV,Cabo Verde,7,330,2.12
+CRI,Costa Rica,7,330,2.12
+CUB,Cuba,7,330,2.12
+CYP,Cyprus,7,330,2.12
+CZE,Czechia,7,330,2.12
+DEU,Germany,7,330,2.12
+DJI,Djibouti,7,330,2.12
+DMA,Dominica,7,330,2.12
+DNK,Denmark,7,330,2.12
+DOM,Dominican Republic,7,330,2.12
+DZA,Algeria,7,330,2.12
+ECU,Ecuador,7,330,2.12
+EGY,"Egypt, Arab Rep.",7,330,2.12
+ESP,Spain,7,330,2.12
+EST,Estonia,7,330,2.12
+ETH,Ethiopia,7,330,2.12
+FIN,Finland,7,330,2.12
+FJI,Fiji,7,330,2.12
+FRA,France,7,330,2.12
+GAB,Gabon,7,330,2.12
+GEO,Georgia,7,330,2.12
+GHA,Ghana,7,330,2.12
+GIN,Guinea,7,330,2.12
+GMB,"Gambia, The",7,330,2.12
+GNB,Guinea-Bissau,7,330,2.12
+GNQ,Equatorial Guinea,7,330,2.12
+GRC,Greece,7,330,2.12
+GRD,Grenada,7,330,2.12
+GTM,Guatemala,7,330,2.12
+GUY,Guyana,7,330,2.12
+HKG,"Hong Kong SAR, China",7,330,2.12
+HND,Honduras,7,330,2.12
+HRV,Croatia,7,330,2.12
+HTI,Haiti,7,330,2.12
+HUN,Hungary,7,330,2.12
+IDN,Indonesia,7,330,2.12
+IND,India,7,330,2.12
+IRL,Ireland,7,330,2.12
+IRN,"Iran, Islamic Rep.",7,330,2.12
+IRQ,Iraq,7,330,2.12
+ISL,Iceland,7,330,2.12
+ISR,Israel,7,330,2.12
+ITA,Italy,7,330,2.12
+JAM,Jamaica,7,330,2.12
+JOR,Jordan,7,330,2.12
+JPN,Japan,7,330,2.12
+KAZ,Kazakhstan,7,330,2.12
+KEN,Kenya,7,330,2.12
+KGZ,Kyrgyz Republic,7,330,2.12
+KHM,Cambodia,7,330,2.12
+KIR,Kiribati,7,330,2.12
+KNA,St. Kitts and Nevis,7,330,2.12
+KOR,"Korea, Rep.",7,330,2.12
+KWT,Kuwait,7,330,2.12
+LAO,Lao PDR,7,330,2.12
+LBR,Liberia,7,330,2.12
+LBY,Libya,7,330,2.12
+LCA,St. Lucia,7,330,2.12
+LKA,Sri Lanka,7,330,2.12
+LSO,Lesotho,7,330,2.12
+LTU,Lithuania,7,330,2.12
+LUX,Luxembourg,7,330,2.12
+LVA,Latvia,7,330,2.12
+MAR,Morocco,7,330,2.12
+MDA,Moldova,7,330,2.12
+MDG,Madagascar,7,330,2.12
+MDV,Maldives,7,330,2.12
+MEX,Mexico,7,330,2.12
+MKD,North Macedonia,7,330,2.12
+MLI,Mali,7,330,2.12
+MLT,Malta,7,330,2.12
+MMR,Myanmar,7,330,2.12
+MNG,Mongolia,7,330,2.12
+MOZ,Mozambique,7,330,2.12
+MRT,Mauritania,7,330,2.12
+MUS,Mauritius,7,330,2.12
+MWI,Malawi,7,330,2.12
+MYS,Malaysia,7,330,2.12
+NAM,Namibia,7,330,2.12
+NER,Niger,7,330,2.12
+NGA,Nigeria,7,330,2.12
+NIC,Nicaragua,7,330,2.12
+NLD,Netherlands,7,330,2.12
+NOR,Norway,7,330,2.12
+NPL,Nepal,7,330,2.12
+NZL,New Zealand,7,330,2.12
+OMN,Oman,7,330,2.12
+PAK,Pakistan,7,330,2.12
+PAN,Panama,7,330,2.12
+PER,Peru,7,330,2.12
+PHL,Philippines,7,330,2.12
+PNG,Papua New Guinea,7,330,2.12
+POL,Poland,7,330,2.12
+PRI,Puerto Rico (US),7,330,2.12
+PRT,Portugal,7,330,2.12
+PRY,Paraguay,7,330,2.12
+QAT,Qatar,7,330,2.12
+ROU,Romania,7,330,2.12
+RUS,Russian Federation,7,330,2.12
+RWA,Rwanda,7,330,2.12
+SAU,Saudi Arabia,7,330,2.12
+SDN,Sudan,7,330,2.12
+SEN,Senegal,7,330,2.12
+SGP,Singapore,7,330,2.12
+SLB,Solomon Islands,7,330,2.12
+SLE,Sierra Leone,7,330,2.12
+SLV,El Salvador,7,330,2.12
+STP,Sao Tome and Principe,7,330,2.12
+SUR,Suriname,7,330,2.12
+SVK,Slovak Republic,7,330,2.12
+SVN,Slovenia,7,330,2.12
+SWE,Sweden,7,330,2.12
+SWZ,Eswatini,7,330,2.12
+SYC,Seychelles,7,330,2.12
+TCD,Chad,7,330,2.12
+TGO,Togo,7,330,2.12
+THA,Thailand,7,330,2.12
+TJK,Tajikistan,7,330,2.12
+TKM,Turkmenistan,7,330,2.12
+TLS,Timor-Leste,7,330,2.12
+TTO,Trinidad and Tobago,7,330,2.12
+TUN,Tunisia,7,330,2.12
+TUR,Turkiye,7,330,2.12
+TZA,Tanzania,7,330,2.12
+UGA,Uganda,7,330,2.12
+UKR,Ukraine,7,330,2.12
+URY,Uruguay,7,330,2.12
+USA,United States,7,330,2.12
+UZB,Uzbekistan,7,330,2.12
+VCT,St. Vincent and the Grenadines,7,330,2.12
+VEN,"Venezuela, RB",7,330,2.12
+VNM,Viet Nam,7,330,2.12
+VUT,Vanuatu,7,330,2.12
+WSM,Samoa,7,330,2.12
+ZAF,South Africa,7,330,2.12
+ZMB,Zambia,7,330,2.12
+ZWE,Zimbabwe,7,330,2.12

@@ -1,0 +1,17 @@
+artifact,path,exists,sha256,rows,columns
+master_dataset_csv,data/processed/master_dataset.csv,True,97e63908309a4f92fa242b31d56be8b6a080ce9aa1746a95c9f8cd24a741a342,2170.0,33.0
+master_dataset_parquet,data/processed/master_dataset.parquet,True,104da595bef0b2aa4754a466747fb7fc3c02ef44d060cd82f2e35a72de936b71,,
+clustering_dataset_csv,data/processed/clustering_dataset.csv,True,7fe03ea7b5bfb3b3e036aa9f505f99326f464d010ba10ce34bc7ac2842e1f9cd,217.0,24.0
+clustering_dataset_parquet,data/processed/clustering_dataset.parquet,True,dc31d94cf3eb0b0d830a053fcd363e6de6dedd501de56a5a89240ca6c27b6313,,
+clustered_dataset_csv,data/processed/clustered_dataset.csv,True,050b0e15b9fdd7b4d22532103e88954e4431eec364c009706ad607ff3e50974d,217.0,28.0
+clustered_dataset_parquet,data/processed/clustered_dataset.parquet,True,e0637cca2b35eb8d214346f07795896e0e0004aff815ce1e4bff569e2ae54d57,,
+cluster_metrics,outputs/clustering/cluster_metrics.csv,True,c536315619fa303907627dd762387cbb990c93d7a4ba85c5525e46f1a9df99e7,7.0,16.0
+cluster_assignment,outputs/clustering/cluster_assignment.csv,True,16d977dab36a147d34e3e6c3f61792a885681e932244af4e01a733b43c03a5de,217.0,11.0
+cluster_summary,outputs/clustering/cluster_summary.csv,True,7f9a8284fe1b9f2d7698989007acb7d0bfe2badc4fc441998ddf1b1c464bb7a1,3.0,10.0
+cluster_profiles,outputs/clustering/cluster_profiles.csv,True,734b4492accc9aee439c017fc45688367017c9b9b06984b6f0ea6b11bb964c10,51.0,9.0
+website_clustered_dataset_matches_processed,data/processed/clustered_dataset.csv <-> website/assets/data/clustered_dataset.csv,True,content_match,,
+website_cluster_metrics_matches_outputs,outputs/clustering/cluster_metrics.csv <-> website/assets/data/cluster_metrics.csv,True,content_match,,
+website_cluster_assignment_matches_outputs,outputs/clustering/cluster_assignment.csv <-> website/assets/data/cluster_assignment.csv,True,content_match,,
+website_cluster_summary_matches_outputs,outputs/clustering/cluster_summary.csv <-> website/assets/data/cluster_summary.csv,True,content_match,,
+website_cluster_profiles_matches_outputs,outputs/clustering/cluster_profiles.csv <-> website/assets/data/cluster_profiles.csv,True,content_match,,
+website_selected_features_matches_outputs,outputs/features/selected_features.csv <-> website/assets/data/selected_features.csv,True,content_match,,

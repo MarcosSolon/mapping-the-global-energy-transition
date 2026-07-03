@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://site-rouge-zeta.vercel.app/sitemap.xml

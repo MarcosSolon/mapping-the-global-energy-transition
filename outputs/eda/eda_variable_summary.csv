@@ -1,0 +1,34 @@
+variable_name,dtype,logical_type,source,unit,missing_pct,unique_values,definition
+iso3,object,categorical,World Bank Countries API,code,0.0,217,ISO-3166 Alpha-3 country/economy code
+iso2,object,categorical,World Bank Countries API,code,0.0,217,ISO-3166 Alpha-2 country/economy code where available
+country_name,object,categorical,World Bank Countries API,text,0.0,217,Standard display country/economy name
+region,object,categorical,World Bank Countries API,text,0.0,7,World Bank region
+income_group,object,categorical,World Bank Countries API,text,0.0,5,World Bank income group
+lending_type,object,categorical,World Bank Countries API,text,0.0,4,World Bank lending type
+longitude,float64,numeric,World Bank Countries API,decimal degrees,2.76,211,Capital longitude from World Bank metadata
+latitude,float64,numeric,World Bank Countries API,decimal degrees,2.76,211,Capital latitude from World Bank metadata
+year,int64,numeric,All sources,year,0.0,10,Calendar year
+is_analytical_anchor_year,bool,boolean,Project specification,boolean,0.0,2,Flag for the approved analytical anchor year 2023
+access_to_electricity_pct,float64,numeric,World Bank WDI EG.ELC.ACCS.ZS,"percent of population, 0-100",10.83,483,Access to electricity
+bioenergy_capacity_gw,float64,numeric,IRENASTAT,GW,6.91,719,Installed bioenergy electricity capacity
+bioenergy_generation_gwh,float64,numeric,IRENASTAT,GWh,15.39,1021,Bioenergy electricity generation
+electricity_net_consumption_twh,float64,numeric,U.S. EIA International energy,TWh,6.91,1982,Electricity net consumption
+electricity_net_generation_twh,float64,numeric,U.S. EIA International energy,TWh,6.91,1968,Electricity net generation
+gdp_constant_2015_usd,float64,numeric,World Bank WDI NY.GDP.MKTP.KD,constant 2015 USD,4.84,2064,GDP in constant 2015 US dollars
+gdp_per_capita_constant_2015_usd,float64,numeric,World Bank WDI NY.GDP.PCAP.KD,constant 2015 USD/person,4.84,2065,GDP per capita in constant 2015 US dollars
+geothermal_capacity_gw,float64,numeric,IRENASTAT,GW,6.91,115,Installed geothermal electricity capacity
+geothermal_generation_gwh,float64,numeric,IRENASTAT,GWh,15.39,211,Geothermal electricity generation
+ghg_per_capita_t_co2eq_per_capita,float64,numeric,EDGAR GHG emissions,t CO2eq/capita/year,9.68,1960,Greenhouse gas emissions per capita
+ghg_per_gdp_t_co2eq_per_kusd,float64,numeric,EDGAR GHG emissions,t CO2eq/kUSD/year,10.14,1950,Greenhouse gas emissions intensity of GDP
+ghg_total_mt_co2eq,float64,numeric,EDGAR GHG emissions,Mt CO2eq/year,9.68,1960,Total greenhouse gas emissions
+hydropower_capacity_gw,float64,numeric,IRENASTAT,GW,6.91,923,Installed renewable and mixed hydropower capacity
+hydropower_generation_gwh,float64,numeric,IRENASTAT,GWh,15.39,1271,Renewable and mixed hydropower generation
+population,float64,numeric,World Bank WDI SP.POP.TOTL,persons,0.0,2170,Total population
+renewable_capacity_gw,float64,numeric,IRENASTAT,GW,6.91,1794,Installed renewable electricity capacity
+renewable_generation_gwh,float64,numeric,IRENASTAT,GWh,15.39,1727,Renewable electricity generation
+solar_capacity_gw,float64,numeric,IRENASTAT,GW,6.91,1577,Installed solar electricity capacity
+solar_generation_gwh,float64,numeric,IRENASTAT,GWh,15.39,1500,Solar electricity generation
+total_energy_consumption_pj,float64,numeric,U.S. EIA International energy,PJ,5.53,2028,Total energy consumption
+total_energy_production_pj,float64,numeric,U.S. EIA International energy,PJ,5.53,1831,Total energy production
+wind_capacity_gw,float64,numeric,IRENASTAT,GW,6.91,673,Installed wind electricity capacity
+wind_generation_gwh,float64,numeric,IRENASTAT,GWh,15.39,916,Wind electricity generation

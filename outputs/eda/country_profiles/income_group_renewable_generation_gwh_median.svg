@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img">
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#222}.small{font-size:11px}.label{font-size:12px}.title{font-size:18px;font-weight:700}.subtitle{font-size:12px;fill:#555}.axis{stroke:#333;stroke-width:1}.grid{stroke:#ddd;stroke-width:1}.note{font-size:10px;fill:#666}</style>
+<text x="30" y="36" class="title">2023 Median renewable_generation_gwh by Income Group</text>
+<text x="250" y="88" text-anchor="end" class="label">Low income</text>
+<rect x="260.0" y="75" width="5.9" height="18" fill="#4c78a8"/>
+<text x="271.9" y="88" class="small">387.48</text>
+<text x="250" y="116" text-anchor="end" class="label">Upper middle income</text>
+<rect x="260.0" y="103" width="33.1" height="18" fill="#4c78a8"/>
+<text x="299.1" y="116" class="small">2,161.90</text>
+<text x="250" y="144" text-anchor="end" class="label">Lower middle income</text>
+<rect x="260.0" y="131" width="69.2" height="18" fill="#4c78a8"/>
+<text x="335.2" y="144" class="small">4,523.46</text>
+<text x="250" y="172" text-anchor="end" class="label">High income</text>
+<rect x="260.0" y="159" width="96.5" height="18" fill="#4c78a8"/>
+<text x="362.5" y="172" class="small">6,308.01</text>
+<text x="250" y="200" text-anchor="end" class="label">Not classified</text>
+<rect x="260.0" y="187" width="660.0" height="18" fill="#4c78a8"/>
+<text x="926.0" y="200" class="small">43,153.42</text>
+</svg>

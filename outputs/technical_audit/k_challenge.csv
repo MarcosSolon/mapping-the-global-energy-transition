@@ -1,0 +1,15 @@
+scaler,k,silhouette_score,davies_bouldin_index,calinski_harabasz_index,min_cluster_size,max_cluster_size,cluster_size_ratio_min_to_max,audit_interpretation
+StandardScaler,2,0.25438864726049987,2.0592517080710055,33.38730304903704,53,164,0.3231707317073171,Rejected as binary/coarse segmentation
+StandardScaler,3,0.16931890646395797,1.797583962949162,33.59931016827628,23,103,0.22330097087378642,Final selected compromise
+StandardScaler,4,0.1828758927549207,1.5913460730034157,32.95845205829261,3,91,0.03296703296703297,Rejected because it creates very small residual clusters
+StandardScaler,5,0.18041223732306416,1.460245231240541,34.054818120831925,3,84,0.03571428571428571,Rejected because it creates very small residual clusters
+StandardScaler,6,0.18883747490070635,1.3162613592885144,33.76589707313189,2,82,0.024390243902439025,Rejected because it creates very small residual clusters
+StandardScaler,7,0.19074955215450254,1.1535033953963665,34.09858675397593,1,80,0.0125,Rejected because it creates very small residual clusters
+StandardScaler,8,0.17704181163033963,1.1861364219634438,34.76474163424758,1,75,0.013333333333333334,Rejected because it creates very small residual clusters
+RobustScaler,2,0.8531376590972357,0.0975709302228448,62.69270070287752,1,216,0.004629629629629629,Rejected as binary/coarse segmentation
+RobustScaler,3,0.7553713770938779,0.648072096164365,66.14168262154398,1,213,0.004694835680751174,Rejected because it creates very small residual clusters
+RobustScaler,4,0.25340919121502886,1.1983694058908563,61.42460720227474,1,149,0.006711409395973154,Rejected because it creates very small residual clusters
+RobustScaler,5,0.24438040196959446,1.0590034554336725,61.707705191198585,1,152,0.006578947368421052,Rejected because it creates very small residual clusters
+RobustScaler,6,0.24825803255083354,1.0151691727081802,64.86377225014506,1,140,0.007142857142857143,Rejected because it creates very small residual clusters
+RobustScaler,7,0.2683885603295558,0.9568249100267326,65.18448954790347,1,139,0.007194244604316547,Rejected because it creates very small residual clusters
+RobustScaler,8,0.2897319012522351,0.9234562370836108,65.94736374396463,1,127,0.007874015748031496,Rejected because it creates very small residual clusters

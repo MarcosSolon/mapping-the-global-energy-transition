@@ -1,0 +1,217 @@
+merge_number,left_cluster_id,right_cluster_id,new_cluster_id,ward_distance,within_sse_increase,merged_sample_count,sample_countries
+1,88,112,217,0.0,0.0,2,Isle of Man; Liechtenstein
+2,126,217,218,0.0976774017827596,0.004770437409515325,3,Marshall Islands; Isle of Man; Liechtenstein
+3,133,218,219,0.17789702134239047,0.015823675101247464,4,Northern Mariana Islands; Marshall Islands; Isle of Man; Liechtenstein
+4,77,111,220,0.4804911950911809,0.11543589428007561,2,Grenada; St. Lucia
+5,41,56,221,0.5479925191949107,0.15014790054679228,2,Colombia; Ecuador
+6,61,200,222,0.565161149237934,0.15970356230397117,2,Ethiopia; Uganda
+7,59,76,223,0.6111807154669708,0.1867709334793592,2,Spain; Greece
+8,23,79,224,0.6181760152116812,0.19107079289149634,2,Belize; Guatemala
+9,124,220,225,0.6301623955513307,0.19855232238349588,3,Maldives; Grenada; St. Lucia
+10,8,9,226,0.6658635214168472,0.2216871145768221,2,American Samoa; Antigua and Barbuda
+11,174,184,227,0.6724168898190613,0.22607223685696984,2,San Marino; Sint Maarten (Dutch part)
+12,119,161,228,0.694997185967023,0.24151054425104035,2,St. Martin (French part); West Bank and Gaza
+13,114,139,229,0.8063081246054277,0.3250663959023609,2,Lesotho; Namibia
+14,63,224,230,0.8195207996641964,0.33580717054112197,3,Fiji; Belize; Guatemala
+15,54,125,231,0.8251308681413682,0.340420474779864,2,Dominican Republic; Mexico
+16,102,150,232,0.8349202572982202,0.3485459180234631,2,Cambodia; Pakistan
+17,127,209,233,0.8458428292077604,0.35772504586109427,2,North Macedonia; Viet Nam
+18,103,194,234,0.8725467749335504,0.38066893722346995,2,Kiribati; Tonga
+19,17,42,235,0.8853996847395907,0.3919663008684834,2,Bangladesh; Comoros
+20,225,226,236,0.9129308787059643,0.41672139464742214,5,Maldives; Grenada; St. Lucia; American Samoa; Antigua and Barbuda
+21,89,122,237,0.9174893385820282,0.42089334320584376,2,India; Moldova
+22,27,157,238,0.9214013854738858,0.4244902565765982,2,Barbados; Puerto Rico (US)
+23,13,137,239,0.93172734006224,0.4340579181097285,2,Burundi; Malawi
+24,179,221,240,0.9404467363912994,0.4422200319945231,3,Suriname; Colombia; Ecuador
+25,162,219,241,0.9421354189284666,0.44380957379975866,5,French Polynesia; Northern Mariana Islands; Marshall Islands; Isle of Man; Liechtenstein
+26,37,166,242,0.9629135825907847,0.46360128376890997,2,Cote d'Ivoire; Rwanda
+27,6,164,243,0.9697950527071227,0.4702512221276055,2,Argentina; Romania
+28,20,82,244,0.9851244630350663,0.48523510383506385,2,"Bahamas, The; Hong Kong SAR, China"
+29,138,180,245,0.9854176830260218,0.48552400501018667,2,Malaysia; Slovak Republic
+30,70,130,246,0.9946228653792977,0.4946373221676622,2,Ghana; Myanmar
+31,85,199,247,1.0015173772672443,0.5015185284841299,2,Haiti; Tanzania
+32,113,211,248,1.0111582852035033,0.5112205388678447,2,Sri Lanka; Samoa
+33,189,229,249,1.023817062456216,0.5241006886882376,3,Togo; Lesotho; Namibia
+34,228,234,250,1.042785256964156,0.5437005460709006,4,St. Martin (French part); West Bank and Gaza; Kiribati; Tonga
+35,72,215,251,1.0472851787416633,0.5484031228059788,2,Guinea; Zambia
+36,151,197,252,1.0540580433590439,0.5555191793849479,2,Panama; Turkiye
+37,15,74,253,1.0577303159107676,0.5593967105983462,2,Benin; Guinea-Bissau
+38,30,213,254,1.0634487426096633,0.5654616140790368,2,"Botswana; Yemen, Rep."
+39,136,153,255,1.0696643596423965,0.572090921144589,2,Mauritius; Philippines
+40,109,123,256,1.0878038978321727,0.591658660069434,2,Liberia; Madagascar
+41,16,141,257,1.089893444419912,0.5939338600947498,2,Burkina Faso; Niger
+42,18,233,258,1.0964915404172453,0.6011468491032917,3,Bulgaria; North Macedonia; Viet Nam
+43,97,196,259,1.1568921120868623,0.6691996795044006,2,Jordan; Tunisia
+44,185,207,260,1.1686906144903415,0.6829188761989059,2,Seychelles; British Virgin Islands
+45,66,108,261,1.1840334136047626,0.7009675622662733,2,"Micronesia, Fed. Sts.; Lebanon"
+46,28,167,262,1.1881244496868884,0.7058198539718857,2,Brunei Darussalam; Saudi Arabia
+47,115,156,263,1.2019316816349788,0.722319883658944,2,Lithuania; Poland
+48,205,248,264,1.20636740191569,0.727661154202406,3,St. Vincent and the Grenadines; Sri Lanka; Samoa
+49,118,187,265,1.2065041141002686,0.7278260886704369,2,"Macao SAR, China; Turks and Caicos Islands"
+50,43,104,266,1.2090178724759182,0.7308621079830978,2,Cabo Verde; St. Kitts and Nevis
+51,129,238,267,1.2126442191890188,0.7352530011662726,3,Malta; Barbados; Puerto Rico (US)
+52,52,146,268,1.2204532985389183,0.7447531269572629,2,Dominica; Nepal
+53,34,227,269,1.2218289191366187,0.7464329538192791,3,Channel Islands; San Marino; Sint Maarten (Dutch part)
+54,84,159,270,1.222069693475949,0.7467271678561999,2,Croatia; Portugal
+55,128,247,271,1.222912779153668,0.7477578327086741,3,Mali; Haiti; Tanzania
+56,96,169,272,1.22900311170638,0.7552243242919825,2,Jamaica; Senegal
+57,14,50,273,1.2383811786325938,0.7667939717957262,2,Belgium; Germany
+58,216,251,274,1.2482920177813988,0.7791164808283779,3,Zimbabwe; Guinea; Zambia
+59,152,243,275,1.2691724822226162,0.8053993948155584,3,Peru; Argentina; Romania
+60,26,117,276,1.2698302313458028,0.8062344082198676,2,Brazil; Latvia
+61,21,176,277,1.2741274431135157,0.8117003706474927,2,Bosnia and Herzegovina; Serbia
+62,120,212,278,1.280734412155803,0.8201403172400352,2,Morocco; Kosovo
+63,58,253,279,1.2917855559953804,0.8343549613391469,3,Eritrea; Benin; Guinea-Bissau
+64,69,131,280,1.2940499835987713,0.8372826800259902,2,Georgia; Montenegro
+65,64,95,281,1.3164611671062196,0.8665350022493349,2,France; Italy
+66,178,186,282,1.3225469670107186,0.8745652399746255,2,Sao Tome and Principe; Syrian Arab Republic
+67,57,231,283,1.3367031570822197,0.8933876650767867,3,"Egypt, Arab Rep.; Dominican Republic; Mexico"
+68,208,236,284,1.3581499495726628,0.9222856427621133,6,Virgin Islands (U.S.); Maldives; Grenada; St. Lucia; American Samoa; Antigua and Barbuda
+69,250,261,285,1.3792016406927627,0.9510985828448044,6,"St. Martin (French part); West Bank and Gaza; Kiribati; Tonga; Micronesia, Fed. Sts.; Lebanon"
+70,12,92,286,1.3802666233793883,0.952567975807569,2,Azerbaijan; Iraq
+71,171,254,287,1.397773789114966,0.9768857827684048,3,"Solomon Islands; Botswana; Yemen, Rep."
+72,98,181,288,1.4160317057692662,1.002572895871909,2,Japan; Slovenia
+73,48,94,289,1.4614260263371357,1.0678830152277752,2,Cyprus; Israel
+74,7,277,290,1.490735580395424,1.111146285328441,3,Armenia; Bosnia and Herzegovina; Serbia
+75,252,275,291,1.5106125694950197,1.1409751675581727,5,Panama; Turkiye; Peru; Argentina; Romania
+76,259,260,292,1.5183217446752146,1.1526504601767937,4,Jordan; Tunisia; Seychelles; British Virgin Islands
+77,149,262,293,1.5231218391301635,1.1599500684176258,3,Oman; Brunei Darussalam; Saudi Arabia
+78,83,232,294,1.5240157136406607,1.161311947711826,3,Honduras; Cambodia; Pakistan
+79,158,274,295,1.5661498593295238,1.2264126909389437,4,"Korea, Dem. People's Rep.; Zimbabwe; Guinea; Zambia"
+80,35,223,296,1.5711089727965708,1.2341917022009479,3,Chile; Spain; Greece
+81,242,246,297,1.6039075054330643,1.2862596429922575,4,Cote d'Ivoire; Rwanda; Ghana; Myanmar
+82,73,135,298,1.6173575638552518,1.3079227446798976,2,"Gambia, The; Mauritania"
+83,87,190,299,1.6362244366170298,1.3386152034913583,2,Indonesia; Thailand
+84,91,192,300,1.6490482067762928,1.3596799941360533,2,"Iran, Islamic Rep.; Turkmenistan"
+85,241,264,301,1.672466732206186,1.398572485168219,8,French Polynesia; Northern Mariana Islands; Marshall Islands; Isle of Man; Liechtenstein; St. Vincent and the Grenadines; Sri Lanka; Samoa
+86,86,289,302,1.696975323641119,1.43986262452344,3,Hungary; Cyprus; Israel
+87,39,256,303,1.7175266805565104,1.4749489492117327,3,"Congo, Dem. Rep.; Liberia; Madagascar"
+88,44,276,304,1.7258301414372643,1.4892448385466839,3,Costa Rica; Brazil; Latvia
+89,45,81,305,1.733577542653885,1.5026455481969414,2,Cuba; Guyana
+90,173,230,306,1.7530682451602764,1.5366241360946655,4,El Salvador; Fiji; Belize; Guatemala
+91,100,143,307,1.7771477666356617,1.5791270922290601,2,Kenya; Nicaragua
+92,49,105,308,1.7887589191834041,1.5998292354790902,2,"Czechia; Korea, Rep."
+93,142,297,309,1.80106711318107,1.6219213730911965,5,Nigeria; Cote d'Ivoire; Rwanda; Ghana; Myanmar
+94,4,245,310,1.8186282010702846,1.6537042668640698,3,Andorra; Malaysia; Slovak Republic
+95,198,285,311,1.8292182060965583,1.6730196227575556,7,"Tuvalu; St. Martin (French part); West Bank and Gaza; Kiribati; Tonga; Micronesia, Fed. Sts.; Lebanon"
+96,3,280,312,1.8402771280308479,1.6933099539767327,3,Albania; Georgia; Montenegro
+97,36,263,313,1.8428552854006983,1.6980578014646448,3,China; Lithuania; Poland
+98,1,38,314,1.8556854786011878,1.7217842977456597,2,Afghanistan; Cameroon
+99,222,295,315,1.8824084813710447,1.7717308453688212,6,"Ethiopia; Uganda; Korea, Dem. People's Rep.; Zimbabwe; Guinea; Zambia"
+100,237,283,316,1.9030943348690497,1.8108840237053352,5,"India; Moldova; Egypt, Arab Rep.; Dominican Republic; Mexico"
+101,147,284,317,1.9198888700773529,1.8429866367234473,7,Nauru; Virgin Islands (U.S.); Maldives; Grenada; St. Lucia; American Samoa; Antigua and Barbuda
+102,22,214,318,1.9222702658103865,1.8475614874093669,2,Belarus; South Africa
+103,101,191,319,1.9526571211147874,1.9064349163201446,2,Kyrgyz Republic; Tajikistan
+104,265,269,320,1.9817885953090018,1.9637430182484132,5,"Macao SAR, China; Turks and Caicos Islands; Channel Islands; San Marino; Sint Maarten (Dutch part)"
+105,244,267,321,1.9947685786016474,1.9895508410882181,5,"Bahamas, The; Hong Kong SAR, China; Malta; Barbados; Puerto Rico (US)"
+106,235,287,322,2.016478684935095,2.0330931433987853,5,"Bangladesh; Comoros; Solomon Islands; Botswana; Yemen, Rep."
+107,55,193,323,2.0422885542311002,2.085471269371679,2,Algeria; Timor-Leste
+108,25,294,324,2.046855213478717,2.094808132472502,4,Bolivia; Honduras; Cambodia; Pakistan
+109,183,307,325,2.0575534434179326,2.1167630862604954,3,Eswatini; Kenya; Nicaragua
+110,78,148,326,2.075278278924352,2.1533899674876102,2,Greenland; New Zealand
+111,0,68,327,2.0906921100895017,2.1854967495952464,2,Aruba; United Kingdom
+112,240,314,328,2.1020171646517243,2.209238080245237,5,Suriname; Colombia; Ecuador; Afghanistan; Cameroon
+113,210,272,329,2.104638080033742,2.214750723964058,3,Vanuatu; Jamaica; Senegal
+114,75,286,330,2.1109616260309743,2.2280794932876673,3,Equatorial Guinea; Azerbaijan; Iraq
+115,80,302,331,2.125370486540783,2.2585998525293025,4,Guam; Hungary; Cyprus; Israel
+116,268,282,332,2.135563764937414,2.280316297056832,4,Dominica; Nepal; Sao Tome and Principe; Syrian Arab Republic
+117,99,165,333,2.147867044403807,2.306666420217973,2,Kazakhstan; Russian Federation
+118,271,303,334,2.1724395436313797,2.3597467853666583,6,"Mali; Haiti; Tanzania; Congo, Dem. Rep.; Liberia; Madagascar"
+119,19,106,335,2.18350108396098,2.383838491829388,2,Bahrain; Kuwait
+120,255,299,336,2.186490023141453,2.3903693106485555,4,Mauritius; Philippines; Indonesia; Thailand
+121,168,315,337,2.268989687474305,2.574157100932372,7,"Sudan; Ethiopia; Uganda; Korea, Dem. People's Rep.; Zimbabwe; Guinea; Zambia"
+122,257,279,338,2.287255869665448,2.6157697066595227,5,Burkina Faso; Niger; Eritrea; Benin; Guinea-Bissau
+123,281,288,339,2.295121690248201,2.6337917865238794,4,France; Italy; Japan; Slovenia
+124,40,67,340,2.383689426752297,2.840987641605347,2,"Congo, Rep.; Gabon"
+125,60,313,341,2.4013476026555147,2.8832351543896935,4,Estonia; China; Lithuania; Poland
+126,204,290,342,2.4539269279947056,3.010878683968766,4,Uzbekistan; Armenia; Bosnia and Herzegovina; Serbia
+127,278,316,343,2.4662763086046913,3.041259415192391,7,"Morocco; Kosovo; India; Moldova; Egypt, Arab Rep.; Dominican Republic; Mexico"
+128,116,203,344,2.4943005813300148,3.110767695011625,2,Luxembourg; United States
+129,266,292,345,2.4950743084138596,3.1126979022534496,6,Cabo Verde; St. Kitts and Nevis; Jordan; Tunisia; Seychelles; British Virgin Islands
+130,273,296,346,2.498753194268421,3.1218837629333187,5,Belgium; Germany; Chile; Spain; Greece
+131,202,270,347,2.5307803409617633,3.2024245670992695,3,Uruguay; Croatia; Portugal
+132,62,182,348,2.563636963056284,3.2861172391742235,2,Finland; Sweden
+133,311,317,349,2.5972320455093896,3.3728071491104434,14,"Tuvalu; St. Martin (French part); West Bank and Gaza; Kiribati; Tonga; Micronesia, Fed. Sts.; Lebanon; Nauru"
+134,11,33,350,2.6030710197086906,3.3879893668236214,2,Austria; Switzerland
+135,46,327,351,2.6704766349504228,3.5657227289080673,3,Curacao; Aruba; United Kingdom
+136,304,347,352,2.6971401844959453,3.6372825874114114,6,Costa Rica; Brazil; Latvia; Uruguay; Croatia; Portugal
+137,170,308,353,2.7113209334507262,3.675630602084059,3,"Singapore; Czechia; Korea, Rep."
+138,24,47,354,2.728525940222659,3.7224269032339734,2,Bermuda; Cayman Islands
+139,31,175,355,2.7504783379372384,3.782565543730996,2,"Central African Republic; Somalia, Fed. Rep."
+140,341,346,356,2.7548985760665876,3.7947330822068555,9,Estonia; China; Lithuania; Poland; Belgium; Germany; Chile; Spain
+141,53,65,357,2.812548830040824,3.9552154606820045,2,Denmark; Faroe Islands
+142,32,326,358,2.814449754022886,3.960563708959742,3,Canada; Greenland; New Zealand
+143,322,349,359,2.8300360169408694,4.00455192859127,19,"Bangladesh; Comoros; Solomon Islands; Botswana; Yemen, Rep.; Tuvalu; St. Martin (French part); West Bank and Gaza"
+144,298,329,360,2.86727108145297,4.110621727268242,5,"Gambia, The; Mauritania; Vanuatu; Jamaica; Senegal"
+145,5,293,361,2.902646160292822,4.212677365931331,4,United Arab Emirates; Oman; Brunei Darussalam; Saudi Arabia
+146,310,324,362,2.918648730826029,4.259255206976196,7,Andorra; Malaysia; Slovak Republic; Bolivia; Honduras; Cambodia; Pakistan
+147,301,332,363,2.9884315525023575,4.4653615719958255,12,French Polynesia; Northern Mariana Islands; Marshall Islands; Isle of Man; Liechtenstein; St. Vincent and the Grenadines; Sri Lanka; Samoa
+148,2,340,364,3.029481418215325,4.588878831655968,3,"Angola; Congo, Rep.; Gabon"
+149,10,144,365,3.046333772782676,4.640074727598165,2,Australia; Netherlands
+150,160,312,366,3.0783574314072917,4.73814223775025,4,Paraguay; Albania; Georgia; Montenegro
+151,134,337,367,3.1398716479908746,4.929396982928465,8,"Mozambique; Sudan; Ethiopia; Uganda; Korea, Dem. People's Rep.; Zimbabwe; Guinea; Zambia"
+152,258,342,368,3.154467451127005,4.975332450109852,7,Bulgaria; North Macedonia; Viet Nam; Uzbekistan; Armenia; Bosnia and Herzegovina; Serbia
+153,249,334,369,3.1943602562357767,5.101968723309348,9,"Togo; Lesotho; Namibia; Mali; Haiti; Tanzania; Congo, Dem. Rep.; Liberia"
+154,321,331,370,3.2303650848129815,5.21762929058939,9,"Bahamas, The; Hong Kong SAR, China; Malta; Barbados; Puerto Rico (US); Guam; Hungary; Cyprus"
+155,155,172,371,3.2651931187021965,5.330743051210088,2,Papua New Guinea; Sierra Leone
+156,140,339,372,3.469166041788632,6.017556512749703,5,New Caledonia; France; Italy; Japan; Slovenia
+157,291,362,373,3.5085012760908176,6.154790602165448,12,Panama; Turkiye; Peru; Argentina; Romania; Andorra; Malaysia; Slovak Republic
+158,306,325,374,3.538674830851061,6.261109779249392,7,El Salvador; Fiji; Belize; Guatemala; Eswatini; Kenya; Nicaragua
+159,110,323,375,3.609726095544628,6.515061242427933,3,Libya; Algeria; Timor-Leste
+160,90,357,376,3.6279235281716624,6.5809145631307615,3,Ireland; Denmark; Faroe Islands
+161,239,367,377,3.637722378842428,6.616512052765508,10,"Burundi; Malawi; Mozambique; Sudan; Ethiopia; Uganda; Korea, Dem. People's Rep.; Zimbabwe"
+162,300,333,378,3.6955431232982456,6.828519488078475,4,"Iran, Islamic Rep.; Turkmenistan; Kazakhstan; Russian Federation"
+163,107,319,379,3.7263242965894356,6.942746381676376,3,Lao PDR; Kyrgyz Republic; Tajikistan
+164,309,328,380,3.77257117266287,7.116146626403451,10,Nigeria; Cote d'Ivoire; Rwanda; Ghana; Myanmar; Suriname; Colombia; Ecuador
+165,343,345,381,3.778676403374922,7.139197680711218,13,"Morocco; Kosovo; India; Moldova; Egypt, Arab Rep.; Dominican Republic; Mexico; Cabo Verde"
+166,51,351,382,3.903713631718641,7.619490059232971,4,Djibouti; Curacao; Aruba; United Kingdom
+167,318,375,383,3.9159917284451407,7.66749560862538,5,Belarus; South Africa; Libya; Algeria; Timor-Leste
+168,320,354,384,3.9463354566546105,7.786781768224677,7,"Macao SAR, China; Turks and Caicos Islands; Channel Islands; San Marino; Sint Maarten (Dutch part); Bermuda; Cayman Islands"
+169,163,335,385,3.975965135725736,7.904149380253284,3,Qatar; Bahrain; Kuwait
+170,353,370,386,3.9810704712788976,7.924461048644392,12,"Singapore; Czechia; Korea, Rep.; Bahamas, The; Hong Kong SAR, China; Malta; Barbados; Puerto Rico (US)"
+171,195,361,387,4.031887743985981,8.128059390052181,5,Trinidad and Tobago; United Arab Emirates; Oman; Brunei Darussalam; Saudi Arabia
+172,363,373,388,4.191466393124537,8.784195262346206,24,French Polynesia; Northern Mariana Islands; Marshall Islands; Isle of Man; Liechtenstein; St. Vincent and the Grenadines; Sri Lanka; Samoa
+173,305,336,389,4.401709102876366,9.687521513172332,6,Cuba; Guyana; Mauritius; Philippines; Indonesia; Thailand
+174,344,365,390,4.620758515054293,10.675704627223377,4,Luxembourg; United States; Australia; Netherlands
+175,360,381,391,4.675188961477144,10.928695912758865,18,"Gambia, The; Mauritania; Vanuatu; Jamaica; Senegal; Morocco; Kosovo; India"
+176,201,378,392,4.708176516953829,11.083463057397745,5,"Ukraine; Iran, Islamic Rep.; Turkmenistan; Kazakhstan; Russian Federation"
+177,350,358,393,4.786863263839405,11.457029953347622,5,Austria; Switzerland; Canada; Greenland; New Zealand
+178,369,371,394,4.799979316729518,11.519900720515583,11,"Togo; Lesotho; Namibia; Mali; Haiti; Tanzania; Congo, Dem. Rep.; Liberia"
+179,352,366,395,5.136724156454723,13.192967529752744,10,Costa Rica; Brazil; Latvia; Uruguay; Croatia; Portugal; Paraguay; Albania
+180,338,355,396,5.282366077719556,13.951695689521141,7,"Burkina Faso; Niger; Eritrea; Benin; Guinea-Bissau; Central African Republic; Somalia, Fed. Rep."
+181,372,384,397,5.315263635119146,14.126013755409998,12,"New Caledonia; France; Italy; Japan; Slovenia; Macao SAR, China; Turks and Caicos Islands; Channel Islands"
+182,368,388,398,5.32028375584251,14.152709621340843,31,Bulgaria; North Macedonia; Viet Nam; Uzbekistan; Armenia; Bosnia and Herzegovina; Serbia; French Polynesia
+183,330,392,399,5.448629313548077,14.843780698227691,8,"Equatorial Guinea; Azerbaijan; Iraq; Ukraine; Iran, Islamic Rep.; Turkmenistan; Kazakhstan; Russian Federation"
+184,376,390,400,5.4592251022899365,14.901569358736284,7,Ireland; Denmark; Faroe Islands; Luxembourg; United States; Australia; Netherlands
+185,206,379,401,5.643037131582715,15.921934034210638,4,"Venezuela, RB; Lao PDR; Kyrgyz Republic; Tajikistan"
+186,177,188,402,5.8632808956882805,17.18903143087158,2,South Sudan; Chad
+187,374,389,403,5.979652338237258,17.878121043093156,13,El Salvador; Fiji; Belize; Guatemala; Eswatini; Kenya; Nicaragua; Cuba
+188,385,387,404,5.987231520168821,17.923470638051526,8,Qatar; Bahrain; Kuwait; Trinidad and Tobago; United Arab Emirates; Oman; Brunei Darussalam; Saudi Arabia
+189,348,400,405,6.266839928754992,19.636641346318935,9,Finland; Sweden; Ireland; Denmark; Faroe Islands; Luxembourg; United States; Australia
+190,359,383,406,6.564205225131542,21.54439511882212,24,"Bangladesh; Comoros; Solomon Islands; Botswana; Yemen, Rep.; Tuvalu; St. Martin (French part); West Bank and Gaza"
+191,377,394,407,6.703982852824671,22.471693045483608,21,"Burundi; Malawi; Mozambique; Sudan; Ethiopia; Uganda; Korea, Dem. People's Rep.; Zimbabwe"
+192,386,397,408,6.897979444455657,23.791060208066384,24,"Singapore; Czechia; Korea, Rep.; Bahamas, The; Hong Kong SAR, China; Malta; Barbados; Puerto Rico (US)"
+193,380,407,409,7.018447744259852,24.629304369453102,31,Nigeria; Cote d'Ivoire; Rwanda; Ghana; Myanmar; Suriname; Colombia; Ecuador
+194,382,391,410,7.200276508004689,25.9219908958621,22,"Djibouti; Curacao; Aruba; United Kingdom; Gambia, The; Mauritania; Vanuatu; Jamaica"
+195,132,404,411,7.294074337601657,26.601760221229526,9,Mongolia; Qatar; Bahrain; Kuwait; Trinidad and Tobago; United Arab Emirates; Oman; Brunei Darussalam
+196,393,395,412,7.445601063857798,27.71848760106019,15,Austria; Switzerland; Canada; Greenland; New Zealand; Costa Rica; Brazil; Latvia
+197,356,405,413,7.642529674579328,29.204129913412803,18,Estonia; China; Lithuania; Poland; Belgium; Germany; Chile; Spain
+198,364,402,414,8.33923256242153,34.771399865075786,5,"Angola; Congo, Rep.; Gabon; South Sudan; Chad"
+199,29,401,415,9.687458340702511,46.92342455142332,5,"Bhutan; Venezuela, RB; Lao PDR; Kyrgyz Republic; Tajikistan"
+200,396,406,416,10.166670287891804,51.68059237135101,31,"Burkina Faso; Niger; Eritrea; Benin; Guinea-Bissau; Central African Republic; Somalia, Fed. Rep.; Bangladesh"
+201,93,145,417,10.217747274524985,52.201179683031384,2,Iceland; Norway
+202,121,408,418,10.275162455722032,52.78948174573981,25,"Monaco; Singapore; Czechia; Korea, Rep.; Bahamas, The; Hong Kong SAR, China; Malta; Barbados"
+203,398,399,419,11.129118059088102,61.928634386560454,39,Bulgaria; North Macedonia; Viet Nam; Uzbekistan; Armenia; Bosnia and Herzegovina; Serbia; French Polynesia
+204,416,418,420,13.417523409171487,90.01496721783242,56,"Burkina Faso; Niger; Eritrea; Benin; Guinea-Bissau; Central African Republic; Somalia, Fed. Rep.; Bangladesh"
+205,412,419,421,13.764395901032621,94.72929726018182,54,Austria; Switzerland; Canada; Greenland; New Zealand; Costa Rica; Brazil; Latvia
+206,410,420,422,13.787378741988865,95.04590628752324,78,"Djibouti; Curacao; Aruba; United Kingdom; Gambia, The; Mauritania; Vanuatu; Jamaica"
+207,409,414,423,15.146164603724296,114.70315110155538,36,Nigeria; Cote d'Ivoire; Rwanda; Ghana; Myanmar; Suriname; Colombia; Ecuador
+208,154,411,424,16.702882258023937,139.49313786270542,10,Palau; Mongolia; Qatar; Bahrain; Kuwait; Trinidad and Tobago; United Arab Emirates; Oman
+209,403,421,425,17.046641108469146,145.2939865404751,67,El Salvador; Fiji; Belize; Guatemala; Eswatini; Kenya; Nicaragua; Cuba
+210,423,425,426,18.15088822836671,164.7273717393306,103,Nigeria; Cote d'Ivoire; Rwanda; Ghana; Myanmar; Suriname; Colombia; Ecuador
+211,71,424,427,18.830412646344353,177.29222021580264,11,Gibraltar; Palau; Mongolia; Qatar; Bahrain; Kuwait; Trinidad and Tobago; United Arab Emirates
+212,415,426,428,20.615761692794155,212.50481508703945,108,"Bhutan; Venezuela, RB; Lao PDR; Kyrgyz Republic; Tajikistan; Nigeria; Cote d'Ivoire; Rwanda"
+213,413,422,429,21.621171572182334,233.73753007687273,96,Estonia; China; Lithuania; Poland; Belgium; Germany; Chile; Spain
+214,427,429,430,23.23419712559419,269.91395803548465,107,Gibraltar; Palau; Mongolia; Qatar; Bahrain; Kuwait; Trinidad and Tobago; United Arab Emirates
+215,417,428,431,28.023604224374086,392.6611968621786,110,"Iceland; Norway; Bhutan; Venezuela, RB; Lao PDR; Kyrgyz Republic; Tajikistan; Nigeria"
+216,430,431,432,29.65922431341402,439.8347934367046,217,Gibraltar; Palau; Mongolia; Qatar; Bahrain; Kuwait; Trinidad and Tobago; United Arab Emirates

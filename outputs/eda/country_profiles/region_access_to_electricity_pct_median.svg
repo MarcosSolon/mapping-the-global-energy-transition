@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="316" viewBox="0 0 1000 316" role="img">
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#222}.small{font-size:11px}.label{font-size:12px}.title{font-size:18px;font-weight:700}.subtitle{font-size:12px;fill:#555}.axis{stroke:#333;stroke-width:1}.grid{stroke:#ddd;stroke-width:1}.note{font-size:10px;fill:#666}</style>
+<text x="30" y="36" class="title">2023 Median access_to_electricity_pct by Region</text>
+<text x="250" y="88" text-anchor="end" class="label">Sub-Saharan Africa</text>
+<rect x="260.0" y="75" width="369.9" height="18" fill="#4c78a8"/>
+<text x="635.9" y="88" class="small">56.05</text>
+<text x="250" y="116" text-anchor="end" class="label">South Asia</text>
+<rect x="260.0" y="103" width="658.4" height="18" fill="#4c78a8"/>
+<text x="924.4" y="116" class="small">99.75</text>
+<text x="250" y="144" text-anchor="end" class="label">East Asia &amp; Pacific</text>
+<rect x="260.0" y="131" width="660.0" height="18" fill="#4c78a8"/>
+<text x="926.0" y="144" class="small">100.00</text>
+<text x="250" y="172" text-anchor="end" class="label">Europe &amp; Central Asia</text>
+<rect x="260.0" y="159" width="660.0" height="18" fill="#4c78a8"/>
+<text x="926.0" y="172" class="small">100.00</text>
+<text x="250" y="200" text-anchor="end" class="label">Latin America &amp; Caribbean</text>
+<rect x="260.0" y="187" width="660.0" height="18" fill="#4c78a8"/>
+<text x="926.0" y="200" class="small">100.00</text>
+<text x="250" y="228" text-anchor="end" class="label">Middle East, North Africa, Afghanistan &amp; Pakistan</text>
+<rect x="260.0" y="215" width="660.0" height="18" fill="#4c78a8"/>
+<text x="926.0" y="228" class="small">100.00</text>
+<text x="250" y="256" text-anchor="end" class="label">North America</text>
+<rect x="260.0" y="243" width="660.0" height="18" fill="#4c78a8"/>
+<text x="926.0" y="256" class="small">100.00</text>
+</svg>

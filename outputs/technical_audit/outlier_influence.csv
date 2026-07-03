@@ -1,0 +1,4 @@
+test,description,ari_vs_baseline,clusters,noise_count,assigned_count,wcss,silhouette_score,davies_bouldin_index,calinski_harabasz_index,min_cluster_size,max_cluster_size,cluster_size_ratio_min_to_max,negative_silhouette_count
+Baseline,Final StandardScaler K=3 solution,1.0,3,0,217,2807.431981903579,0.16931890644112352,1.797583962949162,33.59931016827629,23,103,0.22330097087378642,13
+Winsorized scaled features,"All scaled feature values clipped to [-3, 3]",0.8685775264661848,3,0,217,1694.5905138941957,0.19969570256107794,1.6277436490886033,48.37019639216875,32,97,0.32989690721649484,3
+Top 5 outlier countries removed for stress test,Temporary audit-only removal based on IQR count and centroid distance,0.8303012512307598,3,0,212,2263.3571946509837,0.185855207008253,1.7904151952573029,33.40439152110749,34,90,0.37777777777777777,1

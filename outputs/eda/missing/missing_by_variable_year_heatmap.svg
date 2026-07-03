@@ -1,0 +1,368 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="550" height="958" viewBox="0 0 550 958" role="img">
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#222}.small{font-size:11px}.label{font-size:12px}.title{font-size:18px;font-weight:700}.subtitle{font-size:12px;fill:#555}.axis{stroke:#333;stroke-width:1}.grid{stroke:#ddd;stroke-width:1}.note{font-size:10px;fill:#666}</style>
+<text x="30" y="36" class="title">Missing Values by Variable and Year</text>
+<text x="30" y="58" class="subtitle">Cell color represents missing percentage.</text>
+<text x="204.0" y="91" text-anchor="middle" transform="rotate(-50 204.0,91)" class="small">2015</text>
+<text x="232.0" y="91" text-anchor="middle" transform="rotate(-50 232.0,91)" class="small">2016</text>
+<text x="260.0" y="91" text-anchor="middle" transform="rotate(-50 260.0,91)" class="small">2017</text>
+<text x="288.0" y="91" text-anchor="middle" transform="rotate(-50 288.0,91)" class="small">2018</text>
+<text x="316.0" y="91" text-anchor="middle" transform="rotate(-50 316.0,91)" class="small">2019</text>
+<text x="344.0" y="91" text-anchor="middle" transform="rotate(-50 344.0,91)" class="small">2020</text>
+<text x="372.0" y="91" text-anchor="middle" transform="rotate(-50 372.0,91)" class="small">2021</text>
+<text x="400.0" y="91" text-anchor="middle" transform="rotate(-50 400.0,91)" class="small">2022</text>
+<text x="428.0" y="91" text-anchor="middle" transform="rotate(-50 428.0,91)" class="small">2023</text>
+<text x="456.0" y="91" text-anchor="middle" transform="rotate(-50 456.0,91)" class="small">2024</text>
+<text x="182" y="121.3" text-anchor="end" class="small">iso3</text>
+<rect x="190.0" y="105.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="218.0" y="105.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="246.0" y="105.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="274.0" y="105.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="302.0" y="105.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="330.0" y="105.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="358.0" y="105.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="386.0" y="105.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="414.0" y="105.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="442.0" y="105.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<text x="182" y="145.3" text-anchor="end" class="small">iso2</text>
+<rect x="190.0" y="129.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="218.0" y="129.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="246.0" y="129.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="274.0" y="129.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="302.0" y="129.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="330.0" y="129.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="358.0" y="129.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="386.0" y="129.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="414.0" y="129.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="442.0" y="129.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<text x="182" y="169.3" text-anchor="end" class="small">country_name</text>
+<rect x="190.0" y="153.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="218.0" y="153.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="246.0" y="153.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="274.0" y="153.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="302.0" y="153.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="330.0" y="153.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="358.0" y="153.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="386.0" y="153.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="414.0" y="153.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="442.0" y="153.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<text x="182" y="193.3" text-anchor="end" class="small">region</text>
+<rect x="190.0" y="177.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="218.0" y="177.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="246.0" y="177.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="274.0" y="177.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="302.0" y="177.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="330.0" y="177.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="358.0" y="177.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="386.0" y="177.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="414.0" y="177.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="442.0" y="177.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<text x="182" y="217.3" text-anchor="end" class="small">income_group</text>
+<rect x="190.0" y="201.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="218.0" y="201.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="246.0" y="201.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="274.0" y="201.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="302.0" y="201.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="330.0" y="201.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="358.0" y="201.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="386.0" y="201.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="414.0" y="201.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="442.0" y="201.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<text x="182" y="241.3" text-anchor="end" class="small">lending_type</text>
+<rect x="190.0" y="225.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="218.0" y="225.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="246.0" y="225.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="274.0" y="225.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="302.0" y="225.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="330.0" y="225.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="358.0" y="225.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="386.0" y="225.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="414.0" y="225.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="442.0" y="225.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<text x="182" y="265.3" text-anchor="end" class="small">longitude</text>
+<rect x="190.0" y="249.0" width="28.0" height="24.0" fill="rgb(231,243,254)" stroke="#fff" stroke-width="0.5"/>
+<rect x="218.0" y="249.0" width="28.0" height="24.0" fill="rgb(231,243,254)" stroke="#fff" stroke-width="0.5"/>
+<rect x="246.0" y="249.0" width="28.0" height="24.0" fill="rgb(231,243,254)" stroke="#fff" stroke-width="0.5"/>
+<rect x="274.0" y="249.0" width="28.0" height="24.0" fill="rgb(231,243,254)" stroke="#fff" stroke-width="0.5"/>
+<rect x="302.0" y="249.0" width="28.0" height="24.0" fill="rgb(231,243,254)" stroke="#fff" stroke-width="0.5"/>
+<rect x="330.0" y="249.0" width="28.0" height="24.0" fill="rgb(231,243,254)" stroke="#fff" stroke-width="0.5"/>
+<rect x="358.0" y="249.0" width="28.0" height="24.0" fill="rgb(231,243,254)" stroke="#fff" stroke-width="0.5"/>
+<rect x="386.0" y="249.0" width="28.0" height="24.0" fill="rgb(231,243,254)" stroke="#fff" stroke-width="0.5"/>
+<rect x="414.0" y="249.0" width="28.0" height="24.0" fill="rgb(231,243,254)" stroke="#fff" stroke-width="0.5"/>
+<rect x="442.0" y="249.0" width="28.0" height="24.0" fill="rgb(231,243,254)" stroke="#fff" stroke-width="0.5"/>
+<text x="182" y="289.3" text-anchor="end" class="small">latitude</text>
+<rect x="190.0" y="273.0" width="28.0" height="24.0" fill="rgb(231,243,254)" stroke="#fff" stroke-width="0.5"/>
+<rect x="218.0" y="273.0" width="28.0" height="24.0" fill="rgb(231,243,254)" stroke="#fff" stroke-width="0.5"/>
+<rect x="246.0" y="273.0" width="28.0" height="24.0" fill="rgb(231,243,254)" stroke="#fff" stroke-width="0.5"/>
+<rect x="274.0" y="273.0" width="28.0" height="24.0" fill="rgb(231,243,254)" stroke="#fff" stroke-width="0.5"/>
+<rect x="302.0" y="273.0" width="28.0" height="24.0" fill="rgb(231,243,254)" stroke="#fff" stroke-width="0.5"/>
+<rect x="330.0" y="273.0" width="28.0" height="24.0" fill="rgb(231,243,254)" stroke="#fff" stroke-width="0.5"/>
+<rect x="358.0" y="273.0" width="28.0" height="24.0" fill="rgb(231,243,254)" stroke="#fff" stroke-width="0.5"/>
+<rect x="386.0" y="273.0" width="28.0" height="24.0" fill="rgb(231,243,254)" stroke="#fff" stroke-width="0.5"/>
+<rect x="414.0" y="273.0" width="28.0" height="24.0" fill="rgb(231,243,254)" stroke="#fff" stroke-width="0.5"/>
+<rect x="442.0" y="273.0" width="28.0" height="24.0" fill="rgb(231,243,254)" stroke="#fff" stroke-width="0.5"/>
+<text x="182" y="313.3" text-anchor="end" class="small">is_analytical_anchor_year</text>
+<rect x="190.0" y="297.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="218.0" y="297.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="246.0" y="297.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="274.0" y="297.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="302.0" y="297.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="330.0" y="297.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="358.0" y="297.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="386.0" y="297.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="414.0" y="297.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="442.0" y="297.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<text x="182" y="337.3" text-anchor="end" class="small">access_to_electricity_pct</text>
+<rect x="190.0" y="321.0" width="28.0" height="24.0" fill="rgb(234,244,254)" stroke="#fff" stroke-width="0.5"/>
+<rect x="218.0" y="321.0" width="28.0" height="24.0" fill="rgb(234,244,254)" stroke="#fff" stroke-width="0.5"/>
+<rect x="246.0" y="321.0" width="28.0" height="24.0" fill="rgb(234,244,254)" stroke="#fff" stroke-width="0.5"/>
+<rect x="274.0" y="321.0" width="28.0" height="24.0" fill="rgb(234,244,254)" stroke="#fff" stroke-width="0.5"/>
+<rect x="302.0" y="321.0" width="28.0" height="24.0" fill="rgb(234,244,254)" stroke="#fff" stroke-width="0.5"/>
+<rect x="330.0" y="321.0" width="28.0" height="24.0" fill="rgb(234,244,254)" stroke="#fff" stroke-width="0.5"/>
+<rect x="358.0" y="321.0" width="28.0" height="24.0" fill="rgb(234,244,254)" stroke="#fff" stroke-width="0.5"/>
+<rect x="386.0" y="321.0" width="28.0" height="24.0" fill="rgb(234,244,254)" stroke="#fff" stroke-width="0.5"/>
+<rect x="414.0" y="321.0" width="28.0" height="24.0" fill="rgb(234,244,254)" stroke="#fff" stroke-width="0.5"/>
+<rect x="442.0" y="321.0" width="28.0" height="24.0" fill="rgb(86,175,235)" stroke="#fff" stroke-width="0.5"/>
+<text x="182" y="361.3" text-anchor="end" class="small">bioenergy_capacity_gw</text>
+<rect x="190.0" y="345.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="218.0" y="345.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="246.0" y="345.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="274.0" y="345.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="302.0" y="345.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="330.0" y="345.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="358.0" y="345.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="386.0" y="345.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="414.0" y="345.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="442.0" y="345.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<text x="182" y="385.3" text-anchor="end" class="small">bioenergy_generation_gwh</text>
+<rect x="190.0" y="369.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="218.0" y="369.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="246.0" y="369.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="274.0" y="369.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="302.0" y="369.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="330.0" y="369.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="358.0" y="369.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="386.0" y="369.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="414.0" y="369.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="442.0" y="369.0" width="28.0" height="24.0" fill="rgb(86,175,235)" stroke="#fff" stroke-width="0.5"/>
+<text x="182" y="409.3" text-anchor="end" class="small">electricity_net_consumption_twh</text>
+<rect x="190.0" y="393.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="218.0" y="393.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="246.0" y="393.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="274.0" y="393.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="302.0" y="393.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="330.0" y="393.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="358.0" y="393.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="386.0" y="393.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="414.0" y="393.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="442.0" y="393.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<text x="182" y="433.3" text-anchor="end" class="small">electricity_net_generation_twh</text>
+<rect x="190.0" y="417.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="218.0" y="417.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="246.0" y="417.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="274.0" y="417.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="302.0" y="417.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="330.0" y="417.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="358.0" y="417.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="386.0" y="417.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="414.0" y="417.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="442.0" y="417.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<text x="182" y="457.3" text-anchor="end" class="small">gdp_constant_2015_usd</text>
+<rect x="190.0" y="441.0" width="28.0" height="24.0" fill="rgb(232,243,254)" stroke="#fff" stroke-width="0.5"/>
+<rect x="218.0" y="441.0" width="28.0" height="24.0" fill="rgb(230,242,254)" stroke="#fff" stroke-width="0.5"/>
+<rect x="246.0" y="441.0" width="28.0" height="24.0" fill="rgb(230,242,254)" stroke="#fff" stroke-width="0.5"/>
+<rect x="274.0" y="441.0" width="28.0" height="24.0" fill="rgb(230,242,254)" stroke="#fff" stroke-width="0.5"/>
+<rect x="302.0" y="441.0" width="28.0" height="24.0" fill="rgb(229,242,254)" stroke="#fff" stroke-width="0.5"/>
+<rect x="330.0" y="441.0" width="28.0" height="24.0" fill="rgb(229,242,254)" stroke="#fff" stroke-width="0.5"/>
+<rect x="358.0" y="441.0" width="28.0" height="24.0" fill="rgb(229,242,254)" stroke="#fff" stroke-width="0.5"/>
+<rect x="386.0" y="441.0" width="28.0" height="24.0" fill="rgb(229,242,254)" stroke="#fff" stroke-width="0.5"/>
+<rect x="414.0" y="441.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="442.0" y="441.0" width="28.0" height="24.0" fill="rgb(218,236,252)" stroke="#fff" stroke-width="0.5"/>
+<text x="182" y="481.3" text-anchor="end" class="small">gdp_per_capita_constant_2015_usd</text>
+<rect x="190.0" y="465.0" width="28.0" height="24.0" fill="rgb(232,243,254)" stroke="#fff" stroke-width="0.5"/>
+<rect x="218.0" y="465.0" width="28.0" height="24.0" fill="rgb(230,242,254)" stroke="#fff" stroke-width="0.5"/>
+<rect x="246.0" y="465.0" width="28.0" height="24.0" fill="rgb(230,242,254)" stroke="#fff" stroke-width="0.5"/>
+<rect x="274.0" y="465.0" width="28.0" height="24.0" fill="rgb(230,242,254)" stroke="#fff" stroke-width="0.5"/>
+<rect x="302.0" y="465.0" width="28.0" height="24.0" fill="rgb(229,242,254)" stroke="#fff" stroke-width="0.5"/>
+<rect x="330.0" y="465.0" width="28.0" height="24.0" fill="rgb(229,242,254)" stroke="#fff" stroke-width="0.5"/>
+<rect x="358.0" y="465.0" width="28.0" height="24.0" fill="rgb(229,242,254)" stroke="#fff" stroke-width="0.5"/>
+<rect x="386.0" y="465.0" width="28.0" height="24.0" fill="rgb(229,242,254)" stroke="#fff" stroke-width="0.5"/>
+<rect x="414.0" y="465.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="442.0" y="465.0" width="28.0" height="24.0" fill="rgb(218,236,252)" stroke="#fff" stroke-width="0.5"/>
+<text x="182" y="505.3" text-anchor="end" class="small">geothermal_capacity_gw</text>
+<rect x="190.0" y="489.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="218.0" y="489.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="246.0" y="489.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="274.0" y="489.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="302.0" y="489.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="330.0" y="489.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="358.0" y="489.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="386.0" y="489.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="414.0" y="489.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="442.0" y="489.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<text x="182" y="529.3" text-anchor="end" class="small">geothermal_generation_gwh</text>
+<rect x="190.0" y="513.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="218.0" y="513.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="246.0" y="513.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="274.0" y="513.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="302.0" y="513.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="330.0" y="513.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="358.0" y="513.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="386.0" y="513.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="414.0" y="513.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="442.0" y="513.0" width="28.0" height="24.0" fill="rgb(86,175,235)" stroke="#fff" stroke-width="0.5"/>
+<text x="182" y="553.3" text-anchor="end" class="small">ghg_per_capita_t_co2eq_per_capita</text>
+<rect x="190.0" y="537.0" width="28.0" height="24.0" fill="rgb(221,238,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="218.0" y="537.0" width="28.0" height="24.0" fill="rgb(221,238,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="246.0" y="537.0" width="28.0" height="24.0" fill="rgb(221,238,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="274.0" y="537.0" width="28.0" height="24.0" fill="rgb(221,238,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="302.0" y="537.0" width="28.0" height="24.0" fill="rgb(221,238,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="330.0" y="537.0" width="28.0" height="24.0" fill="rgb(221,238,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="358.0" y="537.0" width="28.0" height="24.0" fill="rgb(221,238,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="386.0" y="537.0" width="28.0" height="24.0" fill="rgb(221,238,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="414.0" y="537.0" width="28.0" height="24.0" fill="rgb(221,238,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="442.0" y="537.0" width="28.0" height="24.0" fill="rgb(221,238,253)" stroke="#fff" stroke-width="0.5"/>
+<text x="182" y="577.3" text-anchor="end" class="small">ghg_per_gdp_t_co2eq_per_kusd</text>
+<rect x="190.0" y="561.0" width="28.0" height="24.0" fill="rgb(220,237,252)" stroke="#fff" stroke-width="0.5"/>
+<rect x="218.0" y="561.0" width="28.0" height="24.0" fill="rgb(220,237,252)" stroke="#fff" stroke-width="0.5"/>
+<rect x="246.0" y="561.0" width="28.0" height="24.0" fill="rgb(220,237,252)" stroke="#fff" stroke-width="0.5"/>
+<rect x="274.0" y="561.0" width="28.0" height="24.0" fill="rgb(220,237,252)" stroke="#fff" stroke-width="0.5"/>
+<rect x="302.0" y="561.0" width="28.0" height="24.0" fill="rgb(220,237,252)" stroke="#fff" stroke-width="0.5"/>
+<rect x="330.0" y="561.0" width="28.0" height="24.0" fill="rgb(220,237,252)" stroke="#fff" stroke-width="0.5"/>
+<rect x="358.0" y="561.0" width="28.0" height="24.0" fill="rgb(220,237,252)" stroke="#fff" stroke-width="0.5"/>
+<rect x="386.0" y="561.0" width="28.0" height="24.0" fill="rgb(220,237,252)" stroke="#fff" stroke-width="0.5"/>
+<rect x="414.0" y="561.0" width="28.0" height="24.0" fill="rgb(220,237,252)" stroke="#fff" stroke-width="0.5"/>
+<rect x="442.0" y="561.0" width="28.0" height="24.0" fill="rgb(220,237,252)" stroke="#fff" stroke-width="0.5"/>
+<text x="182" y="601.3" text-anchor="end" class="small">ghg_total_mt_co2eq</text>
+<rect x="190.0" y="585.0" width="28.0" height="24.0" fill="rgb(221,238,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="218.0" y="585.0" width="28.0" height="24.0" fill="rgb(221,238,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="246.0" y="585.0" width="28.0" height="24.0" fill="rgb(221,238,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="274.0" y="585.0" width="28.0" height="24.0" fill="rgb(221,238,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="302.0" y="585.0" width="28.0" height="24.0" fill="rgb(221,238,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="330.0" y="585.0" width="28.0" height="24.0" fill="rgb(221,238,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="358.0" y="585.0" width="28.0" height="24.0" fill="rgb(221,238,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="386.0" y="585.0" width="28.0" height="24.0" fill="rgb(221,238,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="414.0" y="585.0" width="28.0" height="24.0" fill="rgb(221,238,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="442.0" y="585.0" width="28.0" height="24.0" fill="rgb(221,238,253)" stroke="#fff" stroke-width="0.5"/>
+<text x="182" y="625.3" text-anchor="end" class="small">hydropower_capacity_gw</text>
+<rect x="190.0" y="609.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="218.0" y="609.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="246.0" y="609.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="274.0" y="609.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="302.0" y="609.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="330.0" y="609.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="358.0" y="609.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="386.0" y="609.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="414.0" y="609.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="442.0" y="609.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<text x="182" y="649.3" text-anchor="end" class="small">hydropower_generation_gwh</text>
+<rect x="190.0" y="633.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="218.0" y="633.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="246.0" y="633.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="274.0" y="633.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="302.0" y="633.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="330.0" y="633.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="358.0" y="633.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="386.0" y="633.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="414.0" y="633.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="442.0" y="633.0" width="28.0" height="24.0" fill="rgb(86,175,235)" stroke="#fff" stroke-width="0.5"/>
+<text x="182" y="673.3" text-anchor="end" class="small">population</text>
+<rect x="190.0" y="657.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="218.0" y="657.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="246.0" y="657.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="274.0" y="657.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="302.0" y="657.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="330.0" y="657.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="358.0" y="657.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="386.0" y="657.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="414.0" y="657.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<rect x="442.0" y="657.0" width="28.0" height="24.0" fill="rgb(236,245,255)" stroke="#fff" stroke-width="0.5"/>
+<text x="182" y="697.3" text-anchor="end" class="small">renewable_capacity_gw</text>
+<rect x="190.0" y="681.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="218.0" y="681.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="246.0" y="681.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="274.0" y="681.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="302.0" y="681.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="330.0" y="681.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="358.0" y="681.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="386.0" y="681.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="414.0" y="681.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="442.0" y="681.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<text x="182" y="721.3" text-anchor="end" class="small">renewable_generation_gwh</text>
+<rect x="190.0" y="705.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="218.0" y="705.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="246.0" y="705.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="274.0" y="705.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="302.0" y="705.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="330.0" y="705.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="358.0" y="705.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="386.0" y="705.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="414.0" y="705.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="442.0" y="705.0" width="28.0" height="24.0" fill="rgb(86,175,235)" stroke="#fff" stroke-width="0.5"/>
+<text x="182" y="745.3" text-anchor="end" class="small">solar_capacity_gw</text>
+<rect x="190.0" y="729.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="218.0" y="729.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="246.0" y="729.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="274.0" y="729.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="302.0" y="729.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="330.0" y="729.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="358.0" y="729.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="386.0" y="729.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="414.0" y="729.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="442.0" y="729.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<text x="182" y="769.3" text-anchor="end" class="small">solar_generation_gwh</text>
+<rect x="190.0" y="753.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="218.0" y="753.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="246.0" y="753.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="274.0" y="753.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="302.0" y="753.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="330.0" y="753.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="358.0" y="753.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="386.0" y="753.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="414.0" y="753.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="442.0" y="753.0" width="28.0" height="24.0" fill="rgb(86,175,235)" stroke="#fff" stroke-width="0.5"/>
+<text x="182" y="793.3" text-anchor="end" class="small">total_energy_consumption_pj</text>
+<rect x="190.0" y="777.0" width="28.0" height="24.0" fill="rgb(227,241,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="218.0" y="777.0" width="28.0" height="24.0" fill="rgb(227,241,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="246.0" y="777.0" width="28.0" height="24.0" fill="rgb(227,241,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="274.0" y="777.0" width="28.0" height="24.0" fill="rgb(227,241,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="302.0" y="777.0" width="28.0" height="24.0" fill="rgb(227,241,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="330.0" y="777.0" width="28.0" height="24.0" fill="rgb(227,241,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="358.0" y="777.0" width="28.0" height="24.0" fill="rgb(227,241,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="386.0" y="777.0" width="28.0" height="24.0" fill="rgb(227,241,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="414.0" y="777.0" width="28.0" height="24.0" fill="rgb(227,241,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="442.0" y="777.0" width="28.0" height="24.0" fill="rgb(227,241,253)" stroke="#fff" stroke-width="0.5"/>
+<text x="182" y="817.3" text-anchor="end" class="small">total_energy_production_pj</text>
+<rect x="190.0" y="801.0" width="28.0" height="24.0" fill="rgb(227,241,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="218.0" y="801.0" width="28.0" height="24.0" fill="rgb(227,241,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="246.0" y="801.0" width="28.0" height="24.0" fill="rgb(227,241,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="274.0" y="801.0" width="28.0" height="24.0" fill="rgb(227,241,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="302.0" y="801.0" width="28.0" height="24.0" fill="rgb(227,241,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="330.0" y="801.0" width="28.0" height="24.0" fill="rgb(227,241,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="358.0" y="801.0" width="28.0" height="24.0" fill="rgb(227,241,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="386.0" y="801.0" width="28.0" height="24.0" fill="rgb(227,241,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="414.0" y="801.0" width="28.0" height="24.0" fill="rgb(227,241,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="442.0" y="801.0" width="28.0" height="24.0" fill="rgb(227,241,253)" stroke="#fff" stroke-width="0.5"/>
+<text x="182" y="841.3" text-anchor="end" class="small">wind_capacity_gw</text>
+<rect x="190.0" y="825.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="218.0" y="825.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="246.0" y="825.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="274.0" y="825.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="302.0" y="825.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="330.0" y="825.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="358.0" y="825.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="386.0" y="825.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="414.0" y="825.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="442.0" y="825.0" width="28.0" height="24.0" fill="rgb(225,240,253)" stroke="#fff" stroke-width="0.5"/>
+<text x="182" y="865.3" text-anchor="end" class="small">wind_generation_gwh</text>
+<rect x="190.0" y="849.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="218.0" y="849.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="246.0" y="849.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="274.0" y="849.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="302.0" y="849.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="330.0" y="849.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="358.0" y="849.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="386.0" y="849.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="414.0" y="849.0" width="28.0" height="24.0" fill="rgb(227,240,253)" stroke="#fff" stroke-width="0.5"/>
+<rect x="442.0" y="849.0" width="28.0" height="24.0" fill="rgb(86,175,235)" stroke="#fff" stroke-width="0.5"/>
+<text x="190" y="926" class="note">Scale: 0 to 100</text>
+</svg>

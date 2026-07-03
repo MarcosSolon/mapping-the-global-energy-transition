@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560" role="img">
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#222}.title{font-size:20px;font-weight:700}.subtitle{font-size:12px;fill:#555}.label{font-size:12px}.small{font-size:10px;fill:#555}.axis{stroke:#333;stroke-width:1}.grid{stroke:#ddd;stroke-width:1}</style>
+<text x="40" y="35" class="title">Elbow Curve</text>
+<text x="40" y="56" class="subtitle">Within-cluster sum of squares by K.</text>
+<text x="850" y="56" text-anchor="end" class="subtitle">Lower is better</text>
+<line x1="80" y1="460.0" x2="850" y2="460.0" class="grid"/>
+<text x="70" y="464.0" text-anchor="end" class="small">1,525.78</text>
+<line x1="80" y1="365.0" x2="850" y2="365.0" class="grid"/>
+<text x="70" y="369.0" text-anchor="end" class="small">1,987.28</text>
+<line x1="80" y1="270.0" x2="850" y2="270.0" class="grid"/>
+<text x="70" y="274.0" text-anchor="end" class="small">2,448.78</text>
+<line x1="80" y1="175.0" x2="850" y2="175.0" class="grid"/>
+<text x="70" y="179.0" text-anchor="end" class="small">2,910.28</text>
+<line x1="80" y1="80.0" x2="850" y2="80.0" class="grid"/>
+<text x="70" y="84.0" text-anchor="end" class="small">3,371.78</text>
+<line x1="80" y1="460" x2="850" y2="460" class="axis"/>
+<line x1="80" y1="80" x2="80" y2="460" class="axis"/>
+<polyline points="80.0,116.8 208.3,196.2 336.7,255.5 465.0,311.8 593.3,352.2 721.7,389.4 850.0,423.2" fill="none" stroke="#2F5D8C" stroke-width="3"/>
+<circle cx="80.0" cy="116.8" r="5" fill="#2F5D8C"/>
+<text x="80.0" y="488" text-anchor="middle" class="small">2</text>
+<circle cx="208.3" cy="196.2" r="5" fill="#2F5D8C"/>
+<text x="208.3" y="488" text-anchor="middle" class="small">3</text>
+<circle cx="336.7" cy="255.5" r="5" fill="#2F5D8C"/>
+<text x="336.7" y="488" text-anchor="middle" class="small">4</text>
+<circle cx="465.0" cy="311.8" r="5" fill="#2F5D8C"/>
+<text x="465.0" y="488" text-anchor="middle" class="small">5</text>
+<circle cx="593.3" cy="352.2" r="5" fill="#2F5D8C"/>
+<text x="593.3" y="488" text-anchor="middle" class="small">6</text>
+<circle cx="721.7" cy="389.4" r="5" fill="#2F5D8C"/>
+<text x="721.7" y="488" text-anchor="middle" class="small">7</text>
+<circle cx="850.0" cy="423.2" r="5" fill="#2F5D8C"/>
+<text x="850.0" y="488" text-anchor="middle" class="small">8</text>
+<text x="465.0" y="525" text-anchor="middle" class="label">Number of clusters (K)</text>
+<text x="24" y="270.0" transform="rotate(-90 24 270.0)" text-anchor="middle" class="label">wcss</text>
+</svg>

@@ -1,0 +1,218 @@
+iso3,iso2,country_name,region,income_group,lending_type,year,cluster_id,hierarchical_cluster_id,silhouette_score,cluster_name
+ABW,AW,Aruba,Latin America & Caribbean,High income,Not classified,2023,3,3,0.17525949897977755,Solar-Leaning Low-Renewable-Share Systems
+AFG,AF,Afghanistan,"Middle East, North Africa, Afghanistan & Pakistan",Low income,IDA,2023,2,2,0.34168311721085093,Hydro-Renewable Electricity Systems
+AGO,AO,Angola,Sub-Saharan Africa,Lower middle income,IBRD,2023,2,2,0.22067701821878563,Hydro-Renewable Electricity Systems
+ALB,AL,Albania,Europe & Central Asia,Upper middle income,IBRD,2023,2,2,0.2813243952588486,Hydro-Renewable Electricity Systems
+AND,AD,Andorra,Europe & Central Asia,High income,Not classified,2023,2,2,0.1772640959196018,Hydro-Renewable Electricity Systems
+ARE,AE,United Arab Emirates,"Middle East, North Africa, Afghanistan & Pakistan",High income,Not classified,2023,3,3,0.2181776970875448,Solar-Leaning Low-Renewable-Share Systems
+ARG,AR,Argentina,Latin America & Caribbean,Upper middle income,IBRD,2023,2,2,0.18637595711351904,Hydro-Renewable Electricity Systems
+ARM,AM,Armenia,Europe & Central Asia,Upper middle income,IBRD,2023,2,2,0.1997040339219777,Hydro-Renewable Electricity Systems
+ASM,AS,American Samoa,East Asia & Pacific,High income,Not classified,2023,3,3,0.3176219719900498,Solar-Leaning Low-Renewable-Share Systems
+ATG,AG,Antigua and Barbuda,Latin America & Caribbean,High income,IBRD,2023,3,3,0.32709977519000616,Solar-Leaning Low-Renewable-Share Systems
+AUS,AU,Australia,East Asia & Pacific,High income,Not classified,2023,1,3,0.09529425215627009,Advanced Renewable Capacity Leaders
+AUT,AT,Austria,Europe & Central Asia,High income,Not classified,2023,1,2,0.12700066033606044,Advanced Renewable Capacity Leaders
+AZE,AZ,Azerbaijan,Europe & Central Asia,Upper middle income,IBRD,2023,2,2,0.14494622217561984,Hydro-Renewable Electricity Systems
+BDI,BI,Burundi,Sub-Saharan Africa,Low income,IDA,2023,2,2,0.27660812955912484,Hydro-Renewable Electricity Systems
+BEL,BE,Belgium,Europe & Central Asia,High income,Not classified,2023,1,3,-0.13299299192158387,Advanced Renewable Capacity Leaders
+BEN,BJ,Benin,Sub-Saharan Africa,Lower middle income,IDA,2023,3,3,0.1965457391358969,Solar-Leaning Low-Renewable-Share Systems
+BFA,BF,Burkina Faso,Sub-Saharan Africa,Low income,IDA,2023,3,3,0.03149480784478577,Solar-Leaning Low-Renewable-Share Systems
+BGD,BD,Bangladesh,South Asia,Lower middle income,IDA,2023,3,3,0.20327978923884424,Solar-Leaning Low-Renewable-Share Systems
+BGR,BG,Bulgaria,Europe & Central Asia,High income,IBRD,2023,3,2,0.045797462445691266,Solar-Leaning Low-Renewable-Share Systems
+BHR,BH,Bahrain,"Middle East, North Africa, Afghanistan & Pakistan",High income,Not classified,2023,3,3,0.15667517262633102,Solar-Leaning Low-Renewable-Share Systems
+BHS,BS,"Bahamas, The",Latin America & Caribbean,High income,Not classified,2023,3,3,0.3192683290959585,Solar-Leaning Low-Renewable-Share Systems
+BIH,BA,Bosnia and Herzegovina,Europe & Central Asia,Upper middle income,IBRD,2023,2,2,0.251030222928284,Hydro-Renewable Electricity Systems
+BLR,BY,Belarus,Europe & Central Asia,Upper middle income,IBRD,2023,3,3,0.13956635585632277,Solar-Leaning Low-Renewable-Share Systems
+BLZ,BZ,Belize,Latin America & Caribbean,Upper middle income,Blend,2023,2,2,0.2291748756663099,Hydro-Renewable Electricity Systems
+BMU,BM,Bermuda,North America,High income,Not classified,2023,3,3,0.07555900054895849,Solar-Leaning Low-Renewable-Share Systems
+BOL,BO,Bolivia,Latin America & Caribbean,Lower middle income,IBRD,2023,2,2,0.1872572870273627,Hydro-Renewable Electricity Systems
+BRA,BR,Brazil,Latin America & Caribbean,Upper middle income,IBRD,2023,2,2,0.22937251218109675,Hydro-Renewable Electricity Systems
+BRB,BB,Barbados,Latin America & Caribbean,High income,IBRD,2023,3,3,0.3234393879162567,Solar-Leaning Low-Renewable-Share Systems
+BRN,BN,Brunei Darussalam,East Asia & Pacific,High income,Not classified,2023,3,3,0.22113750965788018,Solar-Leaning Low-Renewable-Share Systems
+BTN,BT,Bhutan,South Asia,Lower middle income,IDA,2023,1,2,0.0006729692069883821,Advanced Renewable Capacity Leaders
+BWA,BW,Botswana,Sub-Saharan Africa,Upper middle income,IBRD,2023,3,3,0.27489793343474617,Solar-Leaning Low-Renewable-Share Systems
+CAF,CF,Central African Republic,Sub-Saharan Africa,Low income,IDA,2023,2,3,0.04366057640800021,Hydro-Renewable Electricity Systems
+CAN,CA,Canada,North America,High income,Not classified,2023,1,2,0.048291217063914024,Advanced Renewable Capacity Leaders
+CHE,CH,Switzerland,Europe & Central Asia,High income,Not classified,2023,1,2,0.12463958765263253,Advanced Renewable Capacity Leaders
+CHI,JG,Channel Islands,Europe & Central Asia,High income,Not classified,2023,3,3,0.0560707811832699,Solar-Leaning Low-Renewable-Share Systems
+CHL,CL,Chile,Latin America & Caribbean,High income,IBRD,2023,3,3,-0.0128252588412519,Solar-Leaning Low-Renewable-Share Systems
+CHN,CN,China,East Asia & Pacific,Upper middle income,IBRD,2023,3,3,0.11258972546189326,Solar-Leaning Low-Renewable-Share Systems
+CIV,CI,Cote d'Ivoire,Sub-Saharan Africa,Lower middle income,Blend,2023,2,2,0.3147413797085178,Hydro-Renewable Electricity Systems
+CMR,CM,Cameroon,Sub-Saharan Africa,Lower middle income,Blend,2023,2,2,0.352885187995552,Hydro-Renewable Electricity Systems
+COD,CD,"Congo, Dem. Rep.",Sub-Saharan Africa,Low income,IDA,2023,2,2,0.27551402812346437,Hydro-Renewable Electricity Systems
+COG,CG,"Congo, Rep.",Sub-Saharan Africa,Lower middle income,Blend,2023,2,2,0.20496832504052143,Hydro-Renewable Electricity Systems
+COL,CO,Colombia,Latin America & Caribbean,Upper middle income,IBRD,2023,2,2,0.33707335137133376,Hydro-Renewable Electricity Systems
+COM,KM,Comoros,Sub-Saharan Africa,Lower middle income,IDA,2023,3,3,0.14838513918501772,Solar-Leaning Low-Renewable-Share Systems
+CPV,CV,Cabo Verde,Sub-Saharan Africa,Upper middle income,Blend,2023,3,3,0.19128000613296792,Solar-Leaning Low-Renewable-Share Systems
+CRI,CR,Costa Rica,Latin America & Caribbean,High income,IBRD,2023,2,2,0.28329445857191915,Hydro-Renewable Electricity Systems
+CUB,CU,Cuba,Latin America & Caribbean,Upper middle income,Not classified,2023,3,2,0.0017784400021998263,Solar-Leaning Low-Renewable-Share Systems
+CUW,CW,Curacao,Latin America & Caribbean,High income,Not classified,2023,3,3,0.1197417701150353,Solar-Leaning Low-Renewable-Share Systems
+CYM,KY,Cayman Islands,Latin America & Caribbean,High income,Not classified,2023,3,3,0.25748434536950515,Solar-Leaning Low-Renewable-Share Systems
+CYP,CY,Cyprus,Europe & Central Asia,High income,Not classified,2023,3,3,0.2982620666323237,Solar-Leaning Low-Renewable-Share Systems
+CZE,CZ,Czechia,Europe & Central Asia,High income,Not classified,2023,3,3,0.20144107579967085,Solar-Leaning Low-Renewable-Share Systems
+DEU,DE,Germany,Europe & Central Asia,High income,Not classified,2023,1,3,0.01584495639098895,Advanced Renewable Capacity Leaders
+DJI,DJ,Djibouti,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,IDA,2023,3,3,0.032450233273208444,Solar-Leaning Low-Renewable-Share Systems
+DMA,DM,Dominica,Latin America & Caribbean,Upper middle income,Blend,2023,2,2,0.18415374773243176,Hydro-Renewable Electricity Systems
+DNK,DK,Denmark,Europe & Central Asia,High income,Not classified,2023,1,3,0.18077555497043607,Advanced Renewable Capacity Leaders
+DOM,DO,Dominican Republic,Latin America & Caribbean,Upper middle income,IBRD,2023,3,3,0.16318457026681435,Solar-Leaning Low-Renewable-Share Systems
+DZA,DZ,Algeria,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,IBRD,2023,3,3,0.17732570166382783,Solar-Leaning Low-Renewable-Share Systems
+ECU,EC,Ecuador,Latin America & Caribbean,Upper middle income,IBRD,2023,2,2,0.35686286267223233,Hydro-Renewable Electricity Systems
+EGY,EG,"Egypt, Arab Rep.","Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,IBRD,2023,3,3,0.030563133381926816,Solar-Leaning Low-Renewable-Share Systems
+ERI,ER,Eritrea,Sub-Saharan Africa,Low income,IDA,2023,3,3,0.16024506739800717,Solar-Leaning Low-Renewable-Share Systems
+ESP,ES,Spain,Europe & Central Asia,High income,Not classified,2023,1,3,0.00617926666653154,Advanced Renewable Capacity Leaders
+EST,EE,Estonia,Europe & Central Asia,High income,Not classified,2023,3,3,0.13056662617506368,Solar-Leaning Low-Renewable-Share Systems
+ETH,ET,Ethiopia,Sub-Saharan Africa,Not classified,IDA,2023,2,2,0.3515420135667684,Hydro-Renewable Electricity Systems
+FIN,FI,Finland,Europe & Central Asia,High income,Not classified,2023,1,3,0.2398337745257479,Advanced Renewable Capacity Leaders
+FJI,FJ,Fiji,East Asia & Pacific,Upper middle income,Blend,2023,2,2,0.2483095925417208,Hydro-Renewable Electricity Systems
+FRA,FR,France,Europe & Central Asia,High income,Not classified,2023,3,3,0.08559903064596247,Solar-Leaning Low-Renewable-Share Systems
+FRO,FO,Faroe Islands,Europe & Central Asia,High income,Not classified,2023,1,3,0.19523333411849936,Advanced Renewable Capacity Leaders
+FSM,FM,"Micronesia, Fed. Sts.",East Asia & Pacific,Lower middle income,IDA,2023,3,3,0.24565230966075297,Solar-Leaning Low-Renewable-Share Systems
+GAB,GA,Gabon,Sub-Saharan Africa,Upper middle income,IBRD,2023,2,2,0.17328332015030395,Hydro-Renewable Electricity Systems
+GBR,GB,United Kingdom,Europe & Central Asia,High income,Not classified,2023,3,3,0.14660986376446952,Solar-Leaning Low-Renewable-Share Systems
+GEO,GE,Georgia,Europe & Central Asia,Upper middle income,IBRD,2023,2,2,0.30997845176291194,Hydro-Renewable Electricity Systems
+GHA,GH,Ghana,Sub-Saharan Africa,Lower middle income,IDA,2023,2,2,0.3070879720282059,Hydro-Renewable Electricity Systems
+GIB,GI,Gibraltar,Europe & Central Asia,High income,Not classified,2023,3,3,0.017128811216922692,Solar-Leaning Low-Renewable-Share Systems
+GIN,GN,Guinea,Sub-Saharan Africa,Lower middle income,IDA,2023,2,2,0.3680822887447929,Hydro-Renewable Electricity Systems
+GMB,GM,"Gambia, The",Sub-Saharan Africa,Low income,IDA,2023,3,3,0.1818538882150947,Solar-Leaning Low-Renewable-Share Systems
+GNB,GW,Guinea-Bissau,Sub-Saharan Africa,Low income,IDA,2023,3,3,0.1479100920689817,Solar-Leaning Low-Renewable-Share Systems
+GNQ,GQ,Equatorial Guinea,Sub-Saharan Africa,Upper middle income,IBRD,2023,2,2,0.2731532848601437,Hydro-Renewable Electricity Systems
+GRC,GR,Greece,Europe & Central Asia,High income,Not classified,2023,1,3,-0.09626893997759985,Advanced Renewable Capacity Leaders
+GRD,GD,Grenada,Latin America & Caribbean,Upper middle income,Blend,2023,3,3,0.30655758615150813,Solar-Leaning Low-Renewable-Share Systems
+GRL,GL,Greenland,Europe & Central Asia,High income,Not classified,2023,1,2,-0.16970409134124062,Advanced Renewable Capacity Leaders
+GTM,GT,Guatemala,Latin America & Caribbean,Upper middle income,IBRD,2023,2,2,0.23009965756782527,Hydro-Renewable Electricity Systems
+GUM,GU,Guam,East Asia & Pacific,High income,Not classified,2023,3,3,0.2792634771567852,Solar-Leaning Low-Renewable-Share Systems
+GUY,GY,Guyana,Latin America & Caribbean,High income,IDA,2023,3,2,0.0031285304275552083,Solar-Leaning Low-Renewable-Share Systems
+HKG,HK,"Hong Kong SAR, China",East Asia & Pacific,High income,Not classified,2023,3,3,0.27674913535149887,Solar-Leaning Low-Renewable-Share Systems
+HND,HN,Honduras,Latin America & Caribbean,Lower middle income,IDA,2023,2,2,0.1856768429778656,Hydro-Renewable Electricity Systems
+HRV,HR,Croatia,Europe & Central Asia,High income,IBRD,2023,2,2,0.16444438935658534,Hydro-Renewable Electricity Systems
+HTI,HT,Haiti,Latin America & Caribbean,Lower middle income,IDA,2023,2,2,0.28673759781209895,Hydro-Renewable Electricity Systems
+HUN,HU,Hungary,Europe & Central Asia,High income,Not classified,2023,3,3,0.24050515091949629,Solar-Leaning Low-Renewable-Share Systems
+IDN,ID,Indonesia,East Asia & Pacific,Upper middle income,IBRD,2023,2,2,0.1250202229089347,Hydro-Renewable Electricity Systems
+IMN,IM,Isle of Man,Europe & Central Asia,High income,Not classified,2023,3,2,-0.013310713895472219,Solar-Leaning Low-Renewable-Share Systems
+IND,IN,India,South Asia,Lower middle income,IBRD,2023,3,3,0.08230670092866993,Solar-Leaning Low-Renewable-Share Systems
+IRL,IE,Ireland,Europe & Central Asia,High income,Not classified,2023,1,3,0.04766133184859831,Advanced Renewable Capacity Leaders
+IRN,IR,"Iran, Islamic Rep.","Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,IBRD,2023,2,2,0.10858211178664007,Hydro-Renewable Electricity Systems
+IRQ,IQ,Iraq,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,IBRD,2023,2,2,0.1793937969344432,Hydro-Renewable Electricity Systems
+ISL,IS,Iceland,Europe & Central Asia,High income,Not classified,2023,1,1,0.12174960842239461,Advanced Renewable Capacity Leaders
+ISR,IL,Israel,"Middle East, North Africa, Afghanistan & Pakistan",High income,Not classified,2023,3,3,0.2872030180821392,Solar-Leaning Low-Renewable-Share Systems
+ITA,IT,Italy,Europe & Central Asia,High income,Not classified,2023,3,3,0.07705585690448881,Solar-Leaning Low-Renewable-Share Systems
+JAM,JM,Jamaica,Latin America & Caribbean,Upper middle income,IBRD,2023,3,3,0.16625155177572357,Solar-Leaning Low-Renewable-Share Systems
+JOR,JO,Jordan,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,IBRD,2023,3,3,0.2537997586878813,Solar-Leaning Low-Renewable-Share Systems
+JPN,JP,Japan,East Asia & Pacific,High income,Not classified,2023,3,3,0.21407037913580826,Solar-Leaning Low-Renewable-Share Systems
+KAZ,KZ,Kazakhstan,Europe & Central Asia,Upper middle income,IBRD,2023,3,2,0.012398258638870062,Solar-Leaning Low-Renewable-Share Systems
+KEN,KE,Kenya,Sub-Saharan Africa,Lower middle income,Blend,2023,2,2,0.18250802509232725,Hydro-Renewable Electricity Systems
+KGZ,KG,Kyrgyz Republic,Europe & Central Asia,Lower middle income,IDA,2023,2,2,0.22359705540450162,Hydro-Renewable Electricity Systems
+KHM,KH,Cambodia,East Asia & Pacific,Lower middle income,IDA,2023,2,2,0.24841286517744962,Hydro-Renewable Electricity Systems
+KIR,KI,Kiribati,East Asia & Pacific,Lower middle income,IDA,2023,3,3,0.2546973460382962,Solar-Leaning Low-Renewable-Share Systems
+KNA,KN,St. Kitts and Nevis,Latin America & Caribbean,High income,IBRD,2023,3,3,0.2632629771254073,Solar-Leaning Low-Renewable-Share Systems
+KOR,KR,"Korea, Rep.",East Asia & Pacific,High income,Not classified,2023,3,3,0.278086586174365,Solar-Leaning Low-Renewable-Share Systems
+KWT,KW,Kuwait,"Middle East, North Africa, Afghanistan & Pakistan",High income,Not classified,2023,3,3,0.1669459379052144,Solar-Leaning Low-Renewable-Share Systems
+LAO,LA,Lao PDR,East Asia & Pacific,Lower middle income,IDA,2023,2,2,0.15989355532448868,Hydro-Renewable Electricity Systems
+LBN,LB,Lebanon,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,IBRD,2023,3,3,0.1794140407322706,Solar-Leaning Low-Renewable-Share Systems
+LBR,LR,Liberia,Sub-Saharan Africa,Low income,IDA,2023,2,2,0.3232073823417689,Hydro-Renewable Electricity Systems
+LBY,LY,Libya,"Middle East, North Africa, Afghanistan & Pakistan",Upper middle income,IBRD,2023,3,3,0.15732542947197303,Solar-Leaning Low-Renewable-Share Systems
+LCA,LC,St. Lucia,Latin America & Caribbean,Upper middle income,Blend,2023,3,3,0.30304723727457555,Solar-Leaning Low-Renewable-Share Systems
+LIE,LI,Liechtenstein,Europe & Central Asia,High income,Not classified,2023,3,2,-0.013310713895472219,Solar-Leaning Low-Renewable-Share Systems
+LKA,LK,Sri Lanka,South Asia,Lower middle income,IDA,2023,2,2,0.1615648956641764,Hydro-Renewable Electricity Systems
+LSO,LS,Lesotho,Sub-Saharan Africa,Lower middle income,IDA,2023,2,2,0.24332288945623637,Hydro-Renewable Electricity Systems
+LTU,LT,Lithuania,Europe & Central Asia,High income,Not classified,2023,3,3,0.1398901078804086,Solar-Leaning Low-Renewable-Share Systems
+LUX,LU,Luxembourg,Europe & Central Asia,High income,Not classified,2023,1,3,0.0037048522669842075,Advanced Renewable Capacity Leaders
+LVA,LV,Latvia,Europe & Central Asia,High income,Not classified,2023,2,2,0.24833628832770752,Hydro-Renewable Electricity Systems
+MAC,MO,"Macao SAR, China",East Asia & Pacific,High income,Not classified,2023,3,3,0.07873394832147201,Solar-Leaning Low-Renewable-Share Systems
+MAF,MF,St. Martin (French part),Latin America & Caribbean,High income,Not classified,2023,3,3,0.2864053395219332,Solar-Leaning Low-Renewable-Share Systems
+MAR,MA,Morocco,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,IBRD,2023,3,3,0.05921843533553597,Solar-Leaning Low-Renewable-Share Systems
+MCO,MC,Monaco,Europe & Central Asia,High income,Not classified,2023,1,3,-0.04856044180214702,Advanced Renewable Capacity Leaders
+MDA,MD,Moldova,Europe & Central Asia,Upper middle income,IBRD,2023,3,3,0.18285474104472588,Solar-Leaning Low-Renewable-Share Systems
+MDG,MG,Madagascar,Sub-Saharan Africa,Low income,IDA,2023,2,2,0.274504220633906,Hydro-Renewable Electricity Systems
+MDV,MV,Maldives,South Asia,Upper middle income,IDA,2023,3,3,0.31570827812906854,Solar-Leaning Low-Renewable-Share Systems
+MEX,MX,Mexico,Latin America & Caribbean,Upper middle income,IBRD,2023,3,3,0.056277503930755826,Solar-Leaning Low-Renewable-Share Systems
+MHL,MH,Marshall Islands,East Asia & Pacific,Upper middle income,IDA,2023,3,2,-0.014696126800956314,Solar-Leaning Low-Renewable-Share Systems
+MKD,MK,North Macedonia,Europe & Central Asia,Upper middle income,IBRD,2023,2,2,0.05401834273675607,Hydro-Renewable Electricity Systems
+MLI,ML,Mali,Sub-Saharan Africa,Low income,IDA,2023,2,2,0.2563034419529144,Hydro-Renewable Electricity Systems
+MLT,MT,Malta,"Middle East, North Africa, Afghanistan & Pakistan",High income,Not classified,2023,3,3,0.3155075126304118,Solar-Leaning Low-Renewable-Share Systems
+MMR,MM,Myanmar,East Asia & Pacific,Lower middle income,IDA,2023,2,2,0.3712411670860444,Hydro-Renewable Electricity Systems
+MNE,ME,Montenegro,Europe & Central Asia,Upper middle income,IBRD,2023,2,2,0.26057765745826666,Hydro-Renewable Electricity Systems
+MNG,MN,Mongolia,East Asia & Pacific,Upper middle income,IBRD,2023,3,3,0.052063898674580555,Solar-Leaning Low-Renewable-Share Systems
+MNP,MP,Northern Mariana Islands,East Asia & Pacific,High income,Not classified,2023,3,2,-0.016336612228531864,Solar-Leaning Low-Renewable-Share Systems
+MOZ,MZ,Mozambique,Sub-Saharan Africa,Low income,IDA,2023,2,2,0.31482889327172886,Hydro-Renewable Electricity Systems
+MRT,MR,Mauritania,Sub-Saharan Africa,Lower middle income,IDA,2023,3,3,0.10749886299291418,Solar-Leaning Low-Renewable-Share Systems
+MUS,MU,Mauritius,Sub-Saharan Africa,Upper middle income,IBRD,2023,3,2,0.039314776196562325,Solar-Leaning Low-Renewable-Share Systems
+MWI,MW,Malawi,Sub-Saharan Africa,Low income,IDA,2023,2,2,0.2720158485637093,Hydro-Renewable Electricity Systems
+MYS,MY,Malaysia,East Asia & Pacific,Upper middle income,IBRD,2023,2,2,0.09793581576021246,Hydro-Renewable Electricity Systems
+NAM,NA,Namibia,Sub-Saharan Africa,Lower middle income,IBRD,2023,2,2,0.15860335029053937,Hydro-Renewable Electricity Systems
+NCL,NC,New Caledonia,East Asia & Pacific,High income,Not classified,2023,3,3,0.055575195398504945,Solar-Leaning Low-Renewable-Share Systems
+NER,NE,Niger,Sub-Saharan Africa,Low income,IDA,2023,3,3,0.0735986704140671,Solar-Leaning Low-Renewable-Share Systems
+NGA,NG,Nigeria,Sub-Saharan Africa,Lower middle income,Blend,2023,2,2,0.29115093086655197,Hydro-Renewable Electricity Systems
+NIC,NI,Nicaragua,Latin America & Caribbean,Lower middle income,IDA,2023,2,2,0.12333618978192827,Hydro-Renewable Electricity Systems
+NLD,NL,Netherlands,Europe & Central Asia,High income,Not classified,2023,1,3,0.12624265973656013,Advanced Renewable Capacity Leaders
+NOR,NO,Norway,Europe & Central Asia,High income,Not classified,2023,1,1,0.18956942257356343,Advanced Renewable Capacity Leaders
+NPL,NP,Nepal,South Asia,Lower middle income,IDA,2023,2,2,0.2960050401307663,Hydro-Renewable Electricity Systems
+NRU,NR,Nauru,East Asia & Pacific,High income,IBRD,2023,3,3,0.2864338258650199,Solar-Leaning Low-Renewable-Share Systems
+NZL,NZ,New Zealand,East Asia & Pacific,High income,Not classified,2023,1,2,-0.13647181464154326,Advanced Renewable Capacity Leaders
+OMN,OM,Oman,"Middle East, North Africa, Afghanistan & Pakistan",High income,Not classified,2023,3,3,0.2186359441636078,Solar-Leaning Low-Renewable-Share Systems
+PAK,PK,Pakistan,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,Blend,2023,2,2,0.21334018252819648,Hydro-Renewable Electricity Systems
+PAN,PA,Panama,Latin America & Caribbean,High income,IBRD,2023,2,2,0.2029989115119306,Hydro-Renewable Electricity Systems
+PER,PE,Peru,Latin America & Caribbean,Upper middle income,IBRD,2023,2,2,0.29429999274977975,Hydro-Renewable Electricity Systems
+PHL,PH,Philippines,East Asia & Pacific,Lower middle income,IBRD,2023,2,2,0.08861837664220176,Hydro-Renewable Electricity Systems
+PLW,PW,Palau,East Asia & Pacific,High income,IBRD,2023,3,3,0.028428052998079704,Solar-Leaning Low-Renewable-Share Systems
+PNG,PG,Papua New Guinea,East Asia & Pacific,Lower middle income,Blend,2023,2,2,0.2179798764622977,Hydro-Renewable Electricity Systems
+POL,PL,Poland,Europe & Central Asia,High income,IBRD,2023,3,3,0.21524604953152013,Solar-Leaning Low-Renewable-Share Systems
+PRI,PR,Puerto Rico (US),Latin America & Caribbean,High income,Not classified,2023,3,3,0.3175166655866313,Solar-Leaning Low-Renewable-Share Systems
+PRK,KP,"Korea, Dem. People's Rep.",East Asia & Pacific,Low income,Not classified,2023,2,2,0.3606301430335721,Hydro-Renewable Electricity Systems
+PRT,PT,Portugal,Europe & Central Asia,High income,Not classified,2023,1,2,-0.12735942099477945,Advanced Renewable Capacity Leaders
+PRY,PY,Paraguay,Latin America & Caribbean,Upper middle income,IBRD,2023,2,2,0.22933114126307572,Hydro-Renewable Electricity Systems
+PSE,PS,West Bank and Gaza,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,Not classified,2023,3,3,0.2349352651957336,Solar-Leaning Low-Renewable-Share Systems
+PYF,PF,French Polynesia,East Asia & Pacific,High income,Not classified,2023,3,2,0.007482494663106754,Solar-Leaning Low-Renewable-Share Systems
+QAT,QA,Qatar,"Middle East, North Africa, Afghanistan & Pakistan",High income,Not classified,2023,3,3,0.12179810228709667,Solar-Leaning Low-Renewable-Share Systems
+ROU,RO,Romania,Europe & Central Asia,High income,IBRD,2023,2,2,0.13283123180977832,Hydro-Renewable Electricity Systems
+RUS,RU,Russian Federation,Europe & Central Asia,High income,IBRD,2023,2,2,0.11862358070826991,Hydro-Renewable Electricity Systems
+RWA,RW,Rwanda,Sub-Saharan Africa,Low income,IDA,2023,2,2,0.31850967099856614,Hydro-Renewable Electricity Systems
+SAU,SA,Saudi Arabia,"Middle East, North Africa, Afghanistan & Pakistan",High income,Not classified,2023,3,3,0.2447886180632953,Solar-Leaning Low-Renewable-Share Systems
+SDN,SD,Sudan,Sub-Saharan Africa,Low income,IDA,2023,2,2,0.32668808419628875,Hydro-Renewable Electricity Systems
+SEN,SN,Senegal,Sub-Saharan Africa,Lower middle income,IDA,2023,3,3,0.16295856926713811,Solar-Leaning Low-Renewable-Share Systems
+SGP,SG,Singapore,East Asia & Pacific,High income,Not classified,2023,3,3,0.22159887556363103,Solar-Leaning Low-Renewable-Share Systems
+SLB,SB,Solomon Islands,East Asia & Pacific,Lower middle income,IDA,2023,3,3,0.20536988912594706,Solar-Leaning Low-Renewable-Share Systems
+SLE,SL,Sierra Leone,Sub-Saharan Africa,Low income,IDA,2023,2,2,0.18468812019502565,Hydro-Renewable Electricity Systems
+SLV,SV,El Salvador,Latin America & Caribbean,Upper middle income,IBRD,2023,2,2,0.1697313917700682,Hydro-Renewable Electricity Systems
+SMR,SM,San Marino,Europe & Central Asia,High income,Not classified,2023,3,3,0.04653872471584304,Solar-Leaning Low-Renewable-Share Systems
+SOM,SO,"Somalia, Fed. Rep.",Sub-Saharan Africa,Low income,IDA,2023,2,3,0.1164792962732074,Hydro-Renewable Electricity Systems
+SRB,RS,Serbia,Europe & Central Asia,Upper middle income,IBRD,2023,2,2,0.22344044910397137,Hydro-Renewable Electricity Systems
+SSD,SS,South Sudan,Sub-Saharan Africa,Low income,IDA,2023,3,2,0.0018564360756161305,Solar-Leaning Low-Renewable-Share Systems
+STP,ST,Sao Tome and Principe,Sub-Saharan Africa,Lower middle income,IDA,2023,2,2,0.11377400573934615,Hydro-Renewable Electricity Systems
+SUR,SR,Suriname,Latin America & Caribbean,Upper middle income,Blend,2023,2,2,0.3365333378716198,Hydro-Renewable Electricity Systems
+SVK,SK,Slovak Republic,Europe & Central Asia,High income,Not classified,2023,2,2,0.11461397602910452,Hydro-Renewable Electricity Systems
+SVN,SI,Slovenia,Europe & Central Asia,High income,Not classified,2023,3,3,0.008093438910527386,Solar-Leaning Low-Renewable-Share Systems
+SWE,SE,Sweden,Europe & Central Asia,High income,Not classified,2023,1,3,0.2953869188751013,Advanced Renewable Capacity Leaders
+SWZ,SZ,Eswatini,Sub-Saharan Africa,Lower middle income,Blend,2023,2,2,0.1630636333095479,Hydro-Renewable Electricity Systems
+SXM,SX,Sint Maarten (Dutch part),Latin America & Caribbean,High income,Not classified,2023,3,3,0.029331077712686122,Solar-Leaning Low-Renewable-Share Systems
+SYC,SC,Seychelles,Sub-Saharan Africa,High income,IBRD,2023,3,3,0.3290977128622968,Solar-Leaning Low-Renewable-Share Systems
+SYR,SY,Syrian Arab Republic,"Middle East, North Africa, Afghanistan & Pakistan",Low income,IDA,2023,2,2,0.04211316639865408,Hydro-Renewable Electricity Systems
+TCA,TC,Turks and Caicos Islands,Latin America & Caribbean,High income,Not classified,2023,3,3,0.12396629946996535,Solar-Leaning Low-Renewable-Share Systems
+TCD,TD,Chad,Sub-Saharan Africa,Low income,IDA,2023,2,2,0.03471336842153083,Hydro-Renewable Electricity Systems
+TGO,TG,Togo,Sub-Saharan Africa,Low income,IDA,2023,2,2,0.07686076307822888,Hydro-Renewable Electricity Systems
+THA,TH,Thailand,East Asia & Pacific,Upper middle income,IBRD,2023,2,2,0.04838036989450993,Hydro-Renewable Electricity Systems
+TJK,TJ,Tajikistan,Europe & Central Asia,Lower middle income,IDA,2023,2,2,0.23355300251014965,Hydro-Renewable Electricity Systems
+TKM,TM,Turkmenistan,Europe & Central Asia,Upper middle income,IBRD,2023,2,2,0.07869185133707622,Hydro-Renewable Electricity Systems
+TLS,TL,Timor-Leste,East Asia & Pacific,Lower middle income,Blend,2023,3,3,0.01625324688702751,Solar-Leaning Low-Renewable-Share Systems
+TON,TO,Tonga,East Asia & Pacific,Upper middle income,IDA,2023,3,3,0.2875545806860542,Solar-Leaning Low-Renewable-Share Systems
+TTO,TT,Trinidad and Tobago,Latin America & Caribbean,High income,IBRD,2023,3,3,0.14718824684571785,Solar-Leaning Low-Renewable-Share Systems
+TUN,TN,Tunisia,"Middle East, North Africa, Afghanistan & Pakistan",Lower middle income,IBRD,2023,3,3,0.251851628698282,Solar-Leaning Low-Renewable-Share Systems
+TUR,TR,Turkiye,Europe & Central Asia,Upper middle income,IBRD,2023,2,2,0.07543732531839872,Hydro-Renewable Electricity Systems
+TUV,TV,Tuvalu,East Asia & Pacific,Upper middle income,IDA,2023,3,3,0.23443079507718653,Solar-Leaning Low-Renewable-Share Systems
+TZA,TZ,Tanzania,Sub-Saharan Africa,Lower middle income,IDA,2023,2,2,0.31439714759943754,Hydro-Renewable Electricity Systems
+UGA,UG,Uganda,Sub-Saharan Africa,Low income,IDA,2023,2,2,0.34824772335361853,Hydro-Renewable Electricity Systems
+UKR,UA,Ukraine,Europe & Central Asia,Upper middle income,IBRD,2023,3,2,0.001093059551489217,Solar-Leaning Low-Renewable-Share Systems
+URY,UY,Uruguay,Latin America & Caribbean,High income,IBRD,2023,2,2,0.1242800824024277,Hydro-Renewable Electricity Systems
+USA,US,United States,North America,High income,Not classified,2023,1,3,-0.058390367548593274,Advanced Renewable Capacity Leaders
+UZB,UZ,Uzbekistan,Europe & Central Asia,Lower middle income,Blend,2023,2,2,0.11246145278324304,Hydro-Renewable Electricity Systems
+VCT,VC,St. Vincent and the Grenadines,Latin America & Caribbean,Upper middle income,Blend,2023,3,2,0.01826283934134127,Solar-Leaning Low-Renewable-Share Systems
+VEN,VE,"Venezuela, RB",Latin America & Caribbean,Not classified,IBRD,2023,2,2,0.1335475781852834,Hydro-Renewable Electricity Systems
+VGB,VG,British Virgin Islands,Latin America & Caribbean,High income,Not classified,2023,3,3,0.30676471925827603,Solar-Leaning Low-Renewable-Share Systems
+VIR,VI,Virgin Islands (U.S.),Latin America & Caribbean,High income,Not classified,2023,3,3,0.309129819147641,Solar-Leaning Low-Renewable-Share Systems
+VNM,VN,Viet Nam,East Asia & Pacific,Lower middle income,IBRD,2023,2,2,0.07360124096234641,Hydro-Renewable Electricity Systems
+VUT,VU,Vanuatu,East Asia & Pacific,Lower middle income,IDA,2023,3,3,-0.007650782313777274,Solar-Leaning Low-Renewable-Share Systems
+WSM,WS,Samoa,East Asia & Pacific,Upper middle income,IDA,2023,2,2,0.05944044067121677,Hydro-Renewable Electricity Systems
+XKX,XK,Kosovo,Europe & Central Asia,Upper middle income,IDA,2023,2,3,0.06941515643294549,Hydro-Renewable Electricity Systems
+YEM,YE,"Yemen, Rep.","Middle East, North Africa, Afghanistan & Pakistan",Low income,IDA,2023,3,3,0.2484021879724224,Solar-Leaning Low-Renewable-Share Systems
+ZAF,ZA,South Africa,Sub-Saharan Africa,Upper middle income,IBRD,2023,3,3,0.20435027638635608,Solar-Leaning Low-Renewable-Share Systems
+ZMB,ZM,Zambia,Sub-Saharan Africa,Lower middle income,IDA,2023,2,2,0.3630766506237379,Hydro-Renewable Electricity Systems
+ZWE,ZW,Zimbabwe,Sub-Saharan Africa,Lower middle income,Blend,2023,2,2,0.38026392685036164,Hydro-Renewable Electricity Systems

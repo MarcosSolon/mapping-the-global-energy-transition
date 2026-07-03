@@ -1,0 +1,11 @@
+variable_name,missing_count,missing_pct
+wind_generation_gwh,334,15.39
+renewable_generation_gwh,334,15.39
+geothermal_generation_gwh,334,15.39
+bioenergy_generation_gwh,334,15.39
+hydropower_generation_gwh,334,15.39
+solar_generation_gwh,334,15.39
+access_to_electricity_pct,235,10.83
+ghg_per_gdp_t_co2eq_per_kusd,220,10.14
+ghg_total_mt_co2eq,210,9.68
+ghg_per_capita_t_co2eq_per_capita,210,9.68

@@ -1,0 +1,656 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mapping the Global Energy Transition</title>
+    <meta
+      name="description"
+      content="A cluster-based analysis of renewable energy, electricity systems, emissions, and economic development."
+      data-i18n-content="metaDescription"
+    >
+    <meta name="author" content="Marcos Solon">
+    <meta name="robots" content="index,follow">
+    <meta name="theme-color" content="#0A111C">
+    <meta name="color-scheme" content="light">
+    <link rel="canonical" href="https://site-rouge-zeta.vercel.app/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Marcos Solon">
+    <meta property="og:title" content="Mapping the Global Energy Transition" data-i18n-content="pageTitle">
+    <meta
+      property="og:description"
+      content="A cluster-based analysis of renewable energy, electricity systems, emissions, and economic development."
+      data-i18n-content="metaDescription"
+    >
+    <meta property="og:url" content="https://site-rouge-zeta.vercel.app/">
+    <meta property="og:image" content="https://site-rouge-zeta.vercel.app/images/official-wind-energy.jpg">
+    <meta property="og:image:alt" content="Wind turbines across a renewable energy landscape">
+    <meta property="og:locale" content="en_US" data-i18n-content="ogLocale">
+    <meta property="og:locale:alternate" content="fr_FR">
+    <meta property="og:locale:alternate" content="pt_BR">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Mapping the Global Energy Transition" data-i18n-content="pageTitle">
+    <meta
+      name="twitter:description"
+      content="A cluster-based analysis of renewable energy, electricity systems, emissions, and economic development."
+      data-i18n-content="metaDescription"
+    >
+    <meta name="twitter:image" content="https://site-rouge-zeta.vercel.app/images/official-wind-energy.jpg">
+    <meta name="twitter:image:alt" content="Wind turbines across a renewable energy landscape">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preload" as="image" href="images/official-wind-energy.jpg" type="image/jpeg" fetchpriority="high">
+    <link rel="preload" as="image" href="images/official-solar-energy.jpg" type="image/jpeg">
+    <link rel="stylesheet" href="styles/main.css?v=20260703-production">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Report",
+        "name": "Mapping the Global Energy Transition",
+        "description": "A cluster-based analysis of renewable energy, electricity systems, emissions, and economic development.",
+        "url": "https://site-rouge-zeta.vercel.app/",
+        "image": "https://site-rouge-zeta.vercel.app/images/official-wind-energy.jpg",
+        "author": {
+          "@type": "Person",
+          "name": "Marcos Solon",
+          "jobTitle": "Data Analyst, BI Analyst and Data Scientist",
+          "url": "https://site-rouge-zeta.vercel.app/",
+          "sameAs": [
+            "https://github.com/MarcosSolon",
+            "https://www.linkedin.com/in/marcos-solon-b6027a266/"
+          ]
+        },
+        "dateModified": "2026-07-02",
+        "inLanguage": ["en", "fr", "pt-BR"],
+        "about": [
+          "Renewable energy",
+          "Energy transition",
+          "Cluster analysis",
+          "Data science",
+          "Business intelligence"
+        ],
+        "isBasedOn": [
+          "World Bank",
+          "IRENA",
+          "EDGAR",
+          "U.S. Energy Information Administration"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skipLink">Skip to content</a>
+
+    <div class="scroll-progress" aria-hidden="true">
+      <span id="scroll-progress-bar"></span>
+    </div>
+
+    <header class="atlas-header" aria-label="Primary navigation" data-i18n-aria-label="primaryNavigationAria">
+      <a class="atlas-mark" href="#hero" aria-label="Mapping the Global Energy Transition home" data-i18n-aria-label="homeAria">
+        <span class="atlas-mark__symbol" aria-hidden="true"></span>
+        <span class="atlas-mark__text" data-i18n="brandName">Energy Transition Atlas</span>
+      </a>
+      <p class="atlas-header__meta" data-i18n="headerMeta">A data science field guide</p>
+      <div class="language-switcher" aria-label="Language selector" data-i18n-aria-label="languageSelectorAria">
+        <button class="language-option is-active" type="button" data-lang="en" aria-pressed="true">EN</button>
+        <button class="language-option" type="button" data-lang="fr" aria-pressed="false">FR</button>
+        <button class="language-option" type="button" data-lang="pt" aria-pressed="false">PT</button>
+      </div>
+      <a class="atlas-utility" href="#explorer" data-i18n="countryExplorer">Country Explorer</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="chapter-nav">
+        <span data-i18n="menu">Menu</span>
+      </button>
+    </header>
+
+    <nav id="chapter-nav" class="chapter-nav" aria-label="Chapter navigation" data-i18n-aria-label="chapterNavigationAria">
+      <ol>
+        <li>
+          <a href="#summary" data-section="summary">
+            <span>01</span>
+            <strong data-i18n="navBrief">Brief</strong>
+          </a>
+        </li>
+        <li>
+          <a href="#why" data-section="why">
+            <span>02</span>
+            <strong data-i18n="navContext">Context</strong>
+          </a>
+        </li>
+        <li>
+          <a href="#data" data-section="data">
+            <span>03</span>
+            <strong data-i18n="navData">Data</strong>
+          </a>
+        </li>
+        <li>
+          <a href="#methodology" data-section="methodology">
+            <span>04</span>
+            <strong data-i18n="navMethod">Method</strong>
+          </a>
+        </li>
+        <li>
+          <a href="#clustering" data-section="clustering">
+            <span>05</span>
+            <strong data-i18n="navModel">Model</strong>
+          </a>
+        </li>
+        <li>
+          <a href="#clusters" data-section="clusters">
+            <span>06</span>
+            <strong data-i18n="navProfiles">Profiles</strong>
+          </a>
+        </li>
+        <li>
+          <a href="#explorer" data-section="explorer">
+            <span>07</span>
+            <strong data-i18n="navExplorer">Explorer</strong>
+          </a>
+        </li>
+        <li>
+          <a href="#findings" data-section="findings">
+            <span>08</span>
+            <strong data-i18n="navInsights">Insights</strong>
+          </a>
+        </li>
+        <li>
+          <a href="#limitations" data-section="limitations">
+            <span>09</span>
+            <strong data-i18n="navLimits">Limits</strong>
+          </a>
+        </li>
+        <li>
+          <a href="#sources" data-section="sources">
+            <span>10</span>
+            <strong data-i18n="navSources">Sources</strong>
+          </a>
+        </li>
+      </ol>
+    </nav>
+    <p class="language-status sr-only" aria-live="polite"></p>
+
+    <main id="main" tabindex="-1">
+      <section id="hero" class="hero" aria-labelledby="hero-title">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow" data-i18n="heroEyebrow">Global Energy Transition Profiles</p>
+          <h1 id="hero-title" data-i18n="heroTitle">Mapping the Global Energy Transition</h1>
+          <div class="hero-author" aria-label="Project author" data-i18n-aria-label="heroAuthorAria">
+            <span data-i18n="heroByline">By Marcos Solon</span>
+            <span data-i18n="heroAuthorRole">Data Analyst • BI Analyst • Data Scientist</span>
+          </div>
+          <p class="hero-subtitle" data-i18n="heroSubtitle">
+            A Profile-Based Analysis of Renewable Energy, Electricity Systems,
+            Emissions and Economic Development
+          </p>
+          <p class="hero-intro" data-i18n="heroIntro">
+            Explore how 217 countries and economies group into energy-transition profiles
+            shaped by renewable power, electricity systems, emissions and economic context.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#summary" data-i18n="ctaRead">Read the story</a>
+            <a class="button secondary" href="#explorer" data-i18n="ctaExplore">Explore countries</a>
+          </div>
+        </div>
+        <div class="scroll-indicator" aria-hidden="true">
+          <span></span>
+        </div>
+      </section>
+
+      <section id="summary" class="section section-tight">
+        <div class="section-grid">
+          <div>
+            <p class="eyebrow" data-i18n="summaryEyebrow">Executive Summary</p>
+            <h2 data-i18n="summaryTitle">The energy transition is not one race.</h2>
+          </div>
+          <div class="lead-block">
+            <p data-i18n="summaryP1">
+              This project groups 217 countries and economies into three transition profiles.
+              The goal is not to rank winners and laggards, but to compare the patterns behind
+              national energy systems.
+            </p>
+            <p data-i18n="summaryP2">
+              The model uses comparable indicators such as renewable share, technology mix,
+              energy intensity and emissions per person. Raw country-size totals were excluded,
+              and the moderate cluster separation is treated as a limitation, not hidden as certainty.
+            </p>
+          </div>
+        </div>
+
+        <div class="kpi-grid" aria-label="Project summary metrics" data-i18n-aria-label="kpiGridAria">
+          <article class="kpi-card">
+            <span class="kpi-value" data-kpi="countries">217</span>
+            <span class="kpi-label" data-i18n="kpiCountries">Countries and economies</span>
+          </article>
+          <article class="kpi-card">
+            <span class="kpi-value" data-kpi="clusters">3</span>
+            <span class="kpi-label" data-i18n="kpiClusters">Transition profiles</span>
+          </article>
+          <article class="kpi-card">
+            <span class="kpi-value" data-kpi="renewableShare">--</span>
+            <span class="kpi-label" data-i18n="kpiRenewableShare">Average renewable electricity share</span>
+          </article>
+          <article class="kpi-card">
+            <span class="kpi-value" data-kpi="emissions">--</span>
+            <span class="kpi-label" data-i18n="kpiEmissions">Average emissions per capita</span>
+          </article>
+        </div>
+
+        <div class="viz-grid overview-grid">
+          <article class="viz-card map-card">
+            <div class="chart-header">
+              <h3 data-i18n="mapTitle">Where each profile appears</h3>
+              <p id="map-description" data-i18n="mapBody">The profiles are global. No single region owns one transition pattern.</p>
+            </div>
+            <div id="world-map" class="plot large" role="img" aria-label="World map colored by profile" aria-describedby="map-description" data-i18n-aria-label="worldMapAria"></div>
+          </article>
+          <article class="viz-card">
+            <div class="chart-header">
+              <h3 data-i18n="clusterDistTitle">Most countries sit in two broad profiles</h3>
+              <p id="cluster-distribution-description" data-i18n="clusterDistBody">The advanced capacity profile is smaller. Hydro and solar-leaning profiles contain most countries.</p>
+            </div>
+            <div id="cluster-distribution" class="plot compact" role="img" aria-label="Profile distribution chart" aria-describedby="cluster-distribution-description" data-i18n-aria-label="clusterDistributionAria"></div>
+          </article>
+          <article class="viz-card">
+            <div class="chart-header">
+              <h3 data-i18n="topRenewableTitle">High renewable share is often hydro-driven</h3>
+              <p id="top-renewable-description" data-i18n="topRenewableBody">The top renewable-share countries are mostly hydro systems, with a few high-capacity leaders.</p>
+            </div>
+            <div id="top-renewable-chart" class="plot compact" role="img" aria-label="Top countries by renewable share" aria-describedby="top-renewable-description" data-i18n-aria-label="topRenewableAria"></div>
+          </article>
+        </div>
+      </section>
+
+      <section id="why" class="section">
+        <div class="section-header">
+          <p class="eyebrow" data-i18n="whyEyebrow">Why This Project</p>
+          <h2 data-i18n="whyTitle">A single ranking misses the shape of the transition.</h2>
+          <p data-i18n="whyBody">
+            A ranking can show who is higher on one metric. It cannot show why countries with
+            similar renewable shares may rely on different technologies, face different demand
+            levels, or carry different emissions profiles.
+          </p>
+        </div>
+        <div class="insight-grid">
+          <article class="insight-card">
+            <span class="icon" aria-hidden="true">01</span>
+            <h3 data-i18n="insightBusinessTitle">Business problem</h3>
+            <p data-i18n="insightBusinessBody">Decision makers need a compact way to compare transition patterns without reducing countries to one score.</p>
+          </article>
+          <article class="insight-card">
+            <span class="icon" aria-hidden="true">02</span>
+            <h3 data-i18n="insightAnalyticalTitle">Analytical challenge</h3>
+            <p data-i18n="insightAnalyticalBody">Renewable share, technology mix, electricity access, emissions and income do not move in one direction together.</p>
+          </article>
+          <article class="insight-card">
+            <span class="icon" aria-hidden="true">03</span>
+            <h3 data-i18n="insightClusteringTitle">Why clustering</h3>
+            <p data-i18n="insightClusteringBody">Clustering groups countries by measured similarity without requiring a target variable or making a forecast.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="data" class="section alt">
+        <div class="section-header">
+          <p class="eyebrow" data-i18n="dataEyebrow">The Data</p>
+          <h2 data-i18n="dataTitle">Four official sources, one country-level view.</h2>
+          <p data-i18n="dataBody">
+            The analysis combines official datasets into a validated country table. The website
+            reads the final clustered outputs and does not rebuild or alter the analysis.
+          </p>
+        </div>
+        <div class="source-grid">
+          <article class="source-card">
+            <div class="source-logo" aria-label="World Bank source label">World Bank</div>
+            <h3>World Bank</h3>
+            <p data-i18n="sourceWorldBankBody">Country metadata, population, GDP, GDP per capita and electricity access.</p>
+            <dl>
+              <div><dt data-i18n="coverageLabel">Coverage</dt><dd data-i18n="sourceWorldBankCoverage">Country-year spine and socioeconomic indicators</dd></div>
+              <div><dt data-i18n="roleLabel">Role</dt><dd data-i18n="sourceWorldBankRole">Development and economic context</dd></div>
+            </dl>
+          </article>
+          <article class="source-card">
+            <div class="source-logo" aria-label="IRENA source label">IRENA</div>
+            <h3>IRENA</h3>
+            <p data-i18n="sourceIrenaBody">Renewable capacity and generation by technology.</p>
+            <dl>
+              <div><dt data-i18n="coverageLabel">Coverage</dt><dd data-i18n="sourceIrenaCoverage">Solar, wind, hydropower, bioenergy and geothermal</dd></div>
+              <div><dt data-i18n="roleLabel">Role</dt><dd data-i18n="sourceIrenaRole">Renewable technology mix and transition momentum</dd></div>
+            </dl>
+          </article>
+          <article class="source-card">
+            <div class="source-logo" aria-label="EDGAR source label">EDGAR</div>
+            <h3>EDGAR</h3>
+            <p data-i18n="sourceEdgarBody">Greenhouse gas emissions and emissions-intensity indicators.</p>
+            <dl>
+              <div><dt data-i18n="coverageLabel">Coverage</dt><dd data-i18n="sourceEdgarCoverage">Total, per-capita and GDP-intensity emissions</dd></div>
+              <div><dt data-i18n="roleLabel">Role</dt><dd data-i18n="sourceEdgarRole">Carbon footprint and emissions intensity</dd></div>
+            </dl>
+          </article>
+          <article class="source-card">
+            <div class="source-logo" aria-label="U.S. EIA source label">U.S. EIA</div>
+            <h3>U.S. EIA</h3>
+            <p data-i18n="sourceEiaBody">Electricity generation, electricity consumption, energy production and energy consumption.</p>
+            <dl>
+              <div><dt data-i18n="coverageLabel">Coverage</dt><dd data-i18n="sourceEiaCoverage">Annual international energy indicators</dd></div>
+              <div><dt data-i18n="roleLabel">Role</dt><dd data-i18n="sourceEiaRole">Electricity, energy demand and energy security</dd></div>
+            </dl>
+          </article>
+        </div>
+      </section>
+
+      <section id="methodology" class="section">
+        <div class="section-header">
+          <p class="eyebrow" data-i18n="methodEyebrow">Methodology</p>
+          <h2 data-i18n="methodTitle">How the analysis moves from data to profiles.</h2>
+          <p data-i18n="methodBody">
+            The workflow separates source data, engineered indicators, model inputs and
+            presentation outputs. That separation makes the project easier to audit and easier
+            to explain.
+          </p>
+        </div>
+        <ol class="timeline" aria-label="Project methodology pipeline" data-i18n-aria-label="methodTimelineAria">
+          <li><span data-i18n="stepDataAcquisition">Data Acquisition</span></li>
+          <li><span data-i18n="stepCleaning">Cleaning</span></li>
+          <li><span data-i18n="stepIntegration">Integration</span></li>
+          <li><span data-i18n="stepEda">EDA</span></li>
+          <li><span data-i18n="stepFeatureEngineering">Feature Engineering</span></li>
+          <li><span data-i18n="stepFeatureSelection">Feature Selection</span></li>
+          <li><span data-i18n="stepScaling">Standardization</span></li>
+          <li><span data-i18n="stepHierarchical">Hierarchical Clustering</span></li>
+          <li><span data-i18n="stepKmeans">K-Means</span></li>
+          <li><span data-i18n="stepValidation">Validation</span></li>
+          <li><span data-i18n="stepBi">BI Specification</span></li>
+          <li><span data-i18n="stepStorytelling">Storytelling</span></li>
+        </ol>
+      </section>
+
+      <section id="eda" class="section alt">
+        <div class="section-header">
+          <p class="eyebrow" data-i18n="edaEyebrow">Exploratory Analysis</p>
+          <h2 data-i18n="edaTitle">The EDA changed what went into the model.</h2>
+          <p data-i18n="edaBody">
+            Exploratory analysis showed that raw totals mostly measure country size. The model
+            therefore uses ratios, shares, intensities and per-capita indicators. Outliers were
+            documented rather than removed because unusual energy systems can represent real profiles.
+          </p>
+        </div>
+        <div class="viz-grid two">
+          <article class="viz-card">
+            <div class="chart-header">
+              <h3 data-i18n="missingTitle">Where coverage is thinnest</h3>
+              <p id="missing-description" data-i18n="missingBody">Renewable share and intensity measures have the largest gaps. Imputation occurs only inside clustering.</p>
+            </div>
+            <div id="missing-chart" class="plot" role="img" aria-label="Missingness by feature chart" aria-describedby="missing-description" data-i18n-aria-label="missingChartAria"></div>
+          </article>
+          <article class="viz-card">
+            <div class="chart-header">
+              <h3 data-i18n="correlationTitle">Why raw totals were avoided</h3>
+              <p id="correlation-description" data-i18n="correlationBody">Large system totals move together, so the model relies on comparable indicators instead.</p>
+            </div>
+            <div id="correlation-chart" class="plot" role="img" aria-label="Correlation chart" aria-describedby="correlation-description" data-i18n-aria-label="correlationChartAria"></div>
+          </article>
+        </div>
+      </section>
+
+      <section id="features" class="section">
+        <div class="section-grid">
+          <div>
+            <p class="eyebrow" data-i18n="featuresEyebrow">Feature Engineering</p>
+            <h2 data-i18n="featuresTitle">The model compares intensity, not size.</h2>
+          </div>
+          <div class="lead-block">
+            <p data-i18n="featuresBody">
+              The clustering-ready dataset uses 17 selected features. They describe how energy
+              systems behave relative to population, GDP and electricity mix: capacity per person,
+              renewable share, technology mix, energy demand, energy security and emissions.
+              Capacity per person and renewable generation per person were both retained because
+              infrastructure stock and delivered output are different signals.
+            </p>
+          </div>
+        </div>
+        <div class="feature-diagram">
+          <article><h3 data-i18n="featurePerCapitaTitle">Per-capita</h3><p data-i18n="featurePerCapitaBody">Renewable capacity, renewable generation, electricity and energy demand.</p></article>
+          <article><h3 data-i18n="featureSharesTitle">Shares</h3><p data-i18n="featureSharesBody">Renewable electricity share and renewable technology shares.</p></article>
+          <article><h3 data-i18n="featureIntensityTitle">Intensity</h3><p data-i18n="featureIntensityBody">Capacity per GDP, energy intensity of GDP and emissions intensity.</p></article>
+          <article><h3 data-i18n="featureSecurityTitle">Security</h3><p data-i18n="featureSecurityBody">Net energy import dependency as an energy-system exposure proxy.</p></article>
+        </div>
+      </section>
+
+      <section id="clustering" class="section alt">
+        <div class="section-header">
+          <p class="eyebrow" data-i18n="clusteringEyebrow">Clustering</p>
+          <h2 data-i18n="clusteringTitle">Three profiles balance clarity and robustness.</h2>
+          <p data-i18n="clusteringBody">
+            K=2 separated countries more cleanly on one metric, but it reduced the story to a
+            binary split. Higher K values created very small groups. K=3 was selected as the
+            clearest non-binary segmentation, using StandardScaler to keep indicators comparable
+            without isolating outlier countries as their own profiles.
+          </p>
+        </div>
+        <div class="metrics-strip">
+          <article><span data-i18n="metricScaler">Standardization</span><strong>StandardScaler</strong></article>
+          <article><span data-i18n="metricRecommendedK">Recommended K</span><strong>3</strong></article>
+          <article><span data-i18n="metricSilhouette">Silhouette</span><strong>0.169</strong></article>
+          <article><span data-i18n="metricDavies">Davies-Bouldin</span><strong>1.798</strong></article>
+          <article><span data-i18n="metricCalinski">Calinski-Harabasz</span><strong>33.599</strong></article>
+        </div>
+        <article class="viz-card wide">
+          <div class="chart-header">
+            <h3 data-i18n="metricsChartTitle">Why three profiles were selected</h3>
+            <p id="metrics-description" data-i18n="metricsChartBody">K=2 is too coarse. Higher K values fragment into very small groups.</p>
+          </div>
+          <div id="metrics-chart" class="plot" role="img" aria-label="Clustering metrics by K chart" aria-describedby="metrics-description" data-i18n-aria-label="metricsChartAria"></div>
+        </article>
+        <p class="method-note" data-i18n="clusteringNote">
+          Read the clusters as broad profiles. Separation is moderate, so boundary countries
+          can resemble more than one group.
+        </p>
+      </section>
+
+      <section id="clusters" class="section">
+        <div class="section-header">
+          <p class="eyebrow" data-i18n="clustersEyebrow">Profiles from Clustering</p>
+          <h2 data-i18n="clustersTitle">What differentiates the profiles.</h2>
+          <p data-i18n="clustersBody">
+            Each profile is defined by the indicators that stand above or below the global mean.
+            The labels are descriptive shortcuts, not rankings or policy grades.
+          </p>
+        </div>
+        <div id="cluster-cards" class="cluster-grid" aria-live="polite"></div>
+        <div class="viz-card wide">
+          <div class="chart-header">
+            <h3 data-i18n="heatmapTitle">Which features define each profile</h3>
+            <p id="heatmap-description" data-i18n="heatmapBody">Green values are above the global mean. Orange values are below. Compare profiles, not rankings.</p>
+          </div>
+          <div id="cluster-heatmap" class="plot large" role="img" aria-label="Profile heatmap" aria-describedby="heatmap-description" data-i18n-aria-label="heatmapAria"></div>
+        </div>
+      </section>
+
+      <section id="explorer" class="section alt">
+        <div class="section-header">
+          <p class="eyebrow" data-i18n="explorerEyebrow">Interactive Country Explorer</p>
+          <h2 data-i18n="explorerTitle">Start with a country, then find comparable peers.</h2>
+          <p data-i18n="explorerBody">
+            Use the selector to see how one country compares with its profile and which peers
+            have the most similar feature pattern.
+          </p>
+        </div>
+        <div class="control-panel" aria-label="Country explorer filters" data-i18n-aria-label="explorerFiltersAria">
+          <label for="country-select" data-i18n="countryLabel">Country</label>
+          <select id="country-select"></select>
+          <label for="cluster-select" data-i18n="clusterLabel">Profile</label>
+          <select id="cluster-select"></select>
+        </div>
+        <div class="country-layout">
+          <article class="country-card" id="country-card" aria-live="polite"></article>
+          <article class="viz-card">
+            <div class="chart-header">
+              <h3 data-i18n="technologyTitle">What structures the renewable mix</h3>
+              <p id="technology-description" data-i18n="technologyBody">Capacity shares show whether the country leans toward solar, wind, hydro or smaller renewable technologies.</p>
+            </div>
+            <div id="technology-chart" class="plot compact" role="img" aria-label="Technology mix chart" aria-describedby="technology-description" data-i18n-aria-label="technologyChartAria"></div>
+          </article>
+          <article class="viz-card">
+            <div class="chart-header">
+              <h3 data-i18n="countryCompareTitle">Where the country differs from its profile</h3>
+              <p id="country-compare-description" data-i18n="countryCompareBody">Indexed values compare the selected country with the average of its assigned profile.</p>
+            </div>
+            <div id="country-compare-chart" class="plot compact" role="img" aria-label="Country comparison chart" aria-describedby="country-compare-description" data-i18n-aria-label="countryCompareAria"></div>
+          </article>
+        </div>
+        <article class="viz-card wide">
+          <div class="chart-header">
+            <h3 data-i18n="peerChartTitle">Which countries look most similar</h3>
+            <p id="peer-distance-description" data-i18n="peerChartBody">Smaller profile distance means the countries are closer across the clustering indicators.</p>
+          </div>
+          <div id="peer-distance-chart" class="plot" role="img" aria-label="Nearest peer distance chart" aria-describedby="peer-distance-description" data-i18n-aria-label="peerChartAria"></div>
+        </article>
+        <div class="peer-panel">
+          <h3 data-i18n="peerPanelTitle">Closest peers within the same profile</h3>
+          <p data-i18n="peerPanelBody">Use this as a similarity guide, not as a performance ranking or policy recommendation.</p>
+          <div id="peer-list" class="peer-list" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section id="findings" class="section alt">
+        <div class="section-header">
+          <p class="eyebrow" data-i18n="findingsEyebrow">Key Findings</p>
+          <h2 data-i18n="findingsTitle">Three patterns stand out.</h2>
+        </div>
+        <div class="callout-grid">
+          <article class="callout">
+            <h3 data-i18n="findingCapacityTitle">Capacity leaders are a small, high-intensity group.</h3>
+            <p data-i18n="findingCapacityBody">This profile combines high renewable capacity per person, recent build-out, higher income and stronger renewable generation per person.</p>
+          </article>
+          <article class="callout">
+            <h3 data-i18n="findingHydroTitle">Hydropower explains many high renewable shares.</h3>
+            <p data-i18n="findingHydroBody">Many renewable-heavy electricity systems are defined less by new technology mix and more by hydropower dominance.</p>
+          </article>
+          <article class="callout">
+            <h3 data-i18n="findingSolarTitle">Solar-heavy capacity can precede high renewable share.</h3>
+            <p data-i18n="findingSolarBody">Some countries have solar-heavy renewable capacity but still show below-average renewable electricity share in the anchor year.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="implications" class="section">
+        <div class="section-grid">
+          <div>
+            <p class="eyebrow" data-i18n="implicationsEyebrow">Business Implications</p>
+            <h2 data-i18n="implicationsTitle">Use profiles to ask better questions.</h2>
+          </div>
+          <div class="lead-block">
+            <p data-i18n="implicationsP1">
+              Governments, investors and analysts can use the profiles to narrow the diagnosis:
+              Is the main issue capacity, technology mix, emissions intensity, energy demand
+              or economic context?
+            </p>
+            <p data-i18n="implicationsP2">
+              The result is not a policy prescription. It is a segmentation layer for comparing
+              peers and structuring more focused analysis.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="limitations" class="section alt">
+        <div class="section-header">
+          <p class="eyebrow" data-i18n="limitationsEyebrow">Limitations</p>
+          <h2 data-i18n="limitationsTitle">How to read the results responsibly.</h2>
+          <p data-i18n="limitationsBody">
+            The profiles summarize measured similarity in one analytical year. They do not
+            explain causality, rank policy quality or forecast future progress.
+          </p>
+        </div>
+        <div class="limit-list">
+          <article><h3 data-i18n="limitAnchorTitle">Anchor year</h3><p data-i18n="limitAnchorBody">The clustering reflects the 2023 analytical anchor year, not a full dynamic trajectory.</p></article>
+          <article><h3 data-i18n="limitCoverageTitle">Coverage</h3><p data-i18n="limitCoverageBody">The dataset covers countries and economies available in the approved official sources. Coverage is not identical across every indicator.</p></article>
+          <article><h3 data-i18n="limitMissingTitle">Missing values</h3><p data-i18n="limitMissingBody">Missing values were documented and imputed only during the clustering stage to preserve country coverage, which can pull incomplete cases toward the median profile.</p></article>
+          <article><h3 data-i18n="limitAssumptionsTitle">Cluster assumptions</h3><p data-i18n="limitAssumptionsBody">The clustering method favors compact groups in the model feature space. Real transition pathways may be continuous rather than naturally separated.</p></article>
+          <article><h3 data-i18n="limitInterpretationTitle">Interpretation limits</h3><p data-i18n="limitInterpretationBody">Clusters are analytical profiles, not official classifications, policy recommendations, forecasts or causal explanations.</p></article>
+        </div>
+      </section>
+
+      <section id="future" class="section">
+        <div class="section-header">
+          <p class="eyebrow" data-i18n="futureEyebrow">Future Work</p>
+          <h2 data-i18n="futureTitle">Natural next extensions.</h2>
+        </div>
+        <div class="future-grid">
+          <span data-i18n="futureLongitudinal">Longitudinal clustering</span>
+          <span data-i18n="futureRefresh">Annual data refresh</span>
+          <span data-i18n="futureSensitivity">Feature sensitivity testing</span>
+          <span data-i18n="futurePolicy">Policy indicator enrichment</span>
+          <span data-i18n="futureRegional">Regional deep dives</span>
+          <span data-i18n="futureCaseStudies">Country case studies</span>
+        </div>
+      </section>
+
+      <section id="sources" class="section alt">
+        <div class="section-header">
+          <p class="eyebrow" data-i18n="sourcesEyebrow">Sources</p>
+          <h2 data-i18n="sourcesTitle">Official sources used in the analysis.</h2>
+          <p data-i18n="sourcesBody">
+            World Bank, IRENA, EDGAR and U.S. Energy Information Administration.
+            The hero image uses the official project visual assets supplied for this publication.
+            Source names are presented as text labels rather than official logo assets.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="publication-footer">
+      <div class="publication-footer__grid">
+        <div class="publication-footer__project">
+          <p class="footer-kicker" data-i18n="footerProjectKicker">Energy Transition Atlas</p>
+          <h2 data-i18n="footerProjectTitle">Mapping the Global Energy Transition</h2>
+          <p data-i18n="footerProjectBody">
+            A publication-style data science analysis built from official sources,
+            transparent feature engineering and validated clustering outputs.
+          </p>
+        </div>
+
+        <div class="publication-footer__author" id="author-links">
+          <p class="footer-kicker" data-i18n="footerAuthorKicker">Author</p>
+          <h3>Marcos Solon</h3>
+          <p data-i18n="footerAuthorRole">Data Analyst • BI Analyst • Data Scientist</p>
+          <nav aria-label="Author links" data-i18n-aria-label="authorLinksAria">
+            <a href="https://github.com/MarcosSolon" data-contact-link="github" aria-label="GitHub profile" data-i18n="footerGithub" data-i18n-aria-label="githubAria">GitHub</a>
+            <a href="https://www.linkedin.com/in/marcos-solon-b6027a266/" data-contact-link="linkedin" aria-label="LinkedIn profile" data-i18n="footerLinkedin" data-i18n-aria-label="linkedinAria">LinkedIn</a>
+            <a href="https://site-rouge-zeta.vercel.app" data-contact-link="portfolio" aria-label="Portfolio website" data-i18n="footerPortfolio" data-i18n-aria-label="portfolioAria">Portfolio</a>
+            <a href="mailto:marcossollon@gmail.com" data-contact-link="email" aria-label="Email Marcos Solon" data-i18n="footerEmail" data-i18n-aria-label="emailAria">Email</a>
+          </nav>
+        </div>
+
+        <div class="publication-footer__metadata">
+          <p class="footer-kicker" data-i18n="footerMetadataKicker">Publication Metadata</p>
+          <dl>
+            <div>
+              <dt data-i18n="datasetVersionLabel">Dataset version</dt>
+              <dd data-i18n="datasetVersionValue">2023 analytical anchor</dd>
+            </div>
+            <div>
+              <dt data-i18n="methodologyVersionLabel">Methodology version</dt>
+              <dd data-i18n="methodologyVersionValue">Audited clustering pipeline v1.0</dd>
+            </div>
+            <div>
+              <dt data-i18n="lastUpdateLabel">Last update</dt>
+              <dd data-i18n="lastUpdateValue">July 2, 2026</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+
+      <div class="publication-footer__bottom">
+        <p data-i18n="footerCopyright">© 2026 Marcos Solon. Published as a professional data science analysis.</p>
+        <nav aria-label="Footer reference links" data-i18n-aria-label="footerReferenceAria">
+          <a href="#sources" data-i18n="footerSources">Data Sources</a>
+          <a href="#methodology" data-i18n="footerMethodology">Methodology</a>
+          <a href="#limitations" data-i18n="footerLimitations">Limitations</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script src="plotly/plotly.min.js" defer></script>
+    <script src="scripts/main.js" defer></script>
+  </body>
+</html>
